@@ -75,21 +75,36 @@ def update_index(case_id: str):
     return "INDEX 已局部插入一行"
 
 
+def _git_exe():
+    r"""PATH 里的 Git\cmd 在本机是空壳；找真实 git，找不到返回 None（归档照常，仅跳过推送）。"""
+    import shutil
+    g = shutil.which("git")
+    if g:
+        return g
+    for cand in (r"C:\Users\Administrator\.qoderworkcn\bin\git\bin\git.exe",):
+        if Path(cand).exists():
+            return cand
+    return None
+
+
 def push_github(case_id: str):
-    r = run(["git", "status", "--porcelain"], cwd=ROOT, capture=True)
+    git = _git_exe()
+    if not git:
+        return "WARN: git 不可用——归档与双写已完成，本地未提交未推送"
+    r = run([git, "status", "--porcelain"], cwd=ROOT, capture=True)
     if not r.stdout.strip():
         return "无变更，未推送"
-    run(["git", "add", "-A"], cwd=ROOT)
-    run(["git", "commit", "-q", "-m", f"learn: 自动归档 {case_id}"], cwd=ROOT)
+    run([git, "add", "-A"], cwd=ROOT)
+    run([git, "commit", "-q", "-m", f"learn: 自动归档 {case_id}"], cwd=ROOT)
     # 优先 git 协议；代理不支持 github.com CONNECT 时自动降级到 API 通道
-    p = run(["git", "push", "-q", "origin", "main"], cwd=ROOT, check=False, capture=True)
+    p = run([git, "push", "-q", "origin", "main"], cwd=ROOT, check=False, capture=True)
     if p.returncode == 0:
         return "已推送公开仓库(git)"
     fb = run([sys.executable, str(TOOLS / "gh_api_push.py"), str(ROOT)],
              cwd=ROOT, check=False, capture=True)
     if fb.returncode == 0:
         # 若 git 协议恢复，顺手对齐本地 remote-tracking ref（失败不影响远端）
-        run(["git", "fetch", "-q", "origin", "main"], cwd=ROOT, check=False, capture=True)
+        run([git, "fetch", "-q", "origin", "main"], cwd=ROOT, check=False, capture=True)
         return "已推送公开仓库(API降级)"
     return f"WARN: 推送失败，本地已提交，下次自动学习会补推 ({fb.stderr.strip()[:120]})"
 
