@@ -46,6 +46,7 @@ clip-study/
 ## 给其他 AI / 其他人怎么用
 
 - **接手即执行**：先读仓库根目录的 `AGENTS.md`（面向任何 AI agent 的总规则，说明用户只发链接/视频、自动跑完整闭环）。
+- **给用户直接复制的提示词**：见 PROMPT.md，整段贴给任何 agent 即可自动照做，无需解释背景。
 - **快速了解结论**：先读 `INDEX.md` → `patterns/*.md` → 对应 `cases/<id>/notes.md`。
 - **要逐镜证据**：打开对应 case 的 `report.html` 或 `VIDEO.md`；要原始全量字段用 `facts.json` 或工作区
   `rea-video-test/out_*/breakdown.json`（大文件不复制入库）。

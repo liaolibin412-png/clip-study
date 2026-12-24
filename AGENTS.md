@@ -27,6 +27,14 @@
 - **公开档案**：本仓库 `clip-study/` + GitHub，给人和其他 AI 读的证据与规律，**不是运行时依赖**。
 - `autoclip/` 主项目可能有其他 AI 并行升级，不要擅自改它的代码。
 
+## 双 AI 协作（QwenWork + WorkBuddy 共同维护本库）
+
+知识库与案例库由两个智能体一起更新，铁律：
+1. **动手前先 pull**（git 不在 PATH，用 `C:\Users\Administrator\.qoderworkcn\bin\git\bin\git.exe`，或临时把它注入 PATH），写完即 commit + push，不留长尾未提交状态。
+2. **只做局部修改**：Edit 插入/替换，禁整文件重写；`registry.json` 等结构化文件用 python 读-改-写，防并发覆盖。
+3. 同一字段两方都改过：以后提交时间戳为准，先 pull 遇冲突时逐条比对、合并而非覆盖，分歧在 notes 里留痕。
+4. 对方刚写的内容（拉片笔记/INDEX 行）默认可信其存在，未经对质不删除。
+
 ## 数据铁律
 
 - **实测与推断分栏**：所有统计数字必须能回答"从哪个文件哪个字段算出来的"，取自 `breakdown.json` / `facts.json`；缺失写 `None`；**严禁手写或凭印象填数字**。
