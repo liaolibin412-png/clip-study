@@ -1,0 +1,84 @@
+{
+  "case_id": "2026-12-24_shanxi-arch",
+  "title": "@长安范儿 山西古建文旅宣传片",
+  "source": "用户本地原片（不入库）/抖音20261224-045233.mp4",
+  "status": "完整拆解；离线置信度0.592，7镜人工看图复核，未做全量apply-review",
+  "archived_from": "F:\\workbuddy\\2026-12-01-15-52-58\\rea-video-test\\out_douyin_20261224",
+  "source_meta": {
+    "filename": "抖音20261224-045233.mp4",
+    "sha256_head": "0ed8bf2e823f784983aecc8a70b696ed45e5029fd346eae72de1f60a96e762a8",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 284.6,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 60% + 静态图 + 推拉动效 27% + 3D 渲染 10% + 代码/模板渲染 2%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（157.6s）；声音：人声 + BGM 156.6BPM（待确认，倾向现成曲库配乐） + 可能的音效 72 处（信号候选，待确认）；剪辑包装：字幕 134 句、花字 6 处、文字标注 65 处、贴纸/动图 21 处、可能有 44 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.592,
+  "reviewed_by_human": "抽样7镜人工看图（未全量并入）",
+  "shots": {
+    "count": 178,
+    "avg_duration_s": 1.599,
+    "median_duration_s": 1.567,
+    "min_duration_s": 0.233,
+    "max_duration_s": 4.6,
+    "transitions": {
+      "start": 1,
+      "blur": 4,
+      "cut": 168,
+      "flash": 3,
+      "slide": 1,
+      "jump": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 156.6,
+    "tempo_alternatives": [
+      78.3,
+      313.2
+    ],
+    "rms_dbfs": -20.0,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.009,
+    "cuts_on_onset_ratio": 0.898,
+    "cuts_on_onset_chance": 0.945,
+    "cuts_on_beat_ratio": 0.22,
+    "cuts_on_beat_chance": 0.218,
+    "beat_synced_edit": false,
+    "sfx_count": 44
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 134 句（中部/底部，最多 2 行）：黑字、字高 5.6%；入场：直接出现×79、淡入×18、缩放弹出×15、滑入×8、逐字出现×4；说到关键词时变色",
+      "花字 6 处（字号大、橙色字、倾斜、黄色字、多色/渐变、粗描边、棕色字）：「Q长安范儿」、「岛」、「游于高天」、「光寺」、「釋迦塔」、「天子抵峻」",
+      "文字标注 65 处（其中 3 个跟着物体移动）：「抖音」、「抖音号: CHANGANFA」、「抖音」、「抖音号: CHANGANFA」、「觀奇下天」、「鲜高宫天」等",
+      "贴纸/动图 动态贴纸/GIF 21 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 19 处、字幕出现 14 处、贴纸出现 9 处、切镜 5 处、花字出现 2 处",
+      "按台词定位 26 处（换文案时跟着这句话走，不按原秒数放）：花字「光寺」 → 「南禅寺与佛光寺」开始后 1.3s，对上「光寺」、动态贴纸/GIF → 「盛唐华章」说完后 0.9s、动态贴纸/GIF → 「Q长安范儿」开始后 5.8s等",
+      "常驻图层 24 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–281.8s（3 段）、文字标注「抖音号: CHANGANFA」 0.0–281.3s（2 段）、花字「Q长安范儿」 0.0–5.1s、动态贴纸/GIF 15.3–19.9s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 70,
+        "huazi": 6,
+        "subtitle": 134,
+        "scene": 2
+      },
+      "stickers": 21
+    },
+    "subtitle_cues": 134,
+    "subtitle_mean_chars": 7.4,
+    "subtitle_median_chars": 6.5,
+    "subtitle_max_chars": 17,
+    "sfx_anchored_count": 28,
+    "audio_sfx_event_count": 44
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "sfx_check.md": "sfx_check.md"
+  }
+}

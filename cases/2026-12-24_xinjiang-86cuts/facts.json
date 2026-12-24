@@ -1,0 +1,76 @@
+{
+  "case_id": "2026-12-24_xinjiang-86cuts",
+  "title": "@王松傲寒 86段新疆卡点混剪",
+  "source": "<WORKSPACE>/samples/douyin_7386605744562523401.mp4",
+  "status": "完整拆解；独立OpenCV帧差网格复测",
+  "archived_from": "F:\\workbuddy\\2026-12-01-15-52-58\\rea-video-test\\out_douyin_86cuts",
+  "source_meta": {
+    "filename": "douyin_7386605744562523401.mp4",
+    "sha256_head": "2261e6e109775b3997989afb54e12e3158e49b67b0bd40cddec07b300806a2f4",
+    "width": 900,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 26.5,
+    "aspect_ratio": "900:720",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 78% + 3D 渲染 22% + 静态图 + 推拉动效 1%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（20.6s）；声音：BGM 145.6BPM（待确认，倾向现成曲库配乐） + 可能的音效 18 处（信号候选，待确认）；剪辑包装：花字 2 处、文字标注 7 处、贴纸/动图 7 处、可能有 12 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.484,
+  "reviewed_by_human": "storyboard看图确认实拍",
+  "shots": {
+    "count": 70,
+    "avg_duration_s": 0.379,
+    "median_duration_s": 0.4,
+    "min_duration_s": 0.133,
+    "max_duration_s": 0.7,
+    "transitions": {
+      "start": 1,
+      "cut": 58,
+      "blur": 10,
+      "flash": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 145.6,
+    "tempo_alternatives": [
+      72.8,
+      291.2
+    ],
+    "rms_dbfs": -8.8,
+    "peak_dbfs": -0.5,
+    "silence_ratio": 0.004,
+    "cuts_on_onset_ratio": 0.812,
+    "cuts_on_onset_chance": 0.871,
+    "cuts_on_beat_ratio": 0.246,
+    "cuts_on_beat_chance": 0.333,
+    "beat_synced_edit": false,
+    "sfx_count": 8
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 2 处（字号大、多色/渐变、蓝色字）：「ye」、「理想CAMP」",
+      "文字标注 7 处：「PIIX」、「18km」、「那拉提」、「果子沟大桥」、「2EC2M」、「幸福鸡芯」等",
+      "贴纸/动图 动态贴纸/GIF 7 处",
+      "可能的音效卡点（信号候选，待确认）：切镜 6 处、贴纸出现 6 处、文字标注出现 4 处、花字出现 2 处"
+    ],
+    "counts": {
+      "text": {
+        "label": 7,
+        "huazi": 2
+      },
+      "stickers": 7
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 10,
+    "audio_sfx_event_count": 8
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}

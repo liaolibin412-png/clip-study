@@ -1,0 +1,482 @@
+{
+  "by": "研数(看图复核)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-3.93",
+      "label_probs": {
+        "live_action": 0.95,
+        "still_motion": 0.05
+      },
+      "image_source": "user_footage",
+      "evidence": [
+        "黄昏海面渔排与彩色浮标，前景枯枝虚化且随镜头推进发生视差位移",
+        "真实手机夜景高光散景与传感器噪声，光斑形状不规则，非 3D 几何渲染",
+        "远处山体与岸边灯火连续，无 CGI 边缘与材质重复"
+      ],
+      "description": "黄昏海边渔排远景，前景虚化枯枝掠过，海面浮标灯光闪烁，底部压文艺腔字幕「浮标点亮了黄昏的梦」",
+      "narrative": {
+        "role": "交代背景",
+        "point": "用黄昏海面与浮标灯光建立边境小镇的宁静氛围"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "3.93-5.37",
+      "label_probs": {
+        "live_action": 0.98
+      },
+      "image_source": "user_footage",
+      "evidence": [
+        "铁门上真实喷涂的「中缅边境」字样，树叶、铁锈、路面纹理自然",
+        "人物骑电动车从门内穿过，存在真实独立运动与地面投影",
+        "画面上方为真实遮挡的屋檐/车顶边缘，非渲染几何体"
+      ],
+      "description": "中缅边境绿色铁门前，一名骑车人穿过门洞，树叶与阳光投下真实阴影，底部字幕切换",
+      "narrative": {
+        "role": "给证据",
+        "point": "点明拍摄地点是中缅边境，把海景落到具体地理坐标"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "5.37-8.93",
+      "label_probs": {
+        "live_action": 0.98
+      },
+      "image_source": "user_footage",
+      "evidence": [
+        "晴朗蓝天白云下多辆电动车与行人各自独立运动，投影方向与太阳一致",
+        "路面沥青颗粒、行道树与路灯透视真实，无 AI 物体形变或文字乱码",
+        "跟随拍摄带来的自然视差与轻微抖动"
+      ],
+      "description": "边境街道跟拍，多辆电动车与行人沿路前行，蓝天白云与清晰路面投影，底部字幕「秋千荡起家乡的午后」",
+      "narrative": {
+        "role": "补信息",
+        "point": "展示边境小镇的日常街景与生活节奏"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "8.93-10.73",
+      "label_probs": {
+        "static_hold": 0.75,
+        "code_render": 0.25
+      },
+      "image_source": "generated_graphic",
+      "evidence": [
+        "0.0s 起为纯黑底白字字幕卡「阳光在车窗上跳舞」，无材质纹理",
+        "9.3s 起淡入到 shot_005 的铁门实拍，切点落在淡入转场中间",
+        "属于黑场字幕卡 + 转场，不是独立的 3D 渲染镜头，切镜检测在此误切"
+      ],
+      "description": "黑底白字字幕过场卡「阳光在车窗上跳舞」，随后淡入中缅边境铁门画面",
+      "narrative": {
+        "role": "转折",
+        "point": "用一句字幕完成从海景街景到边境铁门的情绪转场"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "split_suggestion": {
+        "cuts": [
+          9.3
+        ],
+        "labels": [
+          "static_hold",
+          "live_action"
+        ],
+        "note": "8.93-9.30 为黑底字幕卡，9.30 起淡入实拍铁门，应并入 shot_005 的淡入转场而非单独成镜"
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "10.73-13.93",
+      "label_probs": {
+        "live_action": 0.98
+      },
+      "image_source": "user_footage",
+      "evidence": [
+        "与 shot_002 同一铁门场景，人物位置与姿态变化，属同素材另一段",
+        "真实树叶透光、铁栏杆反光与地面阴影",
+        "叠加黄色大字「中缅边境」与底部字幕"
+      ],
+      "description": "中缅边境铁门近景，骑车人停在门前，叠加大字标注与文艺腔字幕",
+      "narrative": {
+        "role": "给结论",
+        "point": "再次强化地点标识，收束到「中缅边境」主题"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": "shot_002",
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "13.93-23.93",
+      "label_probs": {
+        "live_action": 0.95,
+        "still_motion": 0.05
+      },
+      "image_source": "user_footage",
+      "evidence": [
+        "与 shot_001 同一黄昏渔排场景，前景枯枝随镜头推进产生视差",
+        "真实散景光斑与夜景传感器噪声，无 CGI 几何特征",
+        "画面右下出现真实船只与岸边灯光"
+      ],
+      "description": "回到黄昏海面渔排，前景枯枝掠过，浮标灯光与字幕「钥匙转动，推开门是春风」收尾",
+      "narrative": {
+        "role": "渲染情绪",
+        "point": "以黄昏海景与诗意字幕回扣开头，形成首尾呼应"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": "shot_001",
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "手机竖屏手持/慢走跟拍，2 个场景 3 个机位；海景有前景枯枝掠过制造层次",
+      "gear_guess": "智能手机主摄，无稳定器，自然走动拍摄"
+    },
+    "lighting": {
+      "lighting_overall": "全自然光：傍晚海面低照度散景 + 白天户外直射阳光，无人工布光"
+    },
+    "grade": {
+      "grade_overall": "轻度手机自动调色，黄昏偏冷蓝、白天饱和偏高，无重度滤镜"
+    },
+    "editing": {
+      "editing": "实拍素材交叉剪辑 + 黑底字幕过场 + 淡入转场；字幕为后期合成，地点黄字放大强调"
+    },
+    "format": {
+      "format": "9:16 竖屏 1080x1920 30fps，手机实拍成片，非 AI 生成、非 3D 渲染"
+    }
+  },
+  "story": {
+    "summary": "一段以中缅边境小镇为主题的手机实拍短片，用黄昏渔排、边境铁门与街景交替，配文艺腔字幕表达乡愁与旅行感。",
+    "hook": "开头 0-3.9s 以黄昏海面浮标灯光与「浮标点亮了黄昏的梦」抓注意",
+    "highlights": [
+      "海景与铁门交替形成地理叙事：先氛围、后点题、再街景、最后回扣",
+      "9s 处黑底字幕「阳光在车窗上跳舞」作情绪转场",
+      "首尾同一片黄昏渔排呼应，配「钥匙转动，推开门是春风」收尾"
+    ]
+  },
+  "cast": {
+    "style": "自然光手机实拍，黄昏冷蓝与白天高饱和蓝天对比，底部白色小字文艺腔字幕 + 黄色大字地点标注",
+    "characters": [],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "黄昏海边渔排",
+        "when": "傍晚",
+        "look": "蓝灰天空、海面彩色浮标灯光、前景虚化枯枝",
+        "shots": [
+          "shot_001",
+          "shot_006"
+        ]
+      },
+      {
+        "id": "S2",
+        "where": "中缅边境绿色铁门",
+        "when": "白天/午后",
+        "look": "铁门黄色「中缅边境」字样、绿树与路面阴影",
+        "shots": [
+          "shot_002",
+          "shot_005"
+        ]
+      },
+      {
+        "id": "S3",
+        "where": "边境街道",
+        "when": "晴天白天",
+        "look": "蓝天白云、沥青路面、电动车与行人",
+        "shots": [
+          "shot_003"
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "中缅边境铁门",
+        "note": "绿色铁艺门与黄色喷涂字样",
+        "shots": [
+          "shot_002",
+          "shot_005"
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": "label"
+      },
+      {
+        "id": "text_004",
+        "kind": "label"
+      },
+      {
+        "id": "text_006",
+        "kind": "label"
+      },
+      {
+        "id": "text_009",
+        "kind": "scene"
+      },
+      {
+        "id": "text_010",
+        "kind": "label"
+      },
+      {
+        "id": "text_012",
+        "kind": "scene"
+      }
+    ],
+    "missed": []
+  }
+}

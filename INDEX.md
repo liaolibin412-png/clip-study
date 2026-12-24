@@ -1,0 +1,35 @@
+# 案例总表
+
+> 所有指标来自各 `cases/<id>/facts.json`（由 `tools/archive_case.py` 从 `breakdown.json` 提取）。
+> 人工看图结论单独标注，不混入工具实测列。生成日期：2026-12-24。
+
+## 已归档案例
+
+| 案例 | 时长 / 画幅 | 镜数 | 均镜长 | 字幕 | 工具估 BPM | `beat_synced_edit` | 人工复核状态 |
+|---|---|---:|---:|---:|---:|---|---|
+| [`2026-12-24_shanxi-arch`](cases/2026-12-24_shanxi-arch/notes.md) · @长安范儿 山西古建文旅 | 284.6s · 1280×720 | 178 | 1.599s | 134 句，均 7.4 字 | 156.6 | False | 抽样 7 镜看图（未全量并入） |
+| [`2026-12-24_xinjiang-86cuts`](cases/2026-12-24_xinjiang-86cuts/notes.md) · @王松傲寒 86 段新疆卡点 | 26.5s · 900×720 | 70（独立帧差 85） | 0.379s | 0 | 145.6（网格拟合 150.0） | False（工具误判，实为真卡点） | storyboard 看图确认实拍 |
+| [`2026-12-24_autoclip-baseline`](cases/2026-12-24_autoclip-baseline/notes.md) · autoclip 自产基线 | 23.9s · 1080×1920 | 6 | 3.989s | 6 句，均 8.8 字 | 129.2 | False | 全量 6 镜看图复核 + `apply-review` |
+
+## 未完成 / 待补跑
+
+| 案例 | 状态 | 阻塞原因 | 补跑命令 |
+|---|---|---|---|
+| `2026-12-24_mixcut-113s` · @半宅.films 113s 混剪 | 半成品，仅有 `storyboard.jpg` | 先修 `stems.py` Windows 线程耗尽，二次 OCR 报 `bad allocation` | 加 `--no-ocr --workers 2` 重跑 `decompose` |
+
+## 已提炼规律（按优先级）
+
+| 规律 | 核心结论 | 来源案例 | 落地优先级 |
+|---|---|---|---|
+| [贯穿线索](patterns/narrative-thread.md) | 一条线索串全片，选镜与字幕共用 | shanxi-arch | P0 |
+| [短句字幕](patterns/subtitle-short.md) | 中位 6–8 字、≤17 字、单行优先 | shanxi-arch + autoclip-baseline | P0 |
+| [卡点网格](patterns/beat-grid.md) | 0.4/0.2/0.1s = 1/½/¼ 拍，锁 0.1s 网格 | xinjiang-86cuts | P0（卡点模式） |
+| [实测与推断分离](patterns/evidence-first.md) | 实测/推断分栏，未测量显式标注 | 全部 3 例 | P0（决策报告） |
+
+## 口径备忘（容易搞错的地方）
+
+- `rea-video` 的 `verdict` 字段里「可能有 N 个音效卡在文字/贴纸出现上」是工具叙述口径，
+  与 `packaging.sfx_anchored`（28 处）和 `audio.sfx.events`（44 处）**不是一回事**，引用时以 `facts.json` 拆分字段为准。
+- `beat_synced_edit=False` 是整拍网格下的判定；极短镜卡点片可能锁在 **1/4 拍**上，
+  必须另做网格搜索（见 `patterns/beat-grid.md`），不能直接照搬工具结论。
+- 离线像素判「实拍/AI」在抖音转码片上不可靠，见 `patterns/evidence-first.md`。
