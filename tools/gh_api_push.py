@@ -2,8 +2,7 @@
 """GitHub git 协议不可用时的 API 降级推送通道。
 
 当本地代理对 github.com 的 CONNECT 返回 502、而 api.github.com 正常时，
-用 REST Git Data API 把本地 HEAD 相对 origin/main 的变更同步到远端，
-再把本地分支对齐到远端，避免历史分叉。
+用 REST Git Data API 把本地 HEAD 的内容同步到远端 main。
 
 用法：python gh_api_push.py [repo_root]
 """
@@ -19,8 +18,8 @@ OWNER, REPO = "liaolibin412-png", "clip-study"
 API = "https://api.github.com"
 
 
-def git(*args):
-    return subprocess.run(["git", *args], cwd=ROOT, check=True,
+def git(*args, check=True):
+    return subprocess.run(["git", *args], cwd=ROOT, check=check,
                           text=True, encoding="utf-8", capture_output=True).stdout.strip()
 
 
@@ -44,35 +43,44 @@ def api(method, path, body, tok):
         return json.load(r)
 
 
+def has_object(sha):
+    return subprocess.run(["git", "cat-file", "-e", sha + "^{commit}"],
+                          cwd=ROOT, capture_output=True).returncode == 0
+
+
 def main():
     if git("status", "--porcelain"):
         raise RuntimeError("工作区有未提交改动，请先 commit")
-    head = git("rev-parse", "HEAD")
-    parent = git("rev-parse", "origin/main")
-    if head == parent:
-        print("ALREADY_SYNCED")
-        return
-    changed = [p for p in git("diff", "--name-only", parent, head).splitlines() if p]
-    message = git("log", "-1", "--format=%B", head)
     tok = token()
+    parent = api("GET", f"/repos/{OWNER}/{REPO}/git/ref/heads/main", None, tok)["object"]["sha"]
+    message = git("log", "-1", "--format=%B")
 
-    base_tree = api("GET", f"/repos/{OWNER}/{REPO}/git/commits/{parent}", None, tok)["tree"]["sha"]
+    # 本地有该对象则只推增量；否则全量同步（保证内容一致，不依赖 git 网络）
+    if has_object(parent):
+        changed = [p for p in git("diff", "--name-only", parent, "HEAD").splitlines() if p]
+        base_tree = api("GET", f"/repos/{OWNER}/{REPO}/git/commits/{parent}", None, tok)["tree"]["sha"]
+    else:
+        changed = [p for p in git("ls-tree", "-r", "--name-only", "HEAD").splitlines() if p]
+        base_tree = None
+
     entries = []
     for rel in changed:
         data = (ROOT / rel).read_bytes()
         blob = api("POST", f"/repos/{OWNER}/{REPO}/git/blobs",
                    {"content": base64.b64encode(data).decode("ascii"), "encoding": "base64"}, tok)
         entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": blob["sha"]})
-    tree = api("POST", f"/repos/{OWNER}/{REPO}/git/trees",
-               {"base_tree": base_tree, "tree": entries}, tok)
+    body = {"tree": entries}
+    if base_tree:
+        body["base_tree"] = base_tree
+    tree = api("POST", f"/repos/{OWNER}/{REPO}/git/trees", body, tok)
     commit = api("POST", f"/repos/{OWNER}/{REPO}/git/commits",
                  {"message": message, "tree": tree["sha"], "parents": [parent]}, tok)
     api("PATCH", f"/repos/{OWNER}/{REPO}/git/refs/heads/main",
        {"sha": commit["sha"], "force": False}, tok)
 
-    # 本地对齐到远端（内容完全一致，避免分叉）
-    git("fetch", "-q", "origin", "main")
-    git("reset", "--hard", "-q", "origin/main")
+    # 尝试对齐本地 remote-tracking ref；git 协议不可用时跳过，不影响远端结果
+    if has_object(commit["sha"]):
+        git("update-ref", "refs/remotes/origin/main", commit["sha"])
     print(f"API_PUSH_OK files={len(changed)} commit={commit['sha'][:8]}")
 
 
