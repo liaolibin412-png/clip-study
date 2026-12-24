@@ -26,7 +26,11 @@ clip-study/
 │       ├── storyboard.jpg      ← 全片分镜总览
 │       └── sfx_check.md 等      ← 专项核对清单（按需）
 └── tools/
-    └── archive_case.py         ← 一键从 rea-video 输出归档成 facts.json + 轻量证据
+    ├── archive_case.py         ← 从 rea-video 输出提取 facts.json + 脱敏复制证据
+    ├── auto_learn.py           ← 一键管道：归档 + 双写运行时知识库 + 索引 + 推送
+    ├── dy_share_download.py    ← 抖音分享短链无 cookie 下载
+    ├── maintain.py             ← 全库体检 / 从 facts.json 生成索引行
+    └── gh_api_push.py          ← git push 遇代理 502 时的 GitHub REST 降级推送
 ```
 
 ## 三条铁律（写给后续每一次学习的自己）
@@ -41,6 +45,7 @@ clip-study/
 
 ## 给其他 AI / 其他人怎么用
 
+- **接手即执行**：先读仓库根目录的 `AGENTS.md`（面向任何 AI agent 的总规则，说明用户只发链接/视频、自动跑完整闭环）。
 - **快速了解结论**：先读 `INDEX.md` → `patterns/*.md` → 对应 `cases/<id>/notes.md`。
 - **要逐镜证据**：打开对应 case 的 `report.html` 或 `VIDEO.md`；要原始全量字段用 `facts.json` 或工作区
   `rea-video-test/out_*/breakdown.json`（大文件不复制入库）。

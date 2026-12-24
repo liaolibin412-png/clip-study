@@ -61,8 +61,9 @@ python clip-study/tools/auto_learn.py \
 它会自动完成四件事，**用户无需参与**：
 1. `archive_case.py` 脱敏生成 `facts.json` 并复制 `VIDEO.md` / `report.html` / `report.md` / `storyboard.jpg` /
    `sfx_check.md` / **已填写**的 `review_answers.json`（空模板不复制）；
-2. 把 `notes.md` 脱敏后**双写到 `autoclip` 运行时知识库** `<WORKSPACE>/../demo/kb/拉片笔记_<slug>_<日期>.md`
-   （生效源，不覆盖外部 AI 已写的同名文件）；
+2. 把 `notes.md` 脱敏后**双写到 `autoclip` 运行时知识库**
+   `F:\workbuddy\2026-10-29-15-40-59\demo\kb\拉片笔记_<slug>_<日期>.md`
+   （生效源，不覆盖外部 AI 已写的同名文件；换机时需改 `tools/auto_learn.py` 的 `KB_DIR`）；
 3. 用 `maintain.py index-row` 从 `facts.json` 生成表格行，局部插入 `INDEX.md`（不手写数字）；
 4. `git commit && git push` 同步到公开 GitHub 仓库。
 
