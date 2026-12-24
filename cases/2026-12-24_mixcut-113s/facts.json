@@ -1,0 +1,74 @@
+{
+  "case_id": "2026-12-24_mixcut-113s",
+  "title": "@半宅.films 113s混剪(抖音了不起的混剪活动片)",
+  "source": "<WORKSPACE>/douyin_7497242873256021248.mp4",
+  "status": "拆解完成+抽样看图10/132并入",
+  "archived_from": "<WORKSPACE>/out_mixcut113",
+  "source_meta": {
+    "filename": "douyin_7497242873256021248.mp4",
+    "sha256_head": "da66a563eeed4c55d205764c8a1fee67d84aee38e7dfa896ca4e667ff0631621",
+    "width": 1280,
+    "height": 720,
+    "fps": 59.23,
+    "duration": 113.0,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 71% + 代码/模板渲染 15% + 静态图 + 推拉动效 7% + 3D 渲染 7%；叠加层：动态贴纸/GIF、图形贴片、静态贴纸（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（27.6s）；声音：人声 + BGM 137.8BPM（待确认，倾向现成曲库配乐） + 可能的音效 14 处（信号候选，待确认）；剪辑包装：贴纸/动图 5 处、可能有 4 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.544,
+  "reviewed_by_human": "QwenWork抽样看图(原尺寸帧+storyboard)",
+  "shots": {
+    "count": 132,
+    "avg_duration_s": 0.856,
+    "median_duration_s": 0.591,
+    "min_duration_s": 0.133,
+    "max_duration_s": 6.017,
+    "transitions": {
+      "start": 1,
+      "cut": 104,
+      "flash": 17,
+      "jump": 8,
+      "wipe": 1,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 137.8,
+    "tempo_alternatives": [
+      68.9,
+      275.6
+    ],
+    "rms_dbfs": -9.7,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.045,
+    "cuts_on_onset_ratio": 0.87,
+    "cuts_on_onset_chance": 0.928,
+    "cuts_on_beat_ratio": 0.221,
+    "cuts_on_beat_chance": 0.229,
+    "beat_synced_edit": false,
+    "sfx_count": 10
+  },
+  "packaging": {
+    "summary_zh": [
+      "贴纸/动图 静态贴纸/图片 1 处、动态贴纸/GIF 4 处",
+      "可能的音效卡点（信号候选，待确认）：贴纸出现 4 处、切镜 2 处"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 5
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 4,
+    "audio_sfx_event_count": 10
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

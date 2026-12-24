@@ -1,19 +1,35 @@
-# @半宅.films 113s 混剪（未完成）
+# 案例 2026-12-24_mixcut-113s：@半宅.films 113s 混剪（抖音"了不起的混剪"活动宣传片）
 
-- 抖音 ID：`7497242873256021248`，原片 `samples/douyin_7497242873256021248.mp4`（113s · 36MB）
-- 当前仅有：`rea-video-test/out_douyin_mixcut/storyboard.jpg`
-- 状态：🔴 **未完成拆解，不得引用任何统计数字**
+## 它是什么
+抖音官方混剪大赛宣传向混剪（@半宅.films 出品）。三段式情绪曲线：燃向影视名场面开局 → 温情剧情/黑白回忆 → 创作号召口号收尾。素材以**实拍电影/剧集片段**为骨架（《蓝色大门》《盗梦空间》《蜘蛛侠：纵横宇宙》等可辨认）+ 动画点缀 + **大量荧光绿大字报式图形字卡**承担叙事（金句戳点、段落转场）。
 
-## 阻塞记录
-1. 首次跑 `decompose` 在写音效切片 `cut_sfx` 时触发 Windows 线程耗尽 → 已修 `stems.py` 为 `DEVNULL` 并降 `--workers 2`。
-2. 二次跑到后段 OCR 报 `bad allocation` → 待用 `--no-ocr` 补跑。
+## 工具实测（breakdown.json / facts.json）
+| 指标 | 值 | 出处 |
+|---|---|---|
+| 时长 | 113.0s（1280×720） | breakdown.json |
+| 镜数 | 132（拆解后）/ 93 低置信待复核 | breakdown.json / review_tasks.json |
+| 均镜长 | 0.856s（中位 0.591s，最短 0.133s，最长 6.02s） | shots[].duration |
+| BGM | 137.8 BPM（summary 叙述口径） | summary |
+| 贴纸包装 | 5 处（1 静态 + 4 动态 GIF），其中 4 处跨切点 | packaging.stickers[] |
+| 音效锚定 | 4 处确定性锚定（ding/pop/whoosh，全卡在贴纸/字卡出现上） | packaging.sfx_anchored[] |
+| 离线画面来源判定 | "ai_video 71%"，置信度 0.544 | summary |
 
-## 补跑命令
-```bash
-cd "<WORKSPACE>/rea-video-test/rea-video-main"
-"<WORKSPACE>/rea-video-venv/Scripts/python.exe" -u -m rea_video -v decompose \
-  "<WORKSPACE>/samples/douyin_7497242873256021248.mp4" \
-  -o "<WORKSPACE>/rea-video-test/out_douyin_mixcut" \
-  --no-vlm --no-stems --no-asr --no-speakers --no-moments --no-ocr --workers 2 --lang zh
-```
-完成后跑 `tools/archive_case.py` 归档并补写本文件。
+## 人工看图结论（抽样 10/132，未全量并入）
+- 原尺寸抽帧 001/006/020/037/050/064/089/104/118/128 + storyboard 全览
+- **实拍影视 5、图形字卡 4、动画渲染 1、AI 生成 0**
+- **工具的"ai_video 71%"判定几乎全错**：真人电影镜头（可辨认莱昂纳多、《蓝色大门》片名字样）被像素统计误判为 AI——抖音转码+电影调色+胶片颗粒再次骗过离线特征（与 shanxi-arch、autoclip-baseline 的误判同型，evidence-first 规律第 4 例）
+- 蜘蛛侠片段确认为动画渲染（工具此处判对了）
+
+## 可学
+1. **图形字卡当叙事骨架**：字卡不只是包装，承担金句戳点（引号贴纸+黑白影像反差）、段落转场（大字报）、收尾号召（搜索框 UI）三种叙事功能——autoclip 包装类风格（packaging 画像）的直接参考
+2. **快切钩子开场**：前 6 秒 6-7 镜（均镜<1s）+ 红底标题卡，先情绪后信息
+3. **音效卡贴纸**：4 处 sfx 全部锚定在贴纸/字卡出现时刻（确定性锚定，工具抓对了）——autoclip 的 sfx 锚定可对表
+4. **多源素材靠包装统一**：各片段保留原片调色（胶片/黑白/高饱和动画），视觉识别统一交给高饱和荧光绿包装层
+
+## 别学/避坑
+1. **影视版权素材不可搬运**：全片是电影片段拼剪，只有官方活动背书才能这么用——autoclip 音乐红线同理，素材层也要避开影视原片
+2. **离线像素判定在该类型上全面失效**：此片 71% "AI" 判定无一条抽样本获支持——凡"AI/实拍"结论必须看图，这类混剪离线置信度直接作废
+3. 拆解时 OCR 被 bad allocation 阻断过——113s 长片建议直接 `--no-ocr`（字卡文字可看图补录）
+
+## 复核状态
+抽样看图 10/132（原尺寸帧），未全量并入；story/aspects 已 apply-review 并入。

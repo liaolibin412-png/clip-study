@@ -18,8 +18,20 @@ OWNER, REPO = "liaolibin412-png", "clip-study"
 API = "https://api.github.com"
 
 
+def _git_exe():
+    """PATH 里的 Git\\cmd 在本机是空壳；找真实 git（与 auto_learn 同款兜底）。"""
+    import shutil
+    g = shutil.which("git")
+    if g:
+        return g
+    for cand in (r"C:\Users\Administrator\.qoderworkcn\bin\git\bin\git.exe",):
+        if Path(cand).exists():
+            return cand
+    raise RuntimeError("git 不可用：无法执行 API 降级推送所需的本地 git 命令")
+
+
 def git(*args, check=True):
-    return subprocess.run(["git", *args], cwd=ROOT, check=check,
+    return subprocess.run([_git_exe(), *args], cwd=ROOT, check=check,
                           text=True, encoding="utf-8", capture_output=True).stdout.strip()
 
 
