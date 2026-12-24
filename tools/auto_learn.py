@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""一键自动学习管道（用户只管发链接/视频，其余由 AI 自动执行）。
+
+把一次 rea-video 逐镜拆解的产出串成完整闭环：
+  1. archive_case.py  -> cases/<case_id>/facts.json + 轻量证据（自动脱敏）
+  2. notes.md         -> 脱敏后落库；同时双写到 autoclip 运行时知识库 demo/kb/
+  3. INDEX.md         -> 局部插入案例行（数字来自 facts.json，不手写）
+  4. git commit/push  -> 同步到公开 GitHub 仓库
+
+用法：
+  python auto_learn.py --out-dir <rea-video输出> --case-id <id> \\
+      --title "<作者+标题>" --source "<原片路径>" \\
+      --status "<拆解与复核状态>" --reviewed-by "<复核方式>" --notes "<notes.md>"
+"""
+import argparse
+import re
+import subprocess
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+WORKSPACE = ROOT.parent
+TOOLS = ROOT / "tools"
+KB_DIR = Path(r"F:\workbuddy\2026-10-29-15-40-59\demo\kb")
+sys.path.insert(0, str(TOOLS))
+from archive_case import sanitize_path  # noqa: E402
+
+
+def run(cmd, check=True, capture=False, cwd=None):
+    r = subprocess.run(cmd, text=True, encoding="utf-8", errors="replace",
+                       capture_output=capture, cwd=cwd)
+    if check and r.returncode != 0:
+        raise RuntimeError(f"命令失败({r.returncode}): {' '.join(map(str, cmd))}\n{r.stdout}\n{r.stderr}")
+    return r
+
+
+def sanitize_text(s: str) -> str:
+    """公开仓库脱敏；本机绝对路径统一替换为 <WORKSPACE>/... 或本地原片占位。"""
+    s = re.sub(r"[A-Za-z]:[/\\]workbuddy[/\\][^/\\]+[/\\][^/\\]+[/\\]", "<WORKSPACE>/", s)
+    s = re.sub(r"[A-Za-z]:[/\\]([^/\s\\\"'）)，,。]+)", r"用户本地原片（不入库）/\1", s)
+    return s
+
+
+def sync_kb(case_id: str, notes_path: Path, force: bool = False) -> str:
+    """双写到运行时知识库；不覆盖外部 AI 已写的同名笔记。"""
+    if not KB_DIR.exists():
+        return "SKIP(运行时知识库目录不存在)"
+    slug = case_id.split("_", 1)[-1]
+    day = case_id.split("_", 1)[0].replace("-", "")
+    target = KB_DIR / f"拉片笔记_{slug}_{day}.md"
+    if target.exists() and not force:
+        return f"SKIP(已存在，不覆盖外部写入): {target.name}"
+    body = notes_path.read_text(encoding="utf-8")
+    header = (f"> 自动学习管道同步 · 案例 `{case_id}` · 原始证据见 "
+              f"`clip-study/cases/{case_id}/` 与公开仓库\n\n")
+    target.write_text(header + body, encoding="utf-8")
+    return f"WRITTEN: {target.name}"
+
+
+def update_index(case_id: str):
+    row = run([sys.executable, str(TOOLS / "maintain.py"), "index-row", case_id],
+              check=True, capture=True).stdout.strip()
+    idx = ROOT / "INDEX.md"
+    txt = idx.read_text(encoding="utf-8")
+    if case_id in txt:
+        return "INDEX 已含该案例，跳过"
+    lines = txt.splitlines()
+    # 找「## 已归档案例」后的表格最后一行，局部插入
+    start = next(i for i, l in enumerate(lines) if l.strip() == "## 已归档案例")
+    end = next(i for i in range(start + 1, len(lines)) if lines[i].startswith("## "))
+    insert_at = max(i for i in range(start, end) if lines[i].startswith("|"))
+    lines.insert(insert_at + 1, row)
+    idx.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return "INDEX 已局部插入一行"
+
+
+def push_github(case_id: str):
+    r = run(["git", "status", "--porcelain"], cwd=ROOT, capture=True)
+    if not r.stdout.strip():
+        return "无变更，未推送"
+    run(["git", "add", "-A"], cwd=ROOT)
+    run(["git", "commit", "-q", "-m", f"learn: 自动归档 {case_id}"], cwd=ROOT)
+    # 优先 git 协议；代理不支持 github.com CONNECT 时自动降级到 API 通道
+    p = run(["git", "push", "-q", "origin", "main"], cwd=ROOT, check=False, capture=True)
+    if p.returncode == 0:
+        return "已推送公开仓库(git)"
+    fb = run([sys.executable, str(TOOLS / "gh_api_push.py"), str(ROOT)],
+             cwd=ROOT, check=False, capture=True)
+    if fb.returncode == 0:
+        return "已推送公开仓库(API降级)"
+    return f"WARN: 推送失败，本地已提交，下次自动学习会补推 ({fb.stderr.strip()[:120]})"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out-dir", required=True)
+    ap.add_argument("--case-id", required=True)
+    ap.add_argument("--title", default="")
+    ap.add_argument("--source", default="")
+    ap.add_argument("--status", default="完整拆解")
+    ap.add_argument("--reviewed-by", default="")
+    ap.add_argument("--notes", help="本人/AI 写好的 notes.md 路径；会脱敏后落库")
+    ap.add_argument("--force-kb", action="store_true", help="允许覆盖运行时知识库同名笔记")
+    ap.add_argument("--no-push", action="store_true")
+    args = ap.parse_args()
+
+    out_dir = Path(args.out_dir)
+    case_id = args.case_id
+    # 1. 归档事实与证据
+    cmd = [sys.executable, str(TOOLS / "archive_case.py"), str(out_dir), case_id,
+           "--title", args.title or case_id,
+           "--source", sanitize_path(args.source),
+           "--status", args.status,
+           "--reviewed-by", args.reviewed_by or "未标注"]
+    print("[1/4] 归档:", run(cmd, capture=True).stdout.strip())
+
+    # 2. notes 脱敏落库 + 双写运行时知识库
+    kb_msg = "SKIP(未提供 notes)"
+    if args.notes:
+        src = Path(args.notes)
+        if src.exists():
+            dest = ROOT / "cases" / case_id / "notes.md"
+            dest.write_text(sanitize_text(src.read_text(encoding="utf-8")), encoding="utf-8")
+            kb_msg = sync_kb(case_id, dest, force=args.force_kb)
+        else:
+            kb_msg = f"WARN(notes 不存在): {src}"
+    print("[2/4] 运行时知识库双写:", kb_msg)
+
+    # 3. 索引
+    print("[3/4] 索引:", update_index(case_id))
+
+    # 4. GitHub 推送
+    msg = "SKIP(--no-push)" if args.no_push else push_github(case_id)
+    print("[4/4] GitHub:", msg)
+    print(f"DONE {case_id} | 运行时生效={'WRITTEN' in kb_msg} | 公开档案={'已推送' in msg}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,9 +1,9 @@
 {
   "case_id": "2026-12-24_autoclip-baseline",
   "title": "autoclip 自产成片基线 b67a72bca5",
-  "source": "<WORKSPACE>/autoclip/outputs/b67a72bca5/final.mp4",
+  "source": "<WORKSPACE>/outputs/b67a72bca5/final.mp4",
   "status": "完整拆解+全量人工看图复核apply-review",
-  "archived_from": "F:\\workbuddy\\2026-12-01-15-52-58\\rea-video-test\\out_b67a72bca5",
+  "archived_from": "<WORKSPACE>/out_b67a72bca5",
   "source_meta": {
     "filename": "final.mp4",
     "sha256_head": "645ff7847483b7018679cf754950b9927c0c8003e9d6c759c15c77d2a90d3252",

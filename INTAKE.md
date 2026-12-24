@@ -45,26 +45,32 @@ python -m rea_video summary "<WORKSPACE>/rea-video-test/out_<slug>/breakdown.jso
 - 没做全量复核就如实写「抽样看图 / 未全量并入」，不要编造结论。
 - 若遇到快速卡点片，另做独立 OpenCV 帧差 + 节拍网格搜索（见 `patterns/beat-grid.md`）。
 
-## 4. 归档到本库
+## 4. 一键归档 + 双写 + 推送（自动学习管道）
+
+先写好 `cases/<case_id>/notes.md`（它是什么、工具实测、人工看图结论、可学、别学/避坑），然后只跑一条命令：
 
 ```bash
-python clip-study/tools/archive_case.py \
-  "<WORKSPACE>/rea-video-test/out_<slug>" \
-  "YYYY-MM-DD_<slug>" \
+python clip-study/tools/auto_learn.py \
+  --out-dir "<WORKSPACE>/rea-video-test/out_<slug>" \
+  --case-id "YYYY-MM-DD_<slug>" \
   --title "<作者+标题>" --source "<原片绝对路径>" \
-  --status "<拆解与复核状态>" --reviewed-by "<复核方式>"
+  --status "<拆解与复核状态>" --reviewed-by "<复核方式>" \
+  --notes "cases/YYYY-MM-DD_<slug>/notes.md"
 ```
-脚本自动生成 `facts.json` 并复制 `VIDEO.md` / `report.html` / `report.md` / `storyboard.jpg` /
-`sfx_check.md` / **已填写**的 `review_answers.json`（空模板不复制）。
 
-然后手写 `cases/YYYY-MM-DD_<slug>/notes.md`：它是什么、工具实测、人工看图结论、可学、别学/避坑。
+它会自动完成四件事，**用户无需参与**：
+1. `archive_case.py` 脱敏生成 `facts.json` 并复制 `VIDEO.md` / `report.html` / `report.md` / `storyboard.jpg` /
+   `sfx_check.md` / **已填写**的 `review_answers.json`（空模板不复制）；
+2. 把 `notes.md` 脱敏后**双写到 `autoclip` 运行时知识库** `<WORKSPACE>/../demo/kb/拉片笔记_<slug>_<日期>.md`
+   （生效源，不覆盖外部 AI 已写的同名文件）；
+3. 用 `maintain.py index-row` 从 `facts.json` 生成表格行，局部插入 `INDEX.md`（不手写数字）；
+4. `git commit && git push` 同步到公开 GitHub 仓库。
 
-## 5. 更新索引与规律
+## 5. 规律沉淀（按需）
 
-- 用 `python clip-study/tools/maintain.py index-row "YYYY-MM-DD_<slug>"` 生成表格行，局部插入 `INDEX.md`（不手写数字）；
-- 若出现**跨 2 条以上案例复现**的新规律，在 `patterns/` 新增一条，写明实测来源、适用边界、落地模块与优先级；
-- 跑 `python clip-study/tools/maintain.py status` 体检，确认无缺失；
-- 把新增/修改的 `*.md` 同步到资料库文件夹「拉片学习库」，原片与大文件不上传。
+- 只有**跨 2 条以上案例复现**的新规律才在 `patterns/` 新增一条，写明实测来源、适用边界、落地模块与优先级；
+- 若涉及剪辑参数/审计阈值变化，必须同步写到运行时知识库（生效源），仅写公开档案不生效；
+- 跑 `python clip-study/tools/maintain.py status` 体检，确认无缺失。
 
 ## 命名约定
 - 案例目录：`YYYY-MM-DD_<slug>`，`slug` 用简短英文标识（如 `shanxi-arch`、`xinjiang-86cuts`）。
