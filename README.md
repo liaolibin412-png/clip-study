@@ -61,10 +61,18 @@ python clip-study/tools/maintain.py status
 python clip-study/tools/maintain.py index-row YYYY-MM-DD_<slug>
 ```
 
+**同步到公开 GitHub 仓库**（本目录即 git 仓库，已绑定 `origin`）：
+```bash
+cd clip-study
+git add -A && git commit -m "new case: <案例名>" && git push
+```
+推送前无需手动脱敏：`tools/archive_case.py` 会自动把本机绝对路径改写成 `<WORKSPACE>/...`，
+`.gitignore` 会拦住原片、全量 `breakdown.json`、切片图与虚拟环境。
+
 **三条维护约定**：
 1. 规律（`patterns/`）只有**跨 2 条以上案例复现**才新增，单条片子的做法只写在对应 `notes.md`，避免把个例当通则。
 2. `INDEX.md` 的数字一律来自 `facts.json`，新增时局部插入，不重写已有内容。
-3. 资料库在线版只同步 `*.md`（目前 11 份）；原片与重型拆解产物留在库外，不要上传。
+3. 资料库在线版只同步 `*.md`；原片与重型拆解产物留在库外，不上传。
 
 ## 公开仓库与本地工作区
 
