@@ -88,6 +88,8 @@ def push_github(case_id: str):
     fb = run([sys.executable, str(TOOLS / "gh_api_push.py"), str(ROOT)],
              cwd=ROOT, check=False, capture=True)
     if fb.returncode == 0:
+        # 若 git 协议恢复，顺手对齐本地 remote-tracking ref（失败不影响远端）
+        run(["git", "fetch", "-q", "origin", "main"], cwd=ROOT, check=False, capture=True)
         return "已推送公开仓库(API降级)"
     return f"WARN: 推送失败，本地已提交，下次自动学习会补推 ({fb.stderr.strip()[:120]})"
 
