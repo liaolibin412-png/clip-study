@@ -1,0 +1,84 @@
+{
+  "case_id": "2026-12-25_gle-guizhou",
+  "title": "@长安范儿《黔山贵水，自由“奔驰”》全新长轴距GLE贵州自驾",
+  "source": "<WORKSPACE>/douyin_7690112631060356026.mp4",
+  "status": "完整拆解+全量看图165/165并入(改判43，1个分歧未改判)",
+  "archived_from": "<WORKSPACE>/out_gle-guizhou",
+  "source_meta": {
+    "filename": "douyin_7690112631060356026.mp4",
+    "sha256_head": "b87e0648d2774da8464277e77bba0529beb31ee00afc393df51cd69ca7fb85d8",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 287.267,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 95% + 代码/模板渲染 5%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（272.4s）；声音：人声 + BGM 99.4BPM（待确认，倾向现成曲库配乐） + 可能的音效 59 处（信号候选，待确认）；剪辑包装：字幕 137 句、花字 1 处、文字标注 126 处、贴纸/动图 15 处、可能有 46 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.8,
+  "reviewed_by_human": "研数(全量看图165/165：storyboard+原尺寸3列分组拼图11组)",
+  "shots": {
+    "count": 165,
+    "avg_duration_s": 1.741,
+    "median_duration_s": 1.6,
+    "min_duration_s": 0.167,
+    "max_duration_s": 6.5,
+    "transitions": {
+      "start": 1,
+      "cut": 154,
+      "flash": 3,
+      "whip": 1,
+      "blur": 4,
+      "wipe": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 99.4,
+    "tempo_alternatives": [
+      49.7,
+      198.8
+    ],
+    "rms_dbfs": -19.6,
+    "peak_dbfs": -0.2,
+    "silence_ratio": 0.014,
+    "cuts_on_onset_ratio": 0.884,
+    "cuts_on_onset_chance": 0.952,
+    "cuts_on_beat_ratio": 0.207,
+    "cuts_on_beat_chance": 0.174,
+    "beat_synced_edit": false,
+    "sfx_count": 18
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 137 句（中部/底部，最多 2 行）：灰字、字高 5.6%；入场：直接出现×85、淡入×23、缩放弹出×6、滑入×6；说到关键词时变色",
+      "花字 1 处（字号大、倾斜）：「17:170」",
+      "文字标注 126 处（其中 3 个跟着物体移动）：「抖音」、「抖音号: CHANGANFA」、「Q长安范儿」、「抖音」、「CLELST」、「人人」等",
+      "贴纸/动图 动态贴纸/GIF 15 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 32 处、贴纸出现 8 处、字幕出现 6 处、切镜 2 处",
+      "按台词定位 14 处（换文案时跟着这句话走，不按原秒数放）：动态贴纸/GIF → 「循着乌江的粼粼波光缓缓前行」开始后 0.0s、动态贴纸/GIF → 「乌江寨便撞入眼底」开始后 1.1s、动态贴纸/GIF → 「江水环拥层层吊脚楼」说完后 0.6s等",
+      "常驻图层 20 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–282.3s（5 段）、文字标注「抖音号: CHANGANFA」 0.0–4.9s、文字标注「Q长安范儿」 28.7–118.4s（3 段）、文字标注「周阳」 42.9–45.3s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 130,
+        "subtitle": 137,
+        "scene": 62,
+        "huazi": 1
+      },
+      "stickers": 15
+    },
+    "subtitle_cues": 137,
+    "subtitle_mean_chars": 8.1,
+    "subtitle_median_chars": 7,
+    "subtitle_max_chars": 23,
+    "sfx_anchored_count": 41,
+    "audio_sfx_event_count": 18
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

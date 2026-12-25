@@ -1,0 +1,107 @@
+{
+  "case_id": "2026-12-25_sfx-formula",
+  "title": "小柒教剪辑《一个万能音效公式搞定90%配乐衔接》",
+  "source": "https://v.douyin.com/8rDp-6vSj1s/",
+  "status": "待看图复核",
+  "archived_from": "<WORKSPACE>/out_sfx-formula",
+  "source_meta": {
+    "filename": "douyin_7705380603218201865.mp4",
+    "sha256_head": "091bc6b802779a44afa6772dff9e4005480466573bfa3e14f5ff781ea25e42eb",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 174.033,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 59% + AI 生成视频 24% + 3D 渲染 15% + 实拍 2%；叠加层：动态贴纸/GIF、图形贴片（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（3.7s）；声音：人声 + 可能的音效 25 处（信号候选，待确认）；剪辑包装：贴纸/动图 1 处",
+  "confidence": 0.524,
+  "reviewed_by_human": "QwenWork",
+  "shots": {
+    "count": 63,
+    "avg_duration_s": 2.762,
+    "median_duration_s": 1.567,
+    "min_duration_s": 0.233,
+    "max_duration_s": 17.4,
+    "transitions": {
+      "start": 1,
+      "cut": 51,
+      "blur": 3,
+      "spin": 1,
+      "flash": 1,
+      "jump": 4,
+      "dissolve": 1,
+      "glitch": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -17.0,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.032,
+    "cuts_on_onset_ratio": 0.855,
+    "cuts_on_onset_chance": 0.906,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": 22
+  },
+  "packaging": {
+    "summary_zh": [
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "可能的音效卡点（信号候选，待确认）：切镜 5 处"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 12
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 3,
+    "audio_sfx_event_count": 22
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  },
+  "verdict_verified": false,
+  "verdict_caveat": "confidence 0.524 落在屏录教程失真带(第9例)；工具判 代码59%/AI24%/3D15%/实拍2% 不可引用。镜数63/时间轴/字幕文本不受影响",
+  "key_findings": {
+    "formula": "riser+whoosh+hit (#55 原帧逐字)",
+    "search_insight": "#40 反例：剪映音效库搜『嗖』只得 唰/嗖嗖/啵1/啾 等零散拟声",
+    "sfx_taxonomy_21": [
+      "Whoosh/Swish",
+      "Hit/Impact",
+      "Boom",
+      "Riser",
+      "Drop/Sub Drop",
+      "Slinger",
+      "Swell",
+      "Drone",
+      "Glitch",
+      "Click",
+      "Pop",
+      "Typing",
+      "Beep",
+      "Zap/Electric",
+      "Metal Clang",
+      "Footstep",
+      "Heartbeat",
+      "Crowd Cheer",
+      "Laugh Track",
+      "Explosion",
+      "Gunshot"
+    ],
+    "cuts_on_onset": {
+      "actual": 0.855,
+      "chance": 0.906,
+      "note": "低于随机→音效后期铺转场，不卡BGM起音"
+    },
+    "unblocks": "T07 声音强调号 长期卡『缺音效库』，本条首次给出资产规格"
+  }
+}
