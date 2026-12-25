@@ -3,6 +3,7 @@
 - 链接：https://v.douyin.com/HL_lXe4IFXw/
 - 互动（分享页实测）：点赞 234 / 收藏 163（收藏点赞比 69.7%）/ 分享 42 / 评论 21
 - 分类：**教程类 / 原理讲解**——字幕、音效、画面来源判定不进成片基准（见 `patterns/tutorial-vs-film.md`）
+- 规律归属：与 `2026-12-25_progressive-editing` 跨 2 例互证，定量锚点已并入 [`patterns/pace-curve.md`](../../patterns/pace-curve.md)（节奏是曲线而非单一速度），故不另建 `patterns/info-density.md`；同时更正该文件原先引用的离线素材构成误判。
 
 ## 它是什么
 
