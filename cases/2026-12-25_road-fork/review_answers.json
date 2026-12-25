@@ -1,0 +1,1910 @@
+{
+ "by": "研数(全量看图37/37：storyboard+原尺寸3列分组拼图1组+原尺寸2列放大拼图2组+7张原尺寸关键镜；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-0.17",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "金色逆光云海与沙丘脊线极速闪切（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "0.17-0.33",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "草原木栈道与远山，云影掠过（延时感，0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "0.33-0.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "山脊上Microts小屋与蓝天白云（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "0.50-0.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "金色草甸与远山横移（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "0.67-0.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "日照金山雪峰与深蓝湖面（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "0.83-1.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "云雾中的雪山与石砌古墙遗迹（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "1.00-1.17",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "落日金光穿透云层照亮山谷（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "1.17-1.33",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "赤褐色砂岩地貌与山脊行人（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "1.33-1.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "绿色草原与蓝天白云（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "1.50-1.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "雪山山脊与翻涌云海（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "1.67-1.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "金黄草坡与深绿山谷分界（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "1.83-2.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "夕照下赤色褶皱山体（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "2.00-2.17",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "橙红沙丘脊线与极小行人（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "2.17-2.34",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "绿色海面与地平线小舟（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "2.34-2.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "火焰/熔岩火花升腾（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "2.50-2.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "碧海与沙洲上的极小行人（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "2.67-2.79",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "彩色涂鸦隧道前背背包的行人（0.125s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "2.79-2.92",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "雪山下黑色山脊与翻卷云浪（0.125s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "2.92-3.09",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "火山喷发烟柱与远山（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "3.09-3.25",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "岩壁瀑布与峡谷水流（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "3.25-3.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "海面浮标/渔排俯拍（0.167s）",
+   "narrative": {
+    "role": "0–3.5s 24fps 极速闪切钩子（21 镜 × 0.125–0.167s）",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "3.50-4.42",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "黑沙滩海浪与极小小人（0.918s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "4.42-5.30",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "冰洞口框住的浮冰与海面（0.876s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "5.30-6.01",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "海浪拍打黑色礁石与白色浪花（0.709s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "6.01-7.38",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "暴风雪冰原中独行者与崖壁（1.376s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "7.38-9.22",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "日落剪影岩石与天空余晖（1.835s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "9.22-9.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "雪地上展翅的白色海鸟与黑色冰脊（0.709s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "9.93-10.72",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "冰岛蓝冰洞内小人剪影与蓝色冰壁（0.792s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "10.72-11.55",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "粉紫晚霞中的路口路牌与行人（0.834s，扣题「故事停在路口，我们各自远游」）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "11.55-13.72",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "雪原上极小橙色人影与粉色天际线（2.169s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "13.72-14.35",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "黄昏热气球升于城镇上空（0.626s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "14.35-14.97",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "橙衣旅人背对镜头俯瞰灯火城镇（0.626s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "14.97-16.06",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "暮色雪原与远处蓝色山脉（1.084s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "16.06-17.02",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "雪山下黑色巨石与岩顶人影（0.959s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "17.02-18.35",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "金色霞光中的帆船/海面光柱（1.335s）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_036",
+   "time": "18.35-19.60",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山/沙丘/火山/冰洞/海浪/城镇灯火的真实地形透视与光影连续，人物衣着与动作符合物理，仅左上角有常驻抖音水印；离线「待确认 61% + 3D 20%」把电影级调色与自然光误判为合成"
+   ],
+   "description": "洞穴拱门框住的落日与小人剪影（1.251s，结尾情绪高潮）",
+   "narrative": {
+    "role": "3.5–19.60s 慢速风景/独行者叙事段",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_037",
+   "time": "19.60-22.61",
+   "label_probs": {
+    "code_render": 1.0
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯图形界面关注卡，无实拍画面；离线判 code_render 正确"
+   ],
+   "description": "抖音关注卡：头像、抖音号 X小旭0909、搜索按钮与抖音标识",
+   "narrative": {
+    "role": "平台关注卡",
+    "point": "以「路口各自远游」的离散地理意象串全片，前 3.5s 闪切铺开世界，后段放慢到独行者与天地对照"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "",
+  "hook": "",
+  "highlights": [
+   ""
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
