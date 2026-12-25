@@ -1,0 +1,128 @@
+{
+  "case_id": "2026-12-25_three-openings",
+  "title": "陨辰 第38期：常见的三种开场效果",
+  "source": "https://v.douyin.com/180zwokclF4/",
+  "status": "待看图复核",
+  "archived_from": "<WORKSPACE>/out_three-openings",
+  "source_meta": {
+    "filename": "douyin_7700861273185013035.mp4",
+    "sha256_head": "32da0501a7646f8079b673383a820f618b228aeda6ed604fbf973f5bbeeff895",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 99.1,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 70% + 实拍 16% + AI 生成视频 9% + 3D 渲染 5%；叠加层：图形贴片、静态贴纸（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（16.3s）；声音：人声 + BGM 127.6BPM（待确认，倾向现成曲库配乐） + 可能的音效 18 处（信号候选，待确认）；剪辑包装：贴纸/动图 1 处、可能有 1 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.666,
+  "reviewed_by_human": "QwenWork",
+  "shots": {
+    "count": 29,
+    "avg_duration_s": 3.417,
+    "median_duration_s": 2.4,
+    "min_duration_s": 0.333,
+    "max_duration_s": 13.633,
+    "transitions": {
+      "start": 1,
+      "cut": 11,
+      "jump": 14,
+      "blur": 2,
+      "wipe": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 127.6,
+    "tempo_alternatives": [
+      63.8,
+      255.2
+    ],
+    "rms_dbfs": -13.6,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.027,
+    "cuts_on_onset_ratio": 0.821,
+    "cuts_on_onset_chance": 0.927,
+    "cuts_on_beat_ratio": 0.286,
+    "cuts_on_beat_chance": 0.225,
+    "beat_synced_edit": false,
+    "sfx_count": 15
+  },
+  "packaging": {
+    "summary_zh": [
+      "贴纸/动图 静态贴纸/图片 1 处",
+      "可能的音效卡点（信号候选，待确认）：切镜 5 处、贴纸消失 1 处"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 7
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 3,
+    "audio_sfx_event_count": 15
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  },
+  "verdict_verified": false,
+  "verdict_caveat": "confidence 0.666，仍属屏录教程失真型；素材归类不可引用。手法步骤(画面标注逐字)与时间轴数据可用",
+  "critical_correction": {
+    "issue": "shot #29 (96.10-99.10, exactly 3.00s) is Douyin auto follow-guide end card, not author edit",
+    "cross_case_signal": "annual-bgm 末镜亦为 exactly 3.00s -> 两次独立观测：末镜恰好3.00s ≈ 平台片尾卡",
+    "clean_metrics": {
+      "shots": 28,
+      "content_dur_s": 96.1,
+      "avg_s": 3.432,
+      "median_s": 2.4,
+      "max_s": 13.63
+    },
+    "note": "均镜长3.43s/最长13.63s 是教程体裁正常形态，不作成片节奏标准"
+  },
+  "engine_capability_gap": {
+    "present_filters": {
+      "scale": 7,
+      "format": 5,
+      "setpts": 2,
+      "gblur": 2,
+      "eq": 2,
+      "split": 2,
+      "crop": 1,
+      "overlay": 1,
+      "boxblur": 1,
+      "noise": 1
+    },
+    "missing_filters": {
+      "zoompan": 0,
+      "blend": 0,
+      "alphamerge": 0
+    },
+    "recipe_fx": "HTML 文字卡渲染系统(node/npx+Edge+fx_cards.py 已验片池)，非视频合成层",
+    "transitions_available": [
+      "dissolve",
+      "black"
+    ],
+    "conclusion": "三种开场效果当前引擎一个都做不出来；正片叠底(blend=multiply)单滤镜可实现，性价比最高"
+  },
+  "opening_effects": [
+    {
+      "name": "文字穿越开场",
+      "shots": "2-8",
+      "needs": "alphamerge/geq mask + keyframe"
+    },
+    {
+      "name": "画面缩放开场",
+      "shots": "9-16",
+      "needs": "zoompan or scale/crop with t expression"
+    },
+    {
+      "name": "素材效果开场",
+      "shots": "17-28",
+      "needs": "blend=all_mode=multiply"
+    }
+  ]
+}
