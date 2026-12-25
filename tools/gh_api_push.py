@@ -73,35 +73,76 @@ def has_object(sha):
                           cwd=ROOT, capture_output=True).returncode == 0
 
 
+def local_tree():
+    """本地 HEAD 的 {path: blob_sha}。用默认 ls-tree 输出（mode type sha\\tpath），
+    不依赖 --format 的转义行为。"""
+    out = git("ls-tree", "-r", "HEAD")
+    m = {}
+    for ln in out.splitlines():
+        head, _, pth = ln.partition("\t")
+        parts = head.split()
+        if len(parts) == 3 and pth:
+            m[pth.strip('"')] = parts[2]
+    return m
+
+
+def remote_tree_paths(sha):
+    """远端 commit 的 tree（递归），返回 ({path: blob_sha}, tree_sha, 是否被截断)。"""
+    commit = api("GET", f"/repos/{OWNER}/{REPO}/git/commits/{sha}", None, TOKEN)
+    tree_sha = commit["tree"]["sha"]
+    t = api("GET", f"/repos/{OWNER}/{REPO}/git/trees/{tree_sha}?recursive=1", None, TOKEN)
+    m = {e["path"]: e["sha"] for e in t.get("tree", []) if e.get("type") == "blob"}
+    return m, tree_sha, bool(t.get("truncated"))
+
+
+TOKEN = None
+
+
 def main():
+    global TOKEN
     if git("status", "--porcelain"):
         raise RuntimeError("工作区有未提交改动，请先 commit")
-    tok = token()
-    parent = api("GET", f"/repos/{OWNER}/{REPO}/git/ref/heads/main", None, tok)["object"]["sha"]
+    TOKEN = token()
+
+    # 关键修复：以远端 head 的 tree 为 base_tree，只上传内容确实不同的路径，且不做删除。
+    # 旧实现当远端 commit 不在本地历史时会 base_tree=None 全量重建 tree，
+    # 从而静默丢弃「远端有、本地无」的文件（并发协作者的新案例会被抹掉）。
+    parent = api("GET", f"/repos/{OWNER}/{REPO}/git/ref/heads/main", None, TOKEN)["object"]["sha"]
     message = git("log", "-1", "--format=%B")
 
-    # 本地有该对象则只推增量；否则全量同步（保证内容一致，不依赖 git 网络）
-    if has_object(parent):
-        changed = [p for p in git("diff", "--name-only", parent, "HEAD").splitlines() if p]
-        base_tree = api("GET", f"/repos/{OWNER}/{REPO}/git/commits/{parent}", None, tok)["tree"]["sha"]
-    else:
-        changed = [p for p in git("ls-tree", "-r", "--name-only", "HEAD").splitlines() if p]
-        base_tree = None
+    rmap, base_tree, truncated = remote_tree_paths(parent)
+    lmap = local_tree()
+    if not lmap:
+        raise RuntimeError("本地 HEAD 文件表为空（ls-tree 解析失败），拒绝推送以免误报成功")
+    if not rmap:
+        raise RuntimeError("远端 tree 表为空，拒绝推送")
+    if truncated:
+        raise RuntimeError("远端 tree 递归结果被截断，差异集不可靠，拒绝推送（请改用 git 协议或先 fetch）")
+
+    changed = [p for p, s in lmap.items() if rmap.get(p) != s]
+    remote_only = [p for p in rmap if p not in lmap]
+    print(f"远端 {len(rmap)} 文件 / 本地 {len(lmap)} / 待上传 {len(changed)} / 远端独有(保留不动) {len(remote_only)}")
+    if len(changed) > 150:
+        raise RuntimeError(f"差异文件过多({len(changed)})，疑似本地历史落后，先 fetch/rebase 再推")
 
     entries = []
     for rel in changed:
-        data = (ROOT / rel).read_bytes()
+        fp = ROOT / rel
+        if not fp.is_file():
+            continue
         blob = api("POST", f"/repos/{OWNER}/{REPO}/git/blobs",
-                   {"content": base64.b64encode(data).decode("ascii"), "encoding": "base64"}, tok)
+                   {"content": base64.b64encode(fp.read_bytes()).decode("ascii"),
+                    "encoding": "base64"}, TOKEN)
         entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": blob["sha"]})
-    body = {"tree": entries}
-    if base_tree:
-        body["base_tree"] = base_tree
-    tree = api("POST", f"/repos/{OWNER}/{REPO}/git/trees", body, tok)
+    if not entries:
+        print("API_PUSH_OK files=0（远端已与本地一致）")
+        return
+    tree = api("POST", f"/repos/{OWNER}/{REPO}/git/trees",
+               {"tree": entries, "base_tree": base_tree}, TOKEN)
     commit = api("POST", f"/repos/{OWNER}/{REPO}/git/commits",
-                 {"message": message, "tree": tree["sha"], "parents": [parent]}, tok)
+                 {"message": message, "tree": tree["sha"], "parents": [parent]}, TOKEN)
     api("PATCH", f"/repos/{OWNER}/{REPO}/git/refs/heads/main",
-       {"sha": commit["sha"], "force": False}, tok)
+        {"sha": commit["sha"], "force": False}, TOKEN)
 
     # 尝试对齐本地 remote-tracking ref；git 协议不可用时跳过，不影响远端结果
     if has_object(commit["sha"]):
