@@ -1,0 +1,76 @@
+{
+  "case_id": "2026-12-25_universal-opening",
+  "title": "@泪白学剪辑 万能开场来啦（剪映9种开场教程）",
+  "source": "<WORKSPACE>/douyin_7709873681937532901.mp4",
+  "status": "完整拆解+全量看图7/7",
+  "archived_from": "<WORKSPACE>/out_universal-opening",
+  "source_meta": {
+    "filename": "douyin_7709873681937532901.mp4",
+    "sha256_head": "a2d5ac71d46ba36d83f01a3f2161e82f3dbacda197fa978b3dc44034142e219b",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 17.8,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 47% + 代码/模板渲染 39% + 3D 渲染 14%（其中 47% 时长实拍还是 AI 证据不足，待确认）；叠加层：文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（8.4s）；声音：BGM 129.2BPM（待确认，倾向现成曲库配乐） + 可能的音效 11 处（信号候选，待确认）；剪辑包装：花字 1 处、文字标注 18 处、可能有 8 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.606,
+  "reviewed_by_human": "研数(全量看图7/7：storyboard+原尺寸帧)",
+  "shots": {
+    "count": 7,
+    "avg_duration_s": 2.543,
+    "median_duration_s": 3.0,
+    "min_duration_s": 0.667,
+    "max_duration_s": 3.933,
+    "transitions": {
+      "start": 1,
+      "wipe": 2,
+      "cut": 4
+    }
+  },
+  "audio": {
+    "tempo_bpm": 129.2,
+    "tempo_alternatives": [
+      64.6,
+      258.4
+    ],
+    "rms_dbfs": -10.6,
+    "peak_dbfs": -0.2,
+    "silence_ratio": 0.144,
+    "cuts_on_onset_ratio": 0.833,
+    "cuts_on_onset_chance": 0.937,
+    "cuts_on_beat_ratio": 0.5,
+    "cuts_on_beat_chance": 0.26,
+    "beat_synced_edit": false,
+    "sfx_count": 2
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 1 处（字号大、多色/渐变）：「悬浮卡牌」",
+      "文字标注 18 处：「对角斜切」、「Q 泪白学剪辑」、「电影柔光」、「对角斜切」、「变彩色」、「眩光旋移」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 7 处、花字出现 1 处",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 5.0–12.6s、文字标注「抖音号：7846356338」 5.0–14.6s"
+    ],
+    "counts": {
+      "text": {
+        "label": 28,
+        "huazi": 1
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 9,
+    "audio_sfx_event_count": 2
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

@@ -1,0 +1,556 @@
+{
+  "by": "研数(全量看图 7/7：storyboard + 原尺寸帧 001-007)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-3.93",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "深红纹理底 + 白色描边字幕「不会做开场怎么办」→「教大家几个万能的开场」，纯文字卡，离线判 ai_video 0.32 误判（人工看图：原尺寸帧）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "3.93-4.60",
+      "label_probs": {
+        "screen_capture": 0.7,
+        "code_render": 0.2,
+        "live_action": 0.1
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "红底教程画布 + 黑底演示窗沿对角线斜切展开，右侧 4 个素材缩略图，属剪映效果演示屏录，离线判 cg_3d 0.45 误判（人工看图：原尺寸帧）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "4.60-6.93",
+      "label_probs": {
+        "screen_capture": 0.6,
+        "live_action": 0.3,
+        "code_render": 0.1
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "对角斜切后云海/树影素材铺开，右侧缩略图栏与账号水印，屏幕录制式教程画面，离线判 live_action 0.49 忽略界面层（人工看图：原尺寸帧）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "6.93-9.97",
+      "label_probs": {
+        "screen_capture": 0.6,
+        "live_action": 0.3,
+        "code_render": 0.1
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "切换到红叶秋树素材继续演示，右侧缩略图保持不变，教程画面内嵌实拍素材，离线判 live_action 0.45（人工看图：原尺寸帧）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "9.97-11.77",
+      "label_probs": {
+        "screen_capture": 0.7,
+        "code_render": 0.2,
+        "live_action": 0.1
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "「悬浮卡牌」效果：黑底窗口内秋叶/古建卡片分层悬浮叠入，右侧缩略图，离线判 cg_3d 0.36 把软件转场误判为 3D 渲染（人工看图：原尺寸帧）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "11.77-14.80",
+      "label_probs": {
+        "screen_capture": 0.6,
+        "live_action": 0.3,
+        "code_render": 0.1
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "悬浮卡牌效果续：碎片卡片入场后铺满为树枝人物全幅画面，右侧缩略图，离线判 live_action 0.43（人工看图：原尺寸帧）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "14.80-17.80",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "深蓝底抖音关注卡「泪白学剪辑 / 关注」+ 头像，code_render 0.79 判定正确（人工看图：原尺寸帧）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "无实际拍摄机位：红底统一画布 + 黑底演示窗 + 右侧素材缩略图栏，剪映教程屏幕录制式构图",
+      "gear_guess": "屏幕录制 + 剪映效果模板，非实拍摄影"
+    },
+    "grade": {
+      "grade_overall": "红底统一视觉识别，演示窗内嵌素材保留原色调（云海/红叶/古建）"
+    },
+    "editing": {
+      "editing": "17.8s / 7 镜，纯配乐无人声；依次演示 9 种开场（电影柔光/对角斜切/变彩色/眩光旋移/丁达尔旋焦/单彩渐变/动感模糊/魔方拼图/悬浮卡牌），22 处文字标注 + 1 处花字，插入画面占 53%"
+    },
+    "format": {
+      "format": "1280x720 横屏、30fps、17.8s，剪映教程演示片 + 片尾关注卡，非 AI 生成"
+    }
+  },
+  "story": {
+    "summary": "@泪白学剪辑「万能开场来啦」：剪映零基础教程，17.8s 内用红底统一画布 + 黑底演示窗连举 9 种万能开场效果名称（电影柔光/对角斜切/变彩色/眩光旋移/丁达尔旋焦/单彩渐变/动感模糊/魔方拼图/悬浮卡牌），重点实演「对角斜切」与「悬浮卡牌」。点赞 134094、收藏 81058、转发 15440、评论 444。",
+    "hook": "0.2s 红底白字「不会做开场怎么办」提问式钩子，2.0s 给出「教大家几个万能的开场」承诺",
+    "highlights": [
+      "提问+承诺两段式 3.9s 钩子，无废话直接进演示",
+      "红底背景 + 黑底演示窗 + 右侧缩略图栏固定版式，7 镜内反复套不同素材，降低认知负荷",
+      "9 个效果名按时间分组浮现（4+3+1+1）；收藏/点赞比 60.4%（81058/134094，分享页无播放量，不是收藏率），清单式信息密度高"
+    ]
+  },
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_007",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_015",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_017",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_019",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_021",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_024",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}
