@@ -1,0 +1,2150 @@
+{
+ "by": "研数(全量看图34/34：storyboard+原尺寸3列分组拼图1组+原尺寸2列放大拼图3组+12张原尺寸关键镜+开场0-11s逐秒帧；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-11.01",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；书法「山之秋」与英文「Autumn in the Mountains」为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "11.011s 草甸岩石与雪峰金黄林带开场长镜，红衣旅人由远及近走向岩石；~4.8–9.0s 叠白色书法「山之秋」与英文「Autumn in the Mountains」",
+   "narrative": {
+    "role": "开篇书法立题「山之秋」",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "11.01-12.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "红衣旅人沿碧绿湖岸行走中景",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "12.80-14.58",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "红衣旅人立于岩石、青绿湖水俯拍（航拍视角）",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "14.58-18.22",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "红衣旅人近景整理衣袖/装备，暗岩壁背景",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "18.22-21.19",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；中英双语叙事字幕为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "红衣毛帽旅人操作无人机遥控器特写，叠中英字幕「我一直在寻找 / For the four seasons of Liangshan.」",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "21.19-23.27",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "红衣旅人穿行金黄落叶松林间",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "23.27-25.11",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；中英双语叙事字幕为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "逆光草甸中红衣旅人背影，叠「我寻觅了许久 / I sought it for ages,」",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "25.11-26.64",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "湖岸浅滩与青绿湖水俯拍",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "26.64-28.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；中英双语叙事字幕为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "灰衣旅人立于草甸背影，叠「直到走进木里水洛的翁突山 / Until I reached Mount Wengtu deep in Shuiluo, Muli,」",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "28.83-30.51",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；中英双语叙事字幕为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "灰衣毛帽旅人举设备拍摄秋景，叠「我才找到了答案 / And found my answer.」",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "30.51-32.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "灰衣旅人低头操作相机特写",
+   "narrative": {
+    "role": "人物寻找与中英双语叙事句",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "32.20-38.39",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "洞龙牧场牦牛群横向走过，叠白色地名「洞龙牧场」",
+   "narrative": {
+    "role": "洞龙牧场牦牛群与地名锚点",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "38.39-41.92",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "牦牛群前景与远处红衣旅人",
+   "narrative": {
+    "role": "洞龙牧场牦牛群与地名锚点",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "41.92-46.31",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "牧场全景：牦牛群、红衣旅人与雪峰彩林",
+   "narrative": {
+    "role": "洞龙牧场牦牛群与地名锚点",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "46.31-60.44",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "14.131s 金黄落叶松与雪峰山谷全貌长镜（翁突山）",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "60.44-63.98",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "金黄落叶松坡与远处雪山",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "63.98-67.52",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "高山湖泊与金黄林带全景",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "67.52-74.59",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "山谷蓝湖与彩林斜切航拍",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "74.59-76.36",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "金黄树林与湖面近景",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "76.36-78.13",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "逆光湖畔金黄树林与太阳光晕",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "78.13-81.65",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "雪峰与金黄落叶松林坡",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "81.65-87.84",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "金色林坡与雪山山脊",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "87.84-91.24",
+   "label_probs": {
+    "live_action": 0.94,
+    "code_render": 0.06
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：上下镜像对称倒影为后期特效（上半倒置雪山/云杉/蓝天，下半正立金黄落叶松），但底图树木、雪线与岩层纹理连续且符合真实物理，属实拍+镜像合成；离线把对称构图与高饱和调色误判为 3D/AI/静态图推拉"
+   ],
+   "description": "上下镜像对称倒影特效：上半倒置雪山/云杉/蓝天，下半正立金黄落叶松",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "91.24-94.94",
+   "label_probs": {
+    "live_action": 0.94,
+    "code_render": 0.06
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：上下镜像对称倒影为后期特效（上半倒置雪山/云杉/蓝天，下半正立金黄落叶松），但底图树木、雪线与岩层纹理连续且符合真实物理，属实拍+镜像合成；离线把对称构图与高饱和调色误判为 3D/AI/静态图推拉"
+   ],
+   "description": "同上下镜像对称倒影特效：金橙落叶松与雪山倒影",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "94.94-102.82",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "7.875s 高海拔雪峰与碧绿小湖全景",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "102.82-113.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "10.711s 碧绿高山湖与褐色山脊、雪峰长镜（洞龙措）",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "113.53-116.88",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "碧绿湖面与雪峰近景",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "116.88-124.09",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "7.207s 赭红灌木与灰岩雪峰航拍（初格岛）",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "124.09-131.13",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "7.040s 金黄落叶松密林与山脊",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "131.13-145.25",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "14.114s 金黄落叶松林坡与山脊长镜",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "145.25-151.35",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "6.106s 蓝湖与彩林/雪山全景",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "151.35-158.34",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "6.990s 瀑布垂直俯拍航拍，碧蓝水潭与白色水浪",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "158.34-173.24",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：金黄落叶松、雪峰岩层、牦牛群、碧绿高山湖、瀑布与人物衣着/无人机操作透视与光影连续，属实拍；白色地名标注为后期叠加；离线「待确认 73% + 静态图推拉 26%」把 29.97fps 航拍慢镜与电影级调色误判为合成"
+   ],
+   "description": "14.898s 碧蓝高山湖、碎石坡与雪峰收尾长镜",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "173.24-176.19",
+   "label_probs": {
+    "code_render": 1.0
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯图形界面关注卡，无实拍画面；离线判 code_render 正确"
+   ],
+   "description": "抖音关注卡：头像、抖音号 1821261823、搜索按钮与抖音标识",
+   "narrative": {
+    "role": "纯风光地名长镜与情绪收尾",
+    "point": "以「寻找凉山四季的模样→走进木里水洛翁突山找到答案」的中英双语叙事句立题，随后用地名标注（洞龙牧场/翁突山/洞龙措/初格岛/花海）串起长镜风光"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "",
+  "hook": "",
+  "highlights": [
+   ""
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_03",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_04",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_05",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_06",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_07",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_08",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_09",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
