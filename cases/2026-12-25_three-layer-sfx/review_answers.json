@@ -1,0 +1,1244 @@
+{
+ "by": "研数(全量看图23/23：storyboard+原尺寸3列分组拼图1组；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-7.54",
+   "label_probs": {
+    "screen_capture": 0.97
+   },
+   "image_source": "screen_capture",
+   "evidence": [
+    "全量原尺寸看图：剪映/PR 非线性编辑软件界面与音轨时间轴录屏，含菜单/轨道/播放器控件；属软件录屏教程，按 tutorial-vs-film 规则不进成片基准"
+   ],
+   "description": "剪映软件界面录屏+口播「我们来看这个画面/第一反应肯定是配上脚踩草地的声音/但这样还不够」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "7.54-8.14",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：森林徒步、脚步踩落叶、背包与林间光影为真实实拍示范素材；讲解字幕为后期叠加；离线把软件录屏+实拍混合误判为 AI/3D/待确认"
+   ],
+   "description": "森林徒步 boots 踩落叶特写实拍（拟声示范）",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "8.14-8.49",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：森林徒步、脚步踩落叶、背包与林间光影为真实实拍示范素材；讲解字幕为后期叠加；离线把软件录屏+实拍混合误判为 AI/3D/待确认"
+   ],
+   "description": "林间背包徒步者中景实拍（脚步拟声示范）",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "8.49-8.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：森林徒步、脚步踩落叶、背包与林间光影为真实实拍示范素材；讲解字幕为后期叠加；离线把软件录屏+实拍混合误判为 AI/3D/待确认"
+   ],
+   "description": "林间两人同行实拍（环境音示范）",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "8.93-9.29",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：森林徒步、脚步踩落叶、背包与林间光影为真实实拍示范素材；讲解字幕为后期叠加；离线把软件录屏+实拍混合误判为 AI/3D/待确认"
+   ],
+   "description": "林间手工/拾物近景实拍（动作拟声示范）",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "9.29-10.44",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：森林徒步、脚步踩落叶、背包与林间光影为真实实拍示范素材；讲解字幕为后期叠加；离线把软件录屏+实拍混合误判为 AI/3D/待确认"
+   ],
+   "description": "两人林下互动中景实拍（氛围铺底示范）",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "10.44-11.86",
+   "label_probs": {
+    "code_render": 0.9,
+    "live_action": 0.1
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：绿黑网格底+红色「环境音/环境氛围/把三种声音叠在一起」文字标题卡，纯平面图形合成；离线误判为 AI/3D/待确认"
+   ],
+   "description": "绿黑网格底+红色「环境音」标题卡",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "11.86-14.87",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：森林徒步、脚步踩落叶、背包与林间光影为真实实拍示范素材；讲解字幕为后期叠加；离线把软件录屏+实拍混合误判为 AI/3D/待确认"
+   ],
+   "description": "山谷密林远景实拍，叠「除了基本的拟声/我们还要加入两种氛围音」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "14.87-15.46",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：森林徒步、脚步踩落叶、背包与林间光影为真实实拍示范素材；讲解字幕为后期叠加；离线把软件录屏+实拍混合误判为 AI/3D/待确认"
+   ],
+   "description": "树冠与岩壁局部实拍",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "15.46-16.70",
+   "label_probs": {
+    "code_render": 0.9,
+    "live_action": 0.1
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：绿黑网格底+红色「环境音/环境氛围/把三种声音叠在一起」文字标题卡，纯平面图形合成；离线误判为 AI/3D/待确认"
+   ],
+   "description": "绿黑网格底+红色「环境氛围」标题卡",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "16.70-19.70",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：森林徒步、脚步踩落叶、背包与林间光影为真实实拍示范素材；讲解字幕为后期叠加；离线把软件录屏+实拍混合误判为 AI/3D/待确认"
+   ],
+   "description": "山林与步道全景实拍，叠「比如充满希望的旋律/比如大自然里轻柔的微风」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "19.70-20.30",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：森林徒步、脚步踩落叶、背包与林间光影为真实实拍示范素材；讲解字幕为后期叠加；离线把软件录屏+实拍混合误判为 AI/3D/待确认"
+   ],
+   "description": "树干苔藓特写实拍",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "20.30-24.41",
+   "label_probs": {
+    "code_render": 0.9,
+    "live_action": 0.1
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：绿黑网格底+红色「环境音/环境氛围/把三种声音叠在一起」文字标题卡，纯平面图形合成；离线误判为 AI/3D/待确认"
+   ],
+   "description": "绿黑网格底+红色「把三种声音叠在一起」标题卡，叠「当这三种音效叠加在一起/画面的感染力就完全不一样」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "24.41-29.93",
+   "label_probs": {
+    "screen_capture": 0.97
+   },
+   "image_source": "screen_capture",
+   "evidence": [
+    "全量原尺寸看图：剪映/PR 非线性编辑软件界面与音轨时间轴录屏，含菜单/轨道/播放器控件；属软件录屏教程，按 tutorial-vs-film 规则不进成片基准"
+   ],
+   "description": "剪映时间轴录屏：铺「脚步声/森林树叶沙子声」音轨，叠「脚步声 森树叶沙子声」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "29.93-32.16",
+   "label_probs": {
+    "screen_capture": 0.97
+   },
+   "image_source": "screen_capture",
+   "evidence": [
+    "全量原尺寸看图：剪映/PR 非线性编辑软件界面与音轨时间轴录屏，含菜单/轨道/播放器控件；属软件录屏教程，按 tutorial-vs-film 规则不进成片基准"
+   ],
+   "description": "剪映时间轴录屏：切到聚会场景素材，叠「同样的道理/放到聚会场景里也是一样」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "32.16-35.02",
+   "label_probs": {
+    "screen_capture": 0.97
+   },
+   "image_source": "screen_capture",
+   "evidence": [
+    "全量原尺寸看图：剪映/PR 非线性编辑软件界面与音轨时间轴录屏，含菜单/轨道/播放器控件；属软件录屏教程，按 tutorial-vs-film 规则不进成片基准"
+   ],
+   "description": "剪映时间轴录屏：聚会烤肉/开酒瓶/碰杯拟声音轨，叠「我们会先想到烤肉开酒瓶碰杯的声音/这当然要有」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "35.02-36.05",
+   "label_probs": {
+    "screen_capture": 0.97
+   },
+   "image_source": "screen_capture",
+   "evidence": [
+    "全量原尺寸看图：剪映/PR 非线性编辑软件界面与音轨时间轴录屏，含菜单/轨道/播放器控件；属软件录屏教程，按 tutorial-vs-film 规则不进成片基准"
+   ],
+   "description": "剪映时间轴录屏：继续加聚会氛围音轨，叠「但别忘了还要加上聚会的氛围音」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "36.05-37.77",
+   "label_probs": {
+    "screen_capture": 0.97
+   },
+   "image_source": "screen_capture",
+   "evidence": [
+    "全量原尺寸看图：剪映/PR 非线性编辑软件界面与音轨时间轴录屏，含菜单/轨道/播放器控件；属软件录屏教程，按 tutorial-vs-film 规则不进成片基准"
+   ],
+   "description": "剪映时间轴录屏：三层音轨并列对比",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "37.77-41.66",
+   "label_probs": {
+    "screen_capture": 0.97
+   },
+   "image_source": "screen_capture",
+   "evidence": [
+    "全量原尺寸看图：剪映/PR 非线性编辑软件界面与音轨时间轴录屏，含菜单/轨道/播放器控件；属软件录屏教程，按 tutorial-vs-film 规则不进成片基准"
+   ],
+   "description": "剪映时间轴录屏：聚会画面与三条音轨同步演示",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "41.66-42.93",
+   "label_probs": {
+    "code_render": 0.9,
+    "live_action": 0.1
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：绿黑网格底+红色「环境音/环境氛围/把三种声音叠在一起」文字标题卡，纯平面图形合成；离线误判为 AI/3D/待确认"
+   ],
+   "description": "绿黑网格底+红色「环境氛围」标题卡",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "42.93-46.81",
+   "label_probs": {
+    "screen_capture": 0.97
+   },
+   "image_source": "screen_capture",
+   "evidence": [
+    "全量原尺寸看图：剪映/PR 非线性编辑软件界面与音轨时间轴录屏，含菜单/轨道/播放器控件；属软件录屏教程，按 tutorial-vs-film 规则不进成片基准"
+   ],
+   "description": "剪映时间轴录屏：叠「这样一来/整个场景我们就活了起来/观众仿佛身临其境」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "46.81-60.28",
+   "label_probs": {
+    "screen_capture": 0.97
+   },
+   "image_source": "screen_capture",
+   "evidence": [
+    "全量原尺寸看图：剪映/PR 非线性编辑软件界面与音轨时间轴录屏，含菜单/轨道/播放器控件；属软件录屏教程，按 tutorial-vs-film 规则不进成片基准"
+   ],
+   "description": "剪映长时间录屏：口播「三层音效法你学会了吗/先别急着组建画面/而是从声音入手/把氛围音和你的声音先铺一遍/灵感说不定就来了」",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "60.28-63.23",
+   "label_probs": {
+    "code_render": 1.0,
+    "live_action": 0.0
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯图形界面关注卡，无实拍画面；离线误判为 AI/3D/待确认"
+   ],
+   "description": "抖音关注卡：头像、抖音号 45348235628、搜索按钮与抖音标识",
+   "narrative": {
+    "role": "软件录屏类音效教程（拟声+氛围+环境三层音效法）",
+    "point": "以「拟声→氛围音→环境/旋律」三层叠加为教学主线，用森林与聚会两个场景各演示一遍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "",
+  "hook": "",
+  "highlights": [
+   ""
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_062",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_087",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

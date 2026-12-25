@@ -1,0 +1,76 @@
+{
+  "case_id": "2026-12-25_three-layer-sfx",
+  "title": "@猫皇教剪辑《拟声＋氛围＋环境，简单好用的三层音效法》",
+  "source": "<WORKSPACE>/douyin_7698678889702313225.mp4",
+  "status": "完整拆解+全量看图复核23/23(apply-review已并入)",
+  "archived_from": "<WORKSPACE>/out_three-layer-sfx",
+  "source_meta": {
+    "filename": "douyin_7698678889702313225.mp4",
+    "sha256_head": "acb7b4a767fe37d0ba75d753a08c5318b0fca4bb50625b0a94a1e489ae4988bc",
+    "width": 1280,
+    "height": 720,
+    "fps": 58.564,
+    "duration": 63.23,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：屏幕录制/截图 67% + 代码/模板渲染 17% + AI 生成视频 11% + 实拍 5%；叠加层：花字、文字标注、图形贴片、字幕（代码/剪辑软件合成）；用到真实素材：录屏素材（42.1s）、界面截图（38.3s）、实拍视频素材（3.3s）；声音：人声 + 可能的音效 41 处（信号候选，待确认）；剪辑包装：字幕 33 句、文字标注 7 处、可能有 11 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.782,
+  "reviewed_by_human": "研数：全量23/23(storyboard+原尺寸3列分组拼图1组)",
+  "shots": {
+    "count": 23,
+    "avg_duration_s": 2.749,
+    "median_duration_s": 1.718,
+    "min_duration_s": 0.35,
+    "max_duration_s": 13.463,
+    "transitions": {
+      "start": 1,
+      "cut": 15,
+      "jump": 7
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -18.0,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.081,
+    "cuts_on_onset_ratio": 0.864,
+    "cuts_on_onset_chance": 0.922,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": 19
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 33 句（底部，最多 2 行）：白字、黑描边、字高 5.8%；入场：直接出现×28、滑入×1",
+      "文字标注 7 处：「素材」、「文本」、「28错」、「草稿名称：」、「D:/剪映/Projects」、「Rec.709 SDR」等",
+      "可能的音效卡点（信号候选，待确认）：字幕出现 11 处、切镜 2 处"
+    ],
+    "counts": {
+      "text": {
+        "label": 183,
+        "scene": 535,
+        "subtitle": 33,
+        "counter": 5,
+        "huazi": 2,
+        "title": 1
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 33,
+    "subtitle_mean_chars": 9.2,
+    "subtitle_median_chars": 8,
+    "subtitle_max_chars": 16,
+    "sfx_anchored_count": 22,
+    "audio_sfx_event_count": 19
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
