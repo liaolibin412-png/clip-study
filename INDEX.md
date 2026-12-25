@@ -33,10 +33,11 @@
 
 | 规律 | 核心结论 | 来源案例 | 落地优先级 |
 |---|---|---|---|
-| [贯穿线索](patterns/narrative-thread.md) | 一条线索串全片，选镜与字幕共用 | shanxi-arch | P0 |
+| [贯穿线索](patterns/narrative-thread.md) | 一条线索串全片，选镜与字幕共用 | shanxi-arch + hulunbuir-leba | P0 |
 | [短句字幕](patterns/subtitle-short.md) | 中位 6–8 字、≤17 字、单行优先 | shanxi-arch + autoclip-baseline | P0 |
 | [卡点网格](patterns/beat-grid.md) | 0.4/0.2/0.1s = 1/½/¼ 拍，锁 0.1s 网格 | xinjiang-86cuts | P0（卡点模式） |
 | [实测与推断分离](patterns/evidence-first.md) | 实测/推断分栏，未测量显式标注 | 全部 3 例 | P0（决策报告） |
+| [教程vs成片](patterns/tutorial-vs-film.md) | 先分类；教程的OCR/音效/来源判定不进成片基准 | memory-tutorial + ai-edit-fata + vlog-kadian | P1（拉片分流） |
 
 ## 口径备忘（容易搞错的地方）
 
