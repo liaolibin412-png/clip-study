@@ -1,0 +1,77 @@
+{
+  "case_id": "2026-12-25_guizhou-arc",
+  "title": "@噢耶《用一道圆弧，串起我的家乡贵州》",
+  "source": "<WORKSPACE>/douyin_7718648577475546383.mp4",
+  "status": "完整拆解+全量看图40/40并入(改判0，7个分歧未改判)",
+  "archived_from": "<WORKSPACE>/out_guizhou-arc",
+  "source_meta": {
+    "filename": "douyin_7718648577475546383.mp4",
+    "sha256_head": "772b401c585abc503f285e9b9d247aa63f12588a2e038bd7fc77f1fa927e8d6f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 23.133,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：静态图 + 推拉动效 54% + 实拍 19% + 代码/模板渲染 13% + 3D 渲染 12% + AI 生成视频 2%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（4.5s）；声音：BGM 107.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 14 处（信号候选，待确认）；剪辑包装：花字 5 处、文字标注 59 处、贴纸/动图 4 处、可能有 12 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.783,
+  "reviewed_by_human": "研数(全量看图40/40：storyboard+原尺寸3列分组拼图)",
+  "shots": {
+    "count": 40,
+    "avg_duration_s": 0.578,
+    "median_duration_s": 0.367,
+    "min_duration_s": 0.2,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 38,
+      "fade": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 107.7,
+    "tempo_alternatives": [
+      53.8,
+      215.3
+    ],
+    "rms_dbfs": -17.5,
+    "peak_dbfs": -2.9,
+    "silence_ratio": 0.116,
+    "cuts_on_onset_ratio": 0.769,
+    "cuts_on_onset_chance": 0.893,
+    "cuts_on_beat_ratio": 0.179,
+    "cuts_on_beat_chance": 0.23,
+    "beat_synced_edit": false,
+    "sfx_count": 3
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 5 处（字号大、橙色字、多色/渐变、棕色字、青色字）：「甲秀楼」、「抖音」、「抖音号：7736577020」、「贵州」、「甲秀楼」",
+      "文字标注 59 处：「抖音」、「抖音号：7736577020」、「贵州」、「GUIZHOU」、「雷山·苗银」、「LEISHAN·MIAO S」等",
+      "贴纸/动图 动态贴纸/GIF 4 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 10 处、贴纸出现 2 处",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–19.6s（2 段）、文字标注「抖音号：7736577020」 0.0–20.1s（2 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 62,
+        "huazi": 7
+      },
+      "stickers": 4
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 11,
+    "audio_sfx_event_count": 3
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

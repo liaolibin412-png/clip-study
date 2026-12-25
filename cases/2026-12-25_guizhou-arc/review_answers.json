@@ -1,0 +1,2148 @@
+{
+  "by": "研数(全量看图40/40：storyboard + 原尺寸3列分组拼图1-14/15-28/29-40；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.37",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "开场「贵州 GUIZHOU」+ 甲秀楼夜景，青绿水面底，金色飞檐；与 shot_039 同图闭环；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "开场「贵州 GUIZHOU」+ 甲秀楼夜景，青绿水面底，金色飞檐；与 shot_039 同图闭环",
+      "narrative": {
+        "role": "开场/收束闭环",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "1.37-2.43",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "雷山·苗银（LEISHAN·MIAO SILVER），深蓝底，上凸圆弧内银饰雕花；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "雷山·苗银（LEISHAN·MIAO SILVER），深蓝底，上凸圆弧内银饰雕花",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "2.43-3.43",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "万峰林·日出（WANFENGLIN·SUNRISE），红底，上凸橙红太阳弧与峰林剪影；与 shot_038 同图；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "万峰林·日出（WANFENGLIN·SUNRISE），红底，上凸橙红太阳弧与峰林剪影；与 shot_038 同图",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "3.43-3.90",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "盘州·乌蒙大草原（PANZHOU·WUMENG GRASSLAND），上凸绿色草丘弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "盘州·乌蒙大草原（PANZHOU·WUMENG GRASSLAND），上凸绿色草丘弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "3.90-4.10",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "水城·烙锅（SHUICHENG·SIZZLING GRIDDLE），深棕底，烙锅食材特写，0.2s 极短镜；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "水城·烙锅（SHUICHENG·SIZZLING GRIDDLE），深棕底，烙锅食材特写，0.2s 极短镜",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "4.10-4.37",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "肇兴·鼓楼（ZHAOXING·DRUM TOWER），深蓝底，细弧线 + 鼓楼剪影；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "肇兴·鼓楼（ZHAOXING·DRUM TOWER），深蓝底，细弧线 + 鼓楼剪影",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "4.37-4.87",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "平塘·中国天眼（PINGTANG·FAST），暮色上凸 FAST 反射面弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "平塘·中国天眼（PINGTANG·FAST），暮色上凸 FAST 反射面弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "4.87-5.47",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "西江·千户苗寨（XIJIANG·MIAO VILLAGE），夜色上凸山脊与吊脚楼弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "西江·千户苗寨（XIJIANG·MIAO VILLAGE），夜色上凸山脊与吊脚楼弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "5.47-6.00",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "梵净山·红云金顶（FANJINGSHAN·RED CLOUDS GOLDEN SUMMIT），橙云上凸孤峰弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "梵净山·红云金顶（FANJINGSHAN·RED CLOUDS GOLDEN SUMMIT），橙云上凸孤峰弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "6.00-6.57",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "榕江·村超（RONGJIANG·VILLAGE SUPER LEAGUE），足球球面构成上凸圆弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "榕江·村超（RONGJIANG·VILLAGE SUPER LEAGUE），足球球面构成上凸圆弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "6.57-7.17",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "安顺·黄果树（ANSHUN·HUANGGUOSHU FALLS），瀑布水帘上凸弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "安顺·黄果树（ANSHUN·HUANGGUOSHU FALLS），瀑布水帘上凸弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "7.17-7.67",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "荔波·小七孔（LIBO·SEVEN-ARCH BRIDGE），七孔桥拱上凸弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "荔波·小七孔（LIBO·SEVEN-ARCH BRIDGE），七孔桥拱上凸弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "7.67-8.23",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "丹寨·蜡染（DANZHAI·BATIK），棕底上凸蜡染布弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "丹寨·蜡染（DANZHAI·BATIK），棕底上凸蜡染布弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "8.23-8.83",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "凯里·酸汤鱼（KAILI·FISH IN SOUR SOUP），深青底上凸碗沿弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "凯里·酸汤鱼（KAILI·FISH IN SOUR SOUP），深青底上凸碗沿弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "8.83-9.17",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "遵义·虾子辣椒（ZUNYI·XIAZI CHILLIES），上凸竹匾红椒弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "遵义·虾子辣椒（ZUNYI·XIAZI CHILLIES），上凸竹匾红椒弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "9.17-9.57",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "仁怀·酱香（RENHUAI·JIANGXIANG BAIJIU），酒坛红布封口构成上凸弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "仁怀·酱香（RENHUAI·JIANGXIANG BAIJIU），酒坛红布封口构成上凸弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "9.57-9.87",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "赤水·丹霞（CHISHUI·DANXIA CLIFFS），丹霞崖壁与瀑布，上凸崖线弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "赤水·丹霞（CHISHUI·DANXIA CLIFFS），丹霞崖壁与瀑布，上凸崖线弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "9.87-10.30",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "赤水·竹编（CHISHUI·BAMBOO WEAVING），上凸竹编簸箕弧 + 手部入画；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "赤水·竹编（CHISHUI·BAMBOO WEAVING），上凸竹编簸箕弧 + 手部入画",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "10.30-10.77",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "都匀·毛尖（DUYUN·MAOJIAN TEA），茶汤杯沿上凸弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "都匀·毛尖（DUYUN·MAOJIAN TEA），茶汤杯沿上凸弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "10.77-11.10",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "湄潭·茶海（MEITAN·TEA HILLS），上凸茶垄弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "湄潭·茶海（MEITAN·TEA HILLS），上凸茶垄弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "11.10-11.50",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "毕节·百里杜鹃（BIJIE·BAILI RHODODENDRONS），上凸花坡弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "毕节·百里杜鹃（BIJIE·BAILI RHODODENDRONS），上凸花坡弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "11.50-11.83",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "威宁·烤洋芋（WEINING·ROAST POTATOES），上凸烤薯弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "威宁·烤洋芋（WEINING·ROAST POTATOES），上凸烤薯弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "11.83-12.13",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "水城·羊肉粉（SHUICHENG·MUTTON RICE NOODLES），青花瓷碗碗沿构成上凸圆弧；文案点名的收束意象；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "水城·羊肉粉（SHUICHENG·MUTTON RICE NOODLES），青花瓷碗碗沿构成上凸圆弧；文案点名的收束意象",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "12.13-12.57",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "贵阳·丝娃娃（GUIYANG·SIWAWA），上凸竹篾蒸笼弧 + 浇汁；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "贵阳·丝娃娃（GUIYANG·SIWAWA），上凸竹篾蒸笼弧 + 浇汁",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "12.57-12.87",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "兴义·蛋炒饭（XINGYI·EGG FRIED RICE），上凸炒饭弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "兴义·蛋炒饭（XINGYI·EGG FRIED RICE），上凸炒饭弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "12.87-13.10",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "台江·姊妹饭（TAIJIANG·SISTERS' RICE），上凸五色糯米饭弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "台江·姊妹饭（TAIJIANG·SISTERS' RICE），上凸五色糯米饭弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "13.10-13.43",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "台江·苗绣（TAIJIANG·MIAO EMBROIDERY），红底上凸绣片蝴蝶弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "台江·苗绣（TAIJIANG·MIAO EMBROIDERY），红底上凸绣片蝴蝶弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "13.43-13.73",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "安顺·地戏（ANSHUN·DIXI OPERA），上凸地戏面具弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "安顺·地戏（ANSHUN·DIXI OPERA），上凸地戏面具弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "13.73-14.03",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "黎平·侗族大歌（LIPING·DONG GRAND SONG），三位侗族女性，上凸人物弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "黎平·侗族大歌（LIPING·DONG GRAND SONG），三位侗族女性，上凸人物弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "14.03-14.37",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "台江·村BA（TAIJIANG·VILLAGE BASKETBALL），红色篮球球面构成上凸弧 + 观众席；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "台江·村BA（TAIJIANG·VILLAGE BASKETBALL），红色篮球球面构成上凸弧 + 观众席",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "14.37-14.57",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "花江峡谷大桥（HUAJIANG GRAND CANYON BRIDGE），悬索桥面与峡谷弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "花江峡谷大桥（HUAJIANG GRAND CANYON BRIDGE），悬索桥面与峡谷弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "14.57-14.87",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "从江·加榜梯田（CONGJIANG·JIABANG TERRACES），金色梯田上凸弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "从江·加榜梯田（CONGJIANG·JIABANG TERRACES），金色梯田上凸弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_033",
+      "time": "14.87-15.13",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "贵阳·双子塔（GUIYANG·TWIN TOWERS），蓝色地球弧与城市夜景；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "贵阳·双子塔（GUIYANG·TWIN TOWERS），蓝色地球弧与城市夜景",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_034",
+      "time": "15.13-15.43",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "贵阳·甲秀楼（GUIYANG·JIAXIU PAVILION），红底米黄圆弧内甲秀楼山水；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "贵阳·甲秀楼（GUIYANG·JIAXIU PAVILION），红底米黄圆弧内甲秀楼山水",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "15.43-15.67",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "贵州·刺梨（GUIZHOU·CHESTNUT ROSE），黑底金黄刺梨上凸弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "贵州·刺梨（GUIZHOU·CHESTNUT ROSE），黑底金黄刺梨上凸弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_036",
+      "time": "15.67-15.87",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "草海·黑颈鹤（CAOHAI·BLACKNECKED CRANE），白羽上凸弧 + 黑颈鹤头部；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "草海·黑颈鹤（CAOHAI·BLACKNECKED CRANE），白羽上凸弧 + 黑颈鹤头部",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_037",
+      "time": "15.87-16.07",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "乌江·碧浪（WU RIVER·JADE WAVES），绿色浪花上凸弧；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "乌江·碧浪（WU RIVER·JADE WAVES），绿色浪花上凸弧",
+      "narrative": {
+        "role": "九市州地标轮转",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_038",
+      "time": "16.07-17.83",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "「这里是 THIS IS...」红底，复用 shot_003 万峰林日出图，1.767s 收束停顿；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "「这里是 THIS IS...」红底，复用 shot_003 万峰林日出图，1.767s 收束停顿",
+      "narrative": {
+        "role": "开场/收束闭环",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_039",
+      "time": "17.83-20.13",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "「贵州 GUIZHOU」+ 甲秀楼，复用 shot_001 开场图，2.300s 首尾闭环；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "「贵州 GUIZHOU」+ 甲秀楼，复用 shot_001 开场图，2.300s 首尾闭环",
+      "narrative": {
+        "role": "开场/收束闭环",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_040",
+      "time": "20.13-23.13",
+      "label_probs": {
+        "code_render": 0.95,
+        "live_action": 0.05
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "抖音关注卡（来抖音 发现更多创作者 + 搜索框 + 头像），3.0s；全量原尺寸看图，圆弧遮罩+中英双轨地标字幕；静态画面经摄影或AI生成不可从单帧断定，按呈现形态判 still_motion"
+      ],
+      "description": "抖音关注卡（来抖音 发现更多创作者 + 搜索框 + 头像），3.0s",
+      "narrative": {
+        "role": "结尾关注卡",
+        "point": "一道圆弧串起贵州九市州"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "",
+      "gear_guess": ""
+    },
+    "lighting": {
+      "lighting_overall": ""
+    },
+    "grade": {
+      "grade_overall": ""
+    },
+    "editing": {
+      "editing": "圆弧形状匹配转场：39个内容镜统一用上凸圆弧遮罩（碗沿/球面/丘坡/日出/竹匾等）衔接，中英双轨地标字幕，首尾甲秀楼闭环"
+    },
+    "format": {
+      "format": ""
+    }
+  },
+  "story": {
+    "summary": "@噢耶《用一道圆弧，串起我的家乡贵州》：20.13s 内容段 39 镜、101.2 刀/分，用一条统一的上凸圆弧遮罩把贵州九市州地标、美食、非遗串成连续视觉线，首尾甲秀楼闭环。",
+    "hook": "0–1.37s「贵州 GUIZHOU」+ 甲秀楼金色飞檐，直接以圆弧定下全片视觉规则",
+    "highlights": [
+      "圆弧匹配贯穿 39 镜，碗沿/球面/草丘/日出弧在相同位置接续，实现无特效的一镜到底感",
+      "shot_038 回扣万峰林日出、shot_039 回到开场甲秀楼，构成首尾闭环"
+    ]
+  },
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_007",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_015",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_017",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_019",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_021",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_024",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_031",
+        "kind": ""
+      },
+      {
+        "id": "text_032",
+        "kind": ""
+      },
+      {
+        "id": "text_033",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_035",
+        "kind": ""
+      },
+      {
+        "id": "text_036",
+        "kind": ""
+      },
+      {
+        "id": "text_037",
+        "kind": ""
+      },
+      {
+        "id": "text_038",
+        "kind": ""
+      },
+      {
+        "id": "text_039",
+        "kind": ""
+      },
+      {
+        "id": "text_040",
+        "kind": ""
+      },
+      {
+        "id": "text_041",
+        "kind": ""
+      },
+      {
+        "id": "text_042",
+        "kind": ""
+      },
+      {
+        "id": "text_043",
+        "kind": ""
+      },
+      {
+        "id": "text_044",
+        "kind": ""
+      },
+      {
+        "id": "text_045",
+        "kind": ""
+      },
+      {
+        "id": "text_046",
+        "kind": ""
+      },
+      {
+        "id": "text_047",
+        "kind": ""
+      },
+      {
+        "id": "text_048",
+        "kind": ""
+      },
+      {
+        "id": "text_049",
+        "kind": ""
+      },
+      {
+        "id": "text_050",
+        "kind": ""
+      },
+      {
+        "id": "text_051",
+        "kind": ""
+      },
+      {
+        "id": "text_052",
+        "kind": ""
+      },
+      {
+        "id": "text_053",
+        "kind": ""
+      },
+      {
+        "id": "text_054",
+        "kind": ""
+      },
+      {
+        "id": "text_055",
+        "kind": ""
+      },
+      {
+        "id": "text_056",
+        "kind": ""
+      },
+      {
+        "id": "text_057",
+        "kind": ""
+      },
+      {
+        "id": "text_058",
+        "kind": ""
+      },
+      {
+        "id": "text_059",
+        "kind": ""
+      },
+      {
+        "id": "text_060",
+        "kind": ""
+      },
+      {
+        "id": "text_061",
+        "kind": ""
+      },
+      {
+        "id": "text_062",
+        "kind": ""
+      },
+      {
+        "id": "text_063",
+        "kind": ""
+      },
+      {
+        "id": "text_064",
+        "kind": ""
+      },
+      {
+        "id": "text_065",
+        "kind": ""
+      },
+      {
+        "id": "text_066",
+        "kind": ""
+      },
+      {
+        "id": "text_067",
+        "kind": ""
+      },
+      {
+        "id": "text_068",
+        "kind": ""
+      },
+      {
+        "id": "text_069",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

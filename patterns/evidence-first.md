@@ -33,9 +33,9 @@
 ## 适用边界
 - 人工看图复核要真看图，不能靠推断补答案；宁可保留「待确认」，也不要把报告编成已复核。
 - 只有全量填写并 `apply-review` 后才可把 `reviewed_by_human` 标为「全量复核」。
-- **屏幕录制类教程片跨 7 例复现失真**（`2026-12-25_universal-opening` 置信度 0.473、`2026-12-25_vlog-beat-tutorial` 置信度 0.600、
+- **屏幕录制类教程片跨 8 例复现失真**（`2026-12-25_universal-opening` 置信度 0.473、`2026-12-25_vlog-beat-tutorial` 置信度 0.600、
   `2026-12-25_breakout-3d` 置信度 0.603、`2026-12-25_music-ending` 置信度 0.626、`2026-12-25_wiper-mask` 置信度 0.626、
-  `2026-12-25_progressive-editing` 置信度 0.706、`2026-12-25_info-density` 置信度 0.516）：
+  `2026-12-25_progressive-editing` 置信度 0.706、`2026-12-25_info-density` 置信度 0.516、`2026-12-25_opening-rhythm-curve` 置信度 0.544）：
   剪映界面录屏 + 软件转场会被判成 `ai_video` / `cg_3d` / `code_render`，内嵌实拍素材又被混进「实拍还是 AI 待确认」
   （前两例分别 69%、96%）；手机端剪映录屏第 3 例则整体判成「代码/模板渲染 92% + 3D 8%」，
   把 6 镜 App 界面录屏判 `code_render`、实拍抠像效果演示判 `cg_3d`，全量 `apply-review` 后才纠正为「屏录 67% + 图形 25% + 实拍 8%」；

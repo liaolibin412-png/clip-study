@@ -19,15 +19,28 @@ API = "https://api.github.com"
 
 
 def _git_exe():
-    """PATH 里的 Git\\cmd 在本机是空壳；找真实 git（与 auto_learn 同款兜底）。"""
+    """PATH 里的 Git\cmd 在本机是空壳（which 能命中但无法执行）；逐个候选实测。"""
+    import os
     import shutil
+    cands = []
     g = shutil.which("git")
     if g:
-        return g
-    for cand in (r"C:\Users\Administrator\.qoderworkcn\bin\git\bin\git.exe",):
-        if Path(cand).exists():
-            return cand
+        cands.append(g)
+    cands += [
+        r"C:\Users\Administrator\.qoderworkcn\bin\git\bin\git.exe",
+        r"C:\Users\Administrator\.workbuddy\binaries\git\bin\git.exe",
+        r"C:\Program Files\Git\bin\git.exe",
+    ]
+    for cand in cands:
+        if not Path(cand).is_file():
+            continue
+        try:
+            subprocess.run([cand, "--version"], capture_output=True, check=True)
+        except OSError:
+            continue
+        return cand
     raise RuntimeError("git 不可用：无法执行 API 降级推送所需的本地 git 命令")
+
 
 
 def git(*args, check=True):
@@ -36,7 +49,7 @@ def git(*args, check=True):
 
 
 def token():
-    p = subprocess.run(["git", "credential", "fill"],
+    p = subprocess.run([_git_exe(), "credential", "fill"],
                        input="protocol=https\nhost=github.com\n\n",
                        text=True, capture_output=True)
     d = dict(l.split("=", 1) for l in p.stdout.splitlines() if "=" in l)
@@ -56,7 +69,7 @@ def api(method, path, body, tok):
 
 
 def has_object(sha):
-    return subprocess.run(["git", "cat-file", "-e", sha + "^{commit}"],
+    return subprocess.run([_git_exe(), "cat-file", "-e", sha + "^{commit}"],
                           cwd=ROOT, capture_output=True).returncode == 0
 
 

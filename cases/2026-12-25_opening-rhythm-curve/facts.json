@@ -81,5 +81,7 @@
     "10-30s": 2.0,
     "30-80s": 2.93,
     "ratio_head_to_body": 0.27
-  }
+  },
+  "verdict_verified": false,
+  "verdict_caveat": "素材构成判定未全量复核，置信度0.544，属 evidence-first 记录的屏录教程失真第8例同型；镜长时间轴数据不受影响"
 }
