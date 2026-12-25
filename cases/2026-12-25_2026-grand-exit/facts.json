@@ -1,0 +1,81 @@
+{
+  "case_id": "2026-12-25_2026-grand-exit",
+  "title": "@Paulowade.晓书 四面八方皆是前方，我的2026即将迎来盛大退场（旅拍器材快剪）",
+  "source": "<WORKSPACE>/douyin_7715749174272199990.mp4",
+  "status": "完整拆解+抽样看图13/38",
+  "archived_from": "<WORKSPACE>/out_2026-grand-exit",
+  "source_meta": {
+    "filename": "douyin_7715749174272199990.mp4",
+    "sha256_head": "d2dea64eb7e114283b0ace17b0ad97d8b832519eec703bdca07458baa44707aa",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 37.12,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 53% + AI 生成视频 32% + 代码/模板渲染 9% + 3D 渲染 6% + 静态图 + 推拉动效 1%（其中 47% 时长实拍还是 AI 证据不足，待确认）；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（14.2s）、实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（5.4s）、真实照片（0.2s）；声音：BGM 132.5BPM（待确认，倾向现成曲库配乐） + 可能的音效 15 处（信号候选，待确认）；剪辑包装：字幕 33 句、花字 6 处、文字标注 27 处、贴纸/动图 5 处、可能有 12 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.629,
+  "reviewed_by_human": "研数(抽样看图13/38：storyboard+原尺寸多帧拼图；未全量并入)",
+  "shots": {
+    "count": 38,
+    "avg_duration_s": 0.977,
+    "median_duration_s": 0.94,
+    "min_duration_s": 0.12,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 35,
+      "dissolve": 1,
+      "jump": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 132.5,
+    "tempo_alternatives": [
+      66.3,
+      265.0
+    ],
+    "rms_dbfs": -17.1,
+    "peak_dbfs": -3.8,
+    "silence_ratio": 0.074,
+    "cuts_on_onset_ratio": 0.944,
+    "cuts_on_onset_chance": 0.995,
+    "cuts_on_beat_ratio": 0.472,
+    "cuts_on_beat_chance": 0.275,
+    "beat_synced_edit": false,
+    "sfx_count": 5
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 33 句（中部/底部/顶部，最多 1 行）：灰字、字高 4.0%；入场：直接出现×20、缩放弹出×3、淡入×2、滑入×1；句中有弹跳/变色动效",
+      "花字 6 处（字号大、红色字、橙色字、多色/渐变、倾斜、粗描边、黄色字、蓝色字）：「鹦鵝洲长江大橋」、「318」、「醉杏运」、「Q Paulowade.晓书」、「QPaulowade.晓书」、「H23BGZ」",
+      "文字标注 27 处（其中 1 个跟着物体移动）：「抖音」、「抖音号： qxshfreer」、「2026」、「盛大退场」、「抖意S」、「意」等",
+      "贴纸/动图 静态贴纸/图片 3 处、动态贴纸/GIF 2 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 7 处、字幕出现 3 处、花字出现 2 处",
+      "按台词定位 10 处（换文案时跟着这句话走，不按原秒数放）：文字标注「车梯与列」 → 「注意登车梯与列车间」开始后 0.0s，对上「车梯与列」、花字「鹦鵝洲长江大橋」 → 「湖北省·武汉市」开始后 0.0s、静态贴纸/图片 → 「江西省·九江市」开始后 0.1s等",
+      "常驻图层 8 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音号： qxshfreer」 0.0–34.2s（2 段）、文字标注「抖音」 5.0–34.2s、静态贴纸/图片 5.9–8.3s、文字标注「Q Paulowade.晓书」 8.0–27.7s（3 段）等"
+    ],
+    "counts": {
+      "text": {
+        "label": 33,
+        "subtitle": 33,
+        "huazi": 6
+      },
+      "stickers": 5
+    },
+    "subtitle_cues": 33,
+    "subtitle_mean_chars": 9.9,
+    "subtitle_median_chars": 9,
+    "subtitle_max_chars": 18,
+    "sfx_anchored_count": 10,
+    "audio_sfx_event_count": 5
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
