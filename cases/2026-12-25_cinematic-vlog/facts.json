@@ -1,0 +1,80 @@
+{
+  "case_id": "2026-12-25_cinematic-vlog",
+  "title": "@余导爱拍片《电影感VLOG短视频拍摄技巧 全程干货欢迎收藏学习》",
+  "source": "<WORKSPACE>/douyin_7719779506411621682.mp4",
+  "status": "完整拆解+全量看图复核131/131(apply-review已并入)",
+  "archived_from": "<WORKSPACE>/out_cinematic-vlog",
+  "source_meta": {
+    "filename": "douyin_7719779506411621682.mp4",
+    "sha256_head": "26c500bef72c7191a2c43727dabe26e86b12e83da31559e4b3dbc8778b48e066",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 391.92,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 97% + 代码/模板渲染 1% + AI 生成视频 1%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（382.1s）；声音：人声 + 可能的音效 152 处（信号候选，待确认）；剪辑包装：花字 2 处、标题 1 处、文字标注 211 处、贴纸/动图 6 处、可能有 91 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.834,
+  "reviewed_by_human": "研数：全量131/131(storyboard+原尺寸3列分组拼图4组+14张关键镜原尺寸放大)",
+  "shots": {
+    "count": 131,
+    "avg_duration_s": 2.992,
+    "median_duration_s": 1.52,
+    "min_duration_s": 0.16,
+    "max_duration_s": 26.68,
+    "transitions": {
+      "start": 1,
+      "flash": 6,
+      "cut": 116,
+      "jump": 3,
+      "dissolve": 2,
+      "wipe": 1,
+      "slide": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -19.5,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.066,
+    "cuts_on_onset_ratio": 0.762,
+    "cuts_on_onset_chance": 0.874,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": 73
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 2 处（字号大、多色/渐变、蓝色字）：「抖音」、「抖音号: YuP1984 Q」",
+      "标题 1 处：「Yupfilm」",
+      "文字标注 211 处（其中 8 个跟着物体移动）：「Q 余导爱拍片」、「来看看这个视频怎么样」、「所有技巧全都教给你」、「直接模仿拍摄」、「抖音」、「新手小白也能轻松学会」等",
+      "贴纸/动图 动态贴纸/GIF 6 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 88 处、切镜 10 处、贴纸出现 2 处、标题出现 1 处",
+      "常驻图层 10 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：花字「抖音」 0.0–388.9s（6 段）、花字「抖音号: YuP1984 Q」 0.0–388.9s（3 段）、文字标注「Q余导爱拍片」 5.7–387.3s（15 段）、动态贴纸/GIF 7.8–14.8s等"
+    ],
+    "counts": {
+      "text": {
+        "huazi": 2,
+        "label": 219,
+        "title": 1
+      },
+      "stickers": 6
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 79,
+    "audio_sfx_event_count": 73
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
