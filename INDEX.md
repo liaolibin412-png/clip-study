@@ -40,6 +40,8 @@
 | [`2026-12-25_three-openings`](cases/2026-12-25_three-openings/notes.md) · 陨辰 第38期：常见的三种开场效果 | 99.124s · 1280×720 | 29（内容 28，末镜平台卡） | 3.432s | 0（--no-ocr，ASR未装） | 127.6 | False | QwenWork(分镜逐字核实三法步骤+末镜3.00s片尾卡确认+引擎滤镜盘点) |
 | [`2026-12-25_jianghu-mashup`](cases/2026-12-25_jianghu-mashup/notes.md) · 阿邦剪影《江湖多少事，尽付杯中酒》武侠混剪 | 33.367s · 1280×720 · 60fps | 50（内容 49，末镜平台卡） | 0.665s | 8 句 | 139.7 | True | QwenWork(分镜+末帧逐字确认平台卡+网格对齐复算) |
 | [`2026-12-25_apple-watch-ad`](cases/2026-12-25_apple-watch-ad/notes.md) · Apple《别让懒拖后腿》Apple Watch S12 广告 | 33.035s · 1280×720 | 25（内容 24，末镜平台卡） | 1.250s | 0（无内容字幕） | None | False | QwenWork(原尺寸逐帧看图4帧推翻工具判定：工具99%合成→实为~90%实拍) |
+| [`2026-12-25_updream-tvc-skill`](cases/2026-12-25_updream-tvc-skill/notes.md) · Sharkie AIGC《AI汽车TVC Skill + updream三编辑》 | 36.245s · 1280×720 · 60fps | 38（内容 37，末镜平台卡） | 0.897s | 0（--no-ocr） | 123.0 | False | QwenWork(看图证实：宣称的三功能无界面演示，仅文案主张) |
+| [`2026-12-25_acepro3-hk`](cases/2026-12-25_acepro3-hk/notes.md) · 阿莫西木《带上Ace Pro 3去哪都能随时出片》香港旅拍 | 26.548s · 1280×720 | 36（内容 35，末镜疑似平台卡待确认） | 0.672s | 8 句，均 11.8 字 | 101.3 | True | QwenWork(数值复算证实否证已上线T01；末镜看图因429待补) |
 | [`2026-12-25_guizhou-arc`](cases/2026-12-25_guizhou-arc/notes.md) · @噢耶《用一道圆弧，串起我的家乡贵州》 | 23.133s · 1280×720 | 40 | 0.578s | 0 | 107.7 | False | 研数(全量看图40/40：storyboard+原尺寸3列分组拼图) |
 | [`2026-12-25_wuyuan-shaiqiu`](cases/2026-12-25_wuyuan-shaiqiu/notes.md) · @林千寻《在江西婺源，村里的人们把丰收晒成了一副秋日盛景》 | 97.217s · 1280×720 | 81 | 1.2s | 49 句，均 6.1 字 | 136.0 | False | 研数(全量看图81/81：storyboard+原尺寸3列分组拼图5组) |
 | [`2026-12-25_gle-guizhou`](cases/2026-12-25_gle-guizhou/notes.md) · @长安范儿《黔山贵水，自由“奔驰”》全新长轴距GLE贵州自驾 | 287.267s · 1280×720 | 165 | 1.741s | 137 句，均 8.1 字 | 99.4 | False | 研数(全量看图165/165：storyboard+原尺寸3列分组拼图11组) |
