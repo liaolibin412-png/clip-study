@@ -1,0 +1,79 @@
+{
+  "case_id": "2026-12-25_mask-reverse",
+  "title": "@低谷老己《每日剪辑技能打卡｜Day35 练习✨｜蒙版倒放卡点片头》",
+  "source": "<WORKSPACE>/douyin_7708327690436396517.mp4",
+  "status": "完整拆解+全量看图复核18/18已apply-review",
+  "archived_from": "<WORKSPACE>/out_mask-reverse",
+  "source_meta": {
+    "filename": "douyin_7708327690436396517.mp4",
+    "sha256_head": "72aa4e3e01795d20c658cab78265543b1eb87163eea999edba53a2c0c0dbba65",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 26.267,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 79% + 代码/模板渲染 17% + AI 生成视频 4%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（20.6s）；声音：人声 + BGM 107.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 17 处（信号候选，待确认）；剪辑包装：花字 7 处、文字标注 21 处、贴纸/动图 3 处、可能有 14 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.798,
+  "reviewed_by_human": "研数(全量看图18/18：storyboard+原尺寸2列分组拼图2组+末镜提亮逐帧+蒙版运动12帧放大；apply-review 已并入)",
+  "shots": {
+    "count": 18,
+    "avg_duration_s": 1.459,
+    "median_duration_s": 1.2,
+    "min_duration_s": 0.267,
+    "max_duration_s": 3.267,
+    "transitions": {
+      "start": 1,
+      "cut": 14,
+      "blur": 3
+    }
+  },
+  "audio": {
+    "tempo_bpm": 107.7,
+    "tempo_alternatives": [
+      53.8,
+      215.3
+    ],
+    "rms_dbfs": -12.6,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.101,
+    "cuts_on_onset_ratio": 1.0,
+    "cuts_on_onset_chance": 0.913,
+    "cuts_on_beat_ratio": 0.412,
+    "cuts_on_beat_chance": 0.234,
+    "beat_synced_edit": false,
+    "sfx_count": 4
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 7 处（字号大、蓝色字、红色字、青色字、弹出入场、橙色字、多色/渐变）：「抖音号：5473783767」、「Q 低谷老己」、「Q低谷老己」、「Q低谷老己」、「Q低谷老己」、「Q低谷老己」等",
+      "文字标注 21 处：「抖音」、「RECAPMONENT」、「抖音」、「抖音号：5473783767」、「have」、「alter」等",
+      "另有 2 处疑似贴纸（画面里一块突然变了，可能只是画面内容），需要看图确认",
+      "贴纸/动图 动态贴纸/GIF 3 处",
+      "可能的音效卡点（信号候选，待确认）：花字出现 5 处、贴纸出现 5 处、文字标注出现 4 处、切镜 1 处",
+      "常驻图层 5 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–23.3s（3 段）、花字「抖音号：5473783767」 0.0–23.1s（2 段）、花字「Q低谷老己」 7.0–22.1s（2 段）、动态贴纸/GIF 12.3–15.5s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 29,
+        "huazi": 7,
+        "scene": 1
+      },
+      "stickers": 5
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 13,
+    "audio_sfx_event_count": 4
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

@@ -1,0 +1,1017 @@
+{
+ "by": "研数(全量看图18/18：storyboard+原尺寸2列分组拼图2组+末镜23.1-26.1s提亮逐帧+蒙版运动12帧放大；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-0.83",
+   "label_probs": {
+    "code_render": 0.97
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯色深红底+白色粗体「RECAP MONENT」标题卡，或 23.25–26.267s 抖音关注卡（大家都在抖音/搜索「蒙版卡点高级感视频教程」/截图保存到相册/抖音搜索页扫一扫），属代码/模板渲染"
+   ],
+   "description": "深红底(#8B1E2D)白色粗体「RECAP MONENT」静态标题卡（字形拼作 MONENT）",
+   "narrative": {
+    "role": "0–1.57s 「RECAP MONENT」红白字卡 + 矩形/竖缝蒙版擦除开场",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "0.83-1.10",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "红色矩形横条蒙版擦除揭出碧海青山航拍，红字「RECAP MONENT」叠印",
+   "narrative": {
+    "role": "0–1.57s 「RECAP MONENT」红白字卡 + 矩形/竖缝蒙版擦除开场",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "1.10-1.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "红底竖缝蒙版开合揭出人物与海面，白色底框红字「RECAP MONENT」",
+   "narrative": {
+    "role": "0–1.57s 「RECAP MONENT」红白字卡 + 矩形/竖缝蒙版擦除开场",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "1.57-4.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "快艇尾浪与碧海航拍 + 红字「RECAP MONENT」",
+   "narrative": {
+    "role": "1.57–14.30s 蒙版卡点递进：快艇→游艇→帆船→伊斯坦布尔多窗展开",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "4.50-6.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "快艇拖曳水上摩托实拍（蓝绿海水）",
+   "narrative": {
+    "role": "1.57–14.30s 蒙版卡点递进：快艇→游艇→帆船→伊斯坦布尔多窗展开",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "6.73-7.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "海面阳光波光特写实拍",
+   "narrative": {
+    "role": "1.57–14.30s 蒙版卡点递进：快艇→游艇→帆船→伊斯坦布尔多窗展开",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "7.57-8.63",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "船头女子坐姿逆光实拍",
+   "narrative": {
+    "role": "1.57–14.30s 蒙版卡点递进：快艇→游艇→帆船→伊斯坦布尔多窗展开",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "8.63-9.87",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "海上帆船群航拍实拍",
+   "narrative": {
+    "role": "1.57–14.30s 蒙版卡点递进：快艇→游艇→帆船→伊斯坦布尔多窗展开",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "9.87-11.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "红色矩形蒙版框内豪华游艇日落（右侧红边）",
+   "narrative": {
+    "role": "1.57–14.30s 蒙版卡点递进：快艇→游艇→帆船→伊斯坦布尔多窗展开",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "11.20-12.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "红底竖缝蒙版内白帆船俯拍（缝边露出局部字母）",
+   "narrative": {
+    "role": "1.57–14.30s 蒙版卡点递进：快艇→游艇→帆船→伊斯坦布尔多窗展开",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "12.23-14.30",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "红底右上小窗蒙版：土耳其国旗与人群，向多窗展开",
+   "narrative": {
+    "role": "1.57–14.30s 蒙版卡点递进：快艇→游艇→帆船→伊斯坦布尔多窗展开",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "14.30-15.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "伊斯坦布尔海岸线城市与轮渡实拍",
+   "narrative": {
+    "role": "14.30–23.25s 城市地标巡礼收束 + 红底小窗剪影回扣",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "15.57-16.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "白色邮轮与滨水城市实拍",
+   "narrative": {
+    "role": "14.30–23.25s 城市地标巡礼收束 + 红底小窗剪影回扣",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "16.67-17.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "伊斯坦布尔白色圆形大窗建筑实拍",
+   "narrative": {
+    "role": "14.30–23.25s 城市地标巡礼收束 + 红底小窗剪影回扣",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "17.83-18.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "「Berlin Hauptbahnhof」柏林中央车站与黄色巴士实拍",
+   "narrative": {
+    "role": "14.30–23.25s 城市地标巡礼收束 + 红底小窗剪影回扣",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "18.93-21.03",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "红底矩形小窗内背对镜头举手臂的晚霞剪影",
+   "narrative": {
+    "role": "14.30–23.25s 城市地标巡礼收束 + 红底小窗剪影回扣",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "21.03-23.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：游艇尾浪/帆船帆索/城市建筑透视/人群与巴士细节连续且符合真实物理；深红底与矩形、竖缝、多窗蒙版为后期二维擦除/框选，内嵌画面仍是真实旅行实拍，离线把蒙版边缘与平台转码后的高饱和海面误判为 AI/3D/静帧推拉"
+   ],
+   "description": "帆船与海面实拍（倒放/慢放点缀）",
+   "narrative": {
+    "role": "14.30–23.25s 城市地标巡礼收束 + 红底小窗剪影回扣",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "23.00-26.27",
+   "label_probs": {
+    "code_render": 0.97
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯色深红底+白色粗体「RECAP MONENT」标题卡，或 23.25–26.267s 抖音关注卡（大家都在抖音/搜索「蒙版卡点高级感视频教程」/截图保存到相册/抖音搜索页扫一扫），属代码/模板渲染"
+   ],
+   "description": "镜头边界漏并：前0.25s实拍淡出 + 23.25–26.267s 恰3.017s抖音平台关注卡（含搜索词「蒙版卡点高级感视频教程」）",
+   "narrative": {
+    "role": "23.25–26.267s 抖音平台关注卡（带搜索词，统计剔除）",
+    "point": "以深红底白字「RECAP MONENT」为视觉母题，靠矩形/竖缝/多窗蒙版贴合鼓点切换真实旅行素材，做出高级感 vlog 片头；倒放仅作点缀"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "实拍素材以航拍/稳定器移动机位为主（游艇、帆船、城市海岸）；离线 aspects 仅覆盖 2.0s 低置信段，不可作为全片机位基准",
+   "gear_guess": "无人机+稳定器+手机旅拍素材；后期二维蒙版动画"
+  },
+  "lighting": {
+   "lighting_overall": "自然日光（碧海正午/日落逆光/柏林阴天），离线统计仅 2.0s 段不可引用"
+  },
+  "grade": {
+   "grade_overall": "旅行实拍自然色 + 统一深红(#8B1E2D)底与白/红粗体大字母题；离线低饱和偏冷统计仅 2.0s 段不可引用"
+  },
+  "editing": {
+   "editing": "内容 0–23.25s / 17 镜，均 1.353s、中位 1.167s、44.35 刀/分；硬切 14 + 模糊转场 3；深红底矩形/竖缝/多窗蒙版擦除反复出现，卡点靠蒙版运动对齐鼓点而非逐拍锁死切点；常驻账号水印「抖音号：54737837670 / Q低谷老己」"
+  },
+  "format": {
+   "format": "1280×720 16:9，30.0fps（平台转码，native30=False），26.267s（含 3.017s 平台关注卡）"
+  }
+ },
+ "story": {
+  "summary": "@低谷老己「每日剪辑技能打卡｜Day35」蒙版倒放卡点 vlog 片头教程示范成片（无软件录屏、无真人讲解）：深红底白色「RECAP MONENT」字卡立题 → 矩形横条/竖缝蒙版擦除揭出碧海快艇 → 红字叠印与多窗蒙版扩展至伊斯坦布尔、柏林城市地标 → 红底小窗剪影回扣 → 帆船倒放收束；23.25s 后接 3.017s 抖音关注卡（带搜索词「蒙版卡点高级感视频教程」）。",
+  "hook": "0–1.57s 深红底白字「RECAP MONENT」+ 0.833s 红色横条蒙版擦出海面，3 秒内把「色块—蒙版—实拍」的公式亮明",
+  "highlights": [
+   "0–2.2s 红底白字与红字反色叠印「RECAP MONENT」",
+   "9.867–14.30s 红色矩形框 → 竖缝 → 右上小窗 → 三窗展开的蒙版递进",
+   "23.25–26.267s 带搜索词的平台卡变体（算法漏并前 0.25s 实拍淡出）"
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_03",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_04",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_05",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
