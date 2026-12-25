@@ -1,0 +1,5475 @@
+{
+  "by": "研数(抽样看图 12/132：storyboard 全览 + 原尺寸多帧拼图 001/011/022/045/065/080/095/105/115/125/131/132；未全量并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.96",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "photo",
+      "evidence": [
+        "实拍林荫道女生滑滑板/跳跃，人体动作与运动模糊连续，离线判 ai_video 0.46 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "1.96-4.32",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "4.32-5.08",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "5.08-5.76",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "5.76-6.24",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "6.24-6.48",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "6.48-6.84",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "6.84-7.28",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "7.28-7.72",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "7.72-8.08",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "8.08-11.56",
+      "label_probs": {
+        "live_action": 0.95,
+        "ai_video": 0.05
+      },
+      "image_source": "photo",
+      "evidence": [
+        "实拍男讲师室内口播 + 大字「快剪」叠加，离线判 ai_video 0.40 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "11.56-13.48",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "13.48-16.24",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "16.24-16.64",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "16.64-17.16",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "17.16-17.68",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "17.68-18.16",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "18.16-18.64",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "18.64-19.12",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "19.12-19.64",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "19.64-26.52",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "26.52-34.80",
+      "label_probs": {
+        "screen_capture": 0.85,
+        "code_render": 0.1,
+        "live_action": 0.05
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "剪映电脑版时间轴录屏，展示「出门游玩」关键动作工程排列，离线判 cg_3d 0.40 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "34.80-39.48",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "39.48-40.00",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "40.00-40.44",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "40.44-40.76",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "40.76-41.12",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "41.12-41.60",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "41.60-42.08",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "42.08-42.60",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "42.60-43.88",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "43.88-48.88",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_033",
+      "time": "48.88-49.44",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_034",
+      "time": "49.44-50.04",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "50.04-50.52",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_036",
+      "time": "50.52-51.00",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_037",
+      "time": "51.00-51.56",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_038",
+      "time": "51.56-52.16",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_039",
+      "time": "52.16-54.32",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_040",
+      "time": "54.32-55.12",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_041",
+      "time": "55.12-57.52",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_042",
+      "time": "57.52-58.08",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_043",
+      "time": "58.08-58.68",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_044",
+      "time": "58.68-59.36",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_045",
+      "time": "59.36-59.84",
+      "label_probs": {
+        "live_action": 0.95,
+        "ai_video": 0.05
+      },
+      "image_source": "photo",
+      "evidence": [
+        "实拍户外手打开行李箱拉杆/整理关键动作特写（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_046",
+      "time": "59.84-60.32",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_047",
+      "time": "60.32-60.96",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_048",
+      "time": "60.96-61.64",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_049",
+      "time": "61.64-69.12",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_050",
+      "time": "69.12-70.28",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_051",
+      "time": "70.28-71.00",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_052",
+      "time": "71.00-71.80",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_053",
+      "time": "71.80-72.28",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_054",
+      "time": "72.28-72.68",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_055",
+      "time": "72.68-73.24",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_056",
+      "time": "73.24-73.56",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_057",
+      "time": "73.56-73.88",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_058",
+      "time": "73.88-74.16",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_059",
+      "time": "74.16-74.40",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_060",
+      "time": "74.40-74.64",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_061",
+      "time": "74.64-74.84",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_062",
+      "time": "74.84-75.04",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_063",
+      "time": "75.04-76.20",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_064",
+      "time": "76.20-83.64",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_065",
+      "time": "83.64-85.52",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "白底关键动作清单表格展示（化妆包/打底/眉毛/口红/定妆），代码/文档渲染（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_066",
+      "time": "85.52-90.20",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_067",
+      "time": "90.20-93.48",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_068",
+      "time": "93.48-95.40",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_069",
+      "time": "95.40-96.32",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_070",
+      "time": "96.32-96.84",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_071",
+      "time": "96.84-97.24",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_072",
+      "time": "97.24-97.52",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_073",
+      "time": "97.52-97.88",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_074",
+      "time": "97.88-101.52",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_075",
+      "time": "101.52-107.28",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_076",
+      "time": "107.28-108.88",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_077",
+      "time": "108.88-110.60",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_078",
+      "time": "110.60-111.96",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_079",
+      "time": "111.96-113.92",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_080",
+      "time": "113.92-116.08",
+      "label_probs": {
+        "live_action": 0.95,
+        "ai_video": 0.05
+      },
+      "image_source": "photo",
+      "evidence": [
+        "实拍男讲师室内口播对比变焦效果，离线判 ai_video 0.4x 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_081",
+      "time": "116.08-116.32",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_082",
+      "time": "116.32-116.44",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_083",
+      "time": "116.44-116.84",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_084",
+      "time": "116.84-117.04",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_085",
+      "time": "117.04-117.36",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_086",
+      "time": "117.36-117.56",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_087",
+      "time": "117.56-118.04",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_088",
+      "time": "118.04-118.32",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_089",
+      "time": "118.32-118.68",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_090",
+      "time": "118.68-119.96",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_091",
+      "time": "119.96-120.40",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_092",
+      "time": "120.40-121.32",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_093",
+      "time": "121.32-121.84",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_094",
+      "time": "121.84-122.32",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_095",
+      "time": "122.32-122.60",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "photo",
+      "evidence": [
+        "实拍手抚摸长毛猫特写，用于「加变焦」对比演示，离线判 ai_video 0.4x 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_096",
+      "time": "122.60-122.96",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_097",
+      "time": "122.96-125.12",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_098",
+      "time": "125.12-125.88",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_099",
+      "time": "125.88-126.68",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_100",
+      "time": "126.68-127.76",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_101",
+      "time": "127.76-133.04",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_102",
+      "time": "133.04-152.20",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_103",
+      "time": "152.20-154.88",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_104",
+      "time": "154.88-161.76",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_105",
+      "time": "161.76-164.76",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "紫黑底要点标题卡「第一、不要有过多冗余的内容」，代码渲染（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      }
+    },
+    {
+      "id": "shot_106",
+      "time": "164.76-195.96",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_107",
+      "time": "195.96-196.64",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_108",
+      "time": "196.64-203.16",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_109",
+      "time": "203.16-206.12",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      }
+    },
+    {
+      "id": "shot_110",
+      "time": "206.12-213.84",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_111",
+      "time": "213.84-217.40",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_112",
+      "time": "217.40-224.96",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_113",
+      "time": "224.96-225.84",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      }
+    },
+    {
+      "id": "shot_114",
+      "time": "225.84-226.52",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_115",
+      "time": "226.52-227.00",
+      "label_probs": {
+        "live_action": 0.95,
+        "ai_video": 0.05
+      },
+      "image_source": "photo",
+      "evidence": [
+        "实拍手指按打火机点火特写，用于真实音效对比演示，离线判 cg_3d 0.3x 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_116",
+      "time": "227.00-227.24",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_117",
+      "time": "227.24-227.60",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_118",
+      "time": "227.60-228.04",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_119",
+      "time": "228.04-228.48",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_120",
+      "time": "228.48-228.84",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_121",
+      "time": "228.84-229.64",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_122",
+      "time": "229.64-230.72",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      }
+    },
+    {
+      "id": "shot_123",
+      "time": "230.72-231.40",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_124",
+      "time": "231.40-231.88",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_125",
+      "time": "231.88-232.12",
+      "label_probs": {
+        "live_action": 0.9,
+        "cg_3d": 0.1
+      },
+      "image_source": "photo",
+      "evidence": [
+        "实拍桌面手办摆件与悬浮道具、暖色火光，音效对比示例（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_126",
+      "time": "232.12-232.48",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_127",
+      "time": "232.48-232.92",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_128",
+      "time": "232.92-233.36",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_129",
+      "time": "233.36-233.72",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_130",
+      "time": "233.72-234.52",
+      "label_probs": {},
+      "image_source": "unknown",
+      "evidence": [],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_131",
+      "time": "234.52-252.76",
+      "label_probs": {
+        "live_action": 0.95,
+        "ai_video": 0.05
+      },
+      "image_source": "photo",
+      "evidence": [
+        "实拍男讲师收尾口播「画面负责冲击力，音效负责沉浸感」（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_132",
+      "time": "252.76-255.76",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "深蓝底抖音关注卡「自由摄影 / 关注」+ 头像，code_render 0.81 判定正确（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "三类画面交替：实拍口播讲师+生活关键动作素材（滑板/行李箱/化妆/撸猫/点火）+ 剪映时间轴录屏 + 要点标题卡/清单表格",
+      "gear_guess": "实拍摄影 + 屏幕录制 + 图文卡，非 AI 生成"
+    },
+    "grade": {
+      "grade_overall": "自然中性调色，室内口播暖色背景，示例素材保留原色；紫黑底要点卡与白底清单表为统一视觉锚点"
+    },
+    "editing": {
+      "editing": "255.76s / 132 镜，均镜 1.938s / 中位 0.56s，88 镜 <1s、最长 31.2s，31.0 刀/分；TTS 口播人声 True(0.658)、音乐 False、卡点 False；字幕 20 / 花字 2 / 文字标注 152 / 贴纸动图 4 / 常驻图层 17"
+    },
+    "format": {
+      "format": "1280x720 横屏、25fps、255.76s，摄影剪辑教学片（口播讲解 + 关键动作示例 + 对比演示 + 片尾关注卡）"
+    }
+  },
+  "story": {
+    "summary": "@自由摄影「超实用【快剪】技巧，一学就会」：4分16秒快剪教学。定义 Quick cut = 用最短镜头最快讲清一件事；给出「关键动作拼贴」方法（出门游玩/化妆/穿衣示例）、「加变焦推进拉远」升级、「镜头减法」与「同步捕捉真实音效」两个注意点。点赞 2530、收藏 2059、评论 84、转发 433。",
+    "hook": "0-3.4s 实拍滑板侧跳慢动作 + 大字「快」「剪」+「今天我们学——快剪」直接亮主题，3.4-9.2s 用「这就是快剪」给出定义",
+    "highlights": [
+      "定义-方法-升级-避坑四段式：最短镜头讲清一件事 → 纸上列关键动作一动作一镜 → 加推进/拉远强调细节与全貌 → 减法+真实音效",
+      "具体减法案例：穿衣 6 镜（拿衣服/撑开/穿这边的衣袖/拉链/戴帽子）压成 3 镜（拿衣服/直接穿好/拉链或戴帽子），「大脑自动脑补信息」",
+      "「画面负责冲击力，音效负责沉浸感」——拍摄时同步捕捉撞击声与不同材质碰撞声，并做无音效/有音效对比"
+    ]
+  },
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_05",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_015",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_017",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_019",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_021",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_031",
+        "kind": ""
+      },
+      {
+        "id": "text_032",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_033",
+        "kind": ""
+      },
+      {
+        "id": "text_035",
+        "kind": ""
+      },
+      {
+        "id": "text_036",
+        "kind": ""
+      },
+      {
+        "id": "text_037",
+        "kind": ""
+      },
+      {
+        "id": "text_038",
+        "kind": ""
+      },
+      {
+        "id": "text_039",
+        "kind": ""
+      },
+      {
+        "id": "text_040",
+        "kind": ""
+      },
+      {
+        "id": "text_041",
+        "kind": ""
+      },
+      {
+        "id": "text_043",
+        "kind": ""
+      },
+      {
+        "id": "text_044",
+        "kind": ""
+      },
+      {
+        "id": "text_045",
+        "kind": ""
+      },
+      {
+        "id": "text_047",
+        "kind": ""
+      },
+      {
+        "id": "text_048",
+        "kind": ""
+      },
+      {
+        "id": "text_049",
+        "kind": ""
+      },
+      {
+        "id": "text_050",
+        "kind": ""
+      },
+      {
+        "id": "text_051",
+        "kind": ""
+      },
+      {
+        "id": "text_052",
+        "kind": ""
+      },
+      {
+        "id": "text_053",
+        "kind": ""
+      },
+      {
+        "id": "text_054",
+        "kind": ""
+      },
+      {
+        "id": "text_055",
+        "kind": ""
+      },
+      {
+        "id": "text_056",
+        "kind": ""
+      },
+      {
+        "id": "text_058",
+        "kind": ""
+      },
+      {
+        "id": "text_059",
+        "kind": ""
+      },
+      {
+        "id": "text_062",
+        "kind": ""
+      },
+      {
+        "id": "text_063",
+        "kind": ""
+      },
+      {
+        "id": "text_064",
+        "kind": ""
+      },
+      {
+        "id": "text_065",
+        "kind": ""
+      },
+      {
+        "id": "text_066",
+        "kind": ""
+      },
+      {
+        "id": "text_067",
+        "kind": ""
+      },
+      {
+        "id": "text_068",
+        "kind": ""
+      },
+      {
+        "id": "text_070",
+        "kind": ""
+      },
+      {
+        "id": "text_069",
+        "kind": ""
+      },
+      {
+        "id": "text_071",
+        "kind": ""
+      },
+      {
+        "id": "text_072",
+        "kind": ""
+      },
+      {
+        "id": "text_074",
+        "kind": ""
+      },
+      {
+        "id": "text_075",
+        "kind": ""
+      },
+      {
+        "id": "text_076",
+        "kind": ""
+      },
+      {
+        "id": "text_077",
+        "kind": ""
+      },
+      {
+        "id": "text_078",
+        "kind": ""
+      },
+      {
+        "id": "text_079",
+        "kind": ""
+      },
+      {
+        "id": "text_080",
+        "kind": ""
+      },
+      {
+        "id": "text_081",
+        "kind": ""
+      },
+      {
+        "id": "text_082",
+        "kind": ""
+      },
+      {
+        "id": "text_083",
+        "kind": ""
+      },
+      {
+        "id": "text_084",
+        "kind": ""
+      },
+      {
+        "id": "text_085",
+        "kind": ""
+      },
+      {
+        "id": "text_086",
+        "kind": ""
+      },
+      {
+        "id": "text_087",
+        "kind": ""
+      },
+      {
+        "id": "text_088",
+        "kind": ""
+      },
+      {
+        "id": "text_089",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

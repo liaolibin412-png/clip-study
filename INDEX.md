@@ -19,6 +19,7 @@
 | [`2026-12-25_2026-grand-exit`](cases/2026-12-25_2026-grand-exit/notes.md) · @Paulowade.晓书 四面八方皆是前方，我的2026即将迎来盛大退场（旅拍器材快剪） | 37.12s · 1280×720 | 38 | 0.977s | 33 句，均 9.9 字 | 132.5 | False | 研数(抽样看图13/38：storyboard+原尺寸多帧拼图；未全量并入) |
 | [`2026-12-25_ai-edit-fata`](cases/2026-12-25_ai-edit-fata/notes.md) · @Vikki的无限进化 AI剪辑大法合集 | 97.7s · 1280×720 | 47 | 2.079s | 78 句，均 10.1 字 | 127.6 | False | QwenWork抽样看图(真人出镜+界面演示确认) |
 | [`2026-12-25_bj-autumn-cinematic`](cases/2026-12-25_bj-autumn-cinematic/notes.md) · @西江月 电影感北京秋色 | 51.267s · 1280×720 | 23 | 2.229s | 10 句，均 6.4 字 | 110.0 | False | QwenWork抽样看图(原尺寸帧确认letterbox+实拍) |
+| [`2026-12-25_fastcut-logic`](cases/2026-12-25_fastcut-logic/notes.md) · @自由摄影 超实用【快剪】技巧，一学就会 | 255.76s · 1280×720 | 132 | 1.938s | 20 句，均 5.2 字 | None | False | 研数(抽样看图12/132：storyboard+原尺寸多帧拼图；未全量并入) |
 
 ## 未完成 / 待补跑
 
