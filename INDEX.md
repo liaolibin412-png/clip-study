@@ -15,6 +15,7 @@
 | [`2026-12-25_universal-opening`](cases/2026-12-25_universal-opening/notes.md) · @泪白学剪辑 万能开场来啦（剪映9种开场教程） | 17.8s · 1280×720 | 7 | 2.543s | 0 | 129.2 | False | 研数(全量看图7/7：storyboard+原尺寸帧) |
 | [`2026-12-25_2026-memory-tutorial`](cases/2026-12-25_2026-memory-tutorial/notes.md) · @橙子学剪辑 2026年度回忆碎片教程 | 106.033s · 720×1556 | 51 | 2.079s | 73 句，均 6.4 字 | 129.2 | False | QwenWork抽样看图(原尺寸帧确认屏幕录制) |
 | [`2026-12-25_vlog-beat-tutorial`](cases/2026-12-25_vlog-beat-tutorial/notes.md) · @帧帧爱剪辑 今天学习vlog卡点效果（剪映实操教程） | 278.667s · 1280×720 | 58 | 4.805s | 79 句，均 9.0 字 | 120.2 | False | 研数(抽样看图8/58：storyboard+原尺寸帧；未全量并入) |
+| [`2026-12-25_hulunbuir-leba`](cases/2026-12-25_hulunbuir-leba/notes.md) · @长安范儿 呼伦贝尔列巴飘香 | 191.391s · 1280×720 | 116 | 1.65s | 49 句，均 11.3 字 | 101.3 | False | QwenWork抽样看图(原尺寸帧全实拍确认) |
 
 ## 未完成 / 待补跑
 

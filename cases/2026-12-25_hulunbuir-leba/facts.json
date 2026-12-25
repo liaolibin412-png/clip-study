@@ -1,0 +1,83 @@
+{
+  "case_id": "2026-12-25_hulunbuir-leba",
+  "title": "@长安范儿 呼伦贝尔列巴飘香",
+  "source": "<WORKSPACE>/douyin_7722164906409265658.mp4",
+  "status": "拆解完成+抽样看图5/116并入",
+  "archived_from": "<WORKSPACE>/out_hulunbuir_leba",
+  "source_meta": {
+    "filename": "douyin_7722164906409265658.mp4",
+    "sha256_head": "e0a2ed7cc38185bcca027f2e9d6b7bda93207fef1080b25e1719f2b958c98e67",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "duration": 191.391,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 84% + 静态图 + 推拉动效 9% + 代码/模板渲染 5% + 3D 渲染 1%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（143.4s）；声音：人声 + BGM 101.3BPM（待确认，倾向现成曲库配乐） + 可能的音效 37 处（信号候选，待确认）；剪辑包装：字幕 49 句、花字 4 处、文字标注 49 处、贴纸/动图 9 处、可能有 27 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.561,
+  "reviewed_by_human": "QwenWork抽样看图(原尺寸帧全实拍确认)",
+  "shots": {
+    "count": 116,
+    "avg_duration_s": 1.65,
+    "median_duration_s": 1.468,
+    "min_duration_s": 0.2,
+    "max_duration_s": 5.072,
+    "transitions": {
+      "start": 1,
+      "cut": 109,
+      "flash": 4,
+      "blur": 1,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 101.3,
+    "tempo_alternatives": [
+      50.7,
+      202.7
+    ],
+    "rms_dbfs": -16.7,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.015,
+    "cuts_on_onset_ratio": 0.878,
+    "cuts_on_onset_chance": 0.898,
+    "cuts_on_beat_ratio": 0.157,
+    "cuts_on_beat_chance": 0.181,
+    "beat_synced_edit": false,
+    "sfx_count": 11
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 49 句（底部，最多 2 行）：灰字、白描边、字高 5.4%；入场：直接出现×21、淡入×12、滑入×7、缩放弹出×4、逐字出现×3；说到关键词时变色",
+      "花字 4 处（字号大、弹出入场、红色字、粗描边、倾斜、橙色字）：「Q长安范儿」、「CELM」、「NAV」、「创作支持：@山货上头条」",
+      "文字标注 49 处（其中 3 个跟着物体移动）：「抖音」、「抖音号:CHANGANFAN」、「每当西伯利亚的寒风掠过呼伦贝」、「抖音」、「茫茫草原便化作一片无垠的雪原」、「Q长安范儿」等",
+      "贴纸/动图 动态贴纸/GIF 9 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 21 处、贴纸出现 3 处、花字出现 2 处、切镜 1 处、字幕出现 1 处",
+      "按台词定位 12 处（换文案时跟着这句话走，不按原秒数放）：文字标注「Q长安范儿」 → 「抖音号: CHANGANFANER 」说完后 0.0s，对上「q长安范儿」、动态贴纸/GIF → 「抖音号: CHANGANFANER 」开始后 7.9s、动态贴纸/GIF → 「抖音号: CHANGANFANER 」开始后 7.9s等",
+      "常驻图层 18 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–188.4s（4 段）、文字标注「抖音号:CHANGANFAN」 0.0–188.3s（5 段）、花字「Q长安范儿」 0.7–107.1s（6 段）、文字标注「茫茫草原便化作一片无垠的雪原」 6.4–9.1s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 57,
+        "huazi": 4,
+        "subtitle": 49,
+        "scene": 2
+      },
+      "stickers": 9
+    },
+    "subtitle_cues": 49,
+    "subtitle_mean_chars": 11.3,
+    "subtitle_median_chars": 11,
+    "subtitle_max_chars": 36,
+    "sfx_anchored_count": 26,
+    "audio_sfx_event_count": 11
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
