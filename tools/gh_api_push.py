@@ -74,13 +74,15 @@ def has_object(sha):
 
 
 def local_tree():
-    """本地 HEAD 的 {path: blob_sha}。"""
-    out = git("ls-tree", "-r", "--format=%(path)\\t%(objectname)", "HEAD")
+    """本地 HEAD 的 {path: blob_sha}。用默认 ls-tree 输出（mode type sha\\tpath），
+    不依赖 --format 的转义行为。"""
+    out = git("ls-tree", "-r", "HEAD")
     m = {}
     for ln in out.splitlines():
-        if "\t" in ln:
-            pth, sha = ln.split("\t", 1)
-            m[pth.strip('"')] = sha
+        head, _, pth = ln.partition("\t")
+        parts = head.split()
+        if len(parts) == 3 and pth:
+            m[pth.strip('"')] = parts[2]
     return m
 
 
@@ -110,6 +112,10 @@ def main():
 
     rmap, base_tree, truncated = remote_tree_paths(parent)
     lmap = local_tree()
+    if not lmap:
+        raise RuntimeError("本地 HEAD 文件表为空（ls-tree 解析失败），拒绝推送以免误报成功")
+    if not rmap:
+        raise RuntimeError("远端 tree 表为空，拒绝推送")
     if truncated:
         raise RuntimeError("远端 tree 递归结果被截断，差异集不可靠，拒绝推送（请改用 git 协议或先 fetch）")
 
