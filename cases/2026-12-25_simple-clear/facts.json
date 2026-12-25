@@ -1,0 +1,78 @@
+{
+  "case_id": "2026-12-25_simple-clear",
+  "title": "@失控的土豆《喜欢简单的东西和清楚的感觉》",
+  "source": "<WORKSPACE>/douyin_7709874258436979362.mp4",
+  "status": "完整拆解+全量看图复核27/27已apply-review",
+  "archived_from": "<WORKSPACE>/out_simple-clear",
+  "source_meta": {
+    "filename": "douyin_7709874258436979362.mp4",
+    "sha256_head": "dcb28c1fcb2d9f4dc4a4afc3538c788287e759a9bf772f19eafb51d4335a3016",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 18.167,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 81% + 代码/模板渲染 19%；叠加层：花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（14.8s）；声音：人声 + BGM 136.0BPM（待确认，倾向现成曲库配乐） + 可能的音效 18 处（信号候选，待确认）；剪辑包装：花字 3 处、文字标注 32 处、可能有 15 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.843,
+  "reviewed_by_human": "研数(全量看图27/27：storyboard+原尺寸2列分组拼图3组+末镜提亮逐帧定位平台卡；apply-review 已并入)",
+  "shots": {
+    "count": 27,
+    "avg_duration_s": 0.673,
+    "median_duration_s": 0.6,
+    "min_duration_s": 0.2,
+    "max_duration_s": 3.4,
+    "transitions": {
+      "start": 1,
+      "jump": 15,
+      "cut": 10,
+      "flash": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 136.0,
+    "tempo_alternatives": [
+      68.0,
+      272.0
+    ],
+    "rms_dbfs": -12.6,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.166,
+    "cuts_on_onset_ratio": 0.92,
+    "cuts_on_onset_chance": 0.976,
+    "cuts_on_beat_ratio": 0.12,
+    "cuts_on_beat_chance": 0.261,
+    "beat_synced_edit": false,
+    "sfx_count": 3
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 3 处（棕色字、粗描边、字号大、倾斜）：「省级夜向文化构」、「“视姓问茶」、「棒水」",
+      "文字标注 32 处：「抖音」、「Q 失控的土豆」、「抖音」、「卫生间」、「小心地滑」、「抖音号：And19922CT」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 14 处、花字出现 1 处",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「Q 失控的土豆」 0.0–4.6s、文字标注「抖音」 2.0–15.2s（2 段）、文字标注「抖音号: And1992zh」 5.0–15.1s"
+    ],
+    "counts": {
+      "text": {
+        "label": 38,
+        "scene": 2,
+        "huazi": 3
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 15,
+    "audio_sfx_event_count": 3
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

@@ -1,0 +1,1945 @@
+{
+ "by": "研数(全量看图27/27：storyboard+原尺寸2列分组拼图3组+末镜14.6-17.5s提亮逐帧定位平台卡；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-0.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "黑车街口固定机位实拍，上下黑边，左上抖音水印",
+   "narrative": {
+    "role": "0–4.97s 江南水街随拍建立：街口→石桥→水面→书法碑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "0.20-0.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "同一街口+中央竖矩形蒙版窗叠层（简单分屏）",
+   "narrative": {
+    "role": "0–4.97s 江南水街随拍建立：街口→石桥→水面→书法碑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "0.83-1.43",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "石桥与河面彩色圆形装饰实拍，上下黑边+下方条带",
+   "narrative": {
+    "role": "0–4.97s 江南水街随拍建立：街口→石桥→水面→书法碑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "1.43-1.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "黑车逆光镜头+左上圆形账号头像贴纸",
+   "narrative": {
+    "role": "0–4.97s 江南水街随拍建立：街口→石桥→水面→书法碑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "1.67-3.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "江南石拱桥与临水街巷实拍",
+   "narrative": {
+    "role": "0–4.97s 江南水街随拍建立：街口→石桥→水面→书法碑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "3.20-3.63",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "河面水波纹特写实拍",
+   "narrative": {
+    "role": "0–4.97s 江南水街随拍建立：街口→石桥→水面→书法碑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "3.63-4.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "石桥洞与水面倒影实拍",
+   "narrative": {
+    "role": "0–4.97s 江南水街随拍建立：街口→石桥→水面→书法碑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "4.07-4.97",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "白墙黛瓦沿河街巷与喷泉实拍（「小心地滑」「喝茶听戏」店招）",
+   "narrative": {
+    "role": "0–4.97s 江南水街随拍建立：街口→石桥→水面→书法碑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "4.97-5.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "蓝底白字书法石碑特写实拍",
+   "narrative": {
+    "role": "0–4.97s 江南水街随拍建立：街口→石桥→水面→书法碑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "5.67-6.30",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "中央矩形画中画：锦鲤池与街景双层视角并置（OSMO ACTION 6 水印）",
+   "narrative": {
+    "role": "4.97–8.80s 中央矩形画中画双层视角：锦鲤与建筑并置",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "6.30-6.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "中央矩形画中画：锦鲤游动+外围街景",
+   "narrative": {
+    "role": "4.97–8.80s 中央矩形画中画双层视角：锦鲤与建筑并置",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "6.53-7.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "中央矩形画中画：锦鲤池与红砖建筑双层视角",
+   "narrative": {
+    "role": "4.97–8.80s 中央矩形画中画双层视角：锦鲤与建筑并置",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "7.23-8.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "中央矩形画中画：手持竹编灯笼特写+外围暗色街景",
+   "narrative": {
+    "role": "4.97–8.80s 中央矩形画中画双层视角：锦鲤与建筑并置",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "8.07-8.33",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "中央矩形画中画：红砖楼与蓝色路牌双层视角",
+   "narrative": {
+    "role": "4.97–8.80s 中央矩形画中画双层视角：锦鲤与建筑并置",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "8.33-8.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "同一红砖楼与路牌的画中画推进一档",
+   "narrative": {
+    "role": "4.97–8.80s 中央矩形画中画双层视角：锦鲤与建筑并置",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "8.57-8.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "红砖楼与蓝色路牌近景",
+   "narrative": {
+    "role": "4.97–8.80s 中央矩形画中画双层视角：锦鲤与建筑并置",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "8.80-9.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "高架桥下手持运动相机第一视角实拍（自拍入镜）",
+   "narrative": {
+    "role": "8.80–11.67s 手持第一视角→油纸伞光斑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "9.40-9.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "锦鲤与树影光斑实拍",
+   "narrative": {
+    "role": "8.80–11.67s 手持第一视角→油纸伞光斑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "9.83-10.77",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "石桥与锦鲤双画面叠层实拍",
+   "narrative": {
+    "role": "8.80–11.67s 手持第一视角→油纸伞光斑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "10.77-10.97",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "粉红油纸伞与圆形白色光斑实拍",
+   "narrative": {
+    "role": "8.80–11.67s 手持第一视角→油纸伞光斑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "10.97-11.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "粉红油纸伞特写实拍",
+   "narrative": {
+    "role": "8.80–11.67s 手持第一视角→油纸伞光斑",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "11.67-12.10",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "重庆「27 居民楼 / 超市」红墙街景实拍",
+   "narrative": {
+    "role": "11.67–15.15s 重庆红墙街景→红砖小店→公交掠过色散收束",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "12.10-12.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "花丛街景与超市街景双画面叠层",
+   "narrative": {
+    "role": "11.67–15.15s 重庆红墙街景→红砖小店→公交掠过色散收束",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "12.73-13.17",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "红砖墙、自行车与菜单板实拍",
+   "narrative": {
+    "role": "11.67–15.15s 重庆红墙街景→红砖小店→公交掠过色散收束",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "13.17-13.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "马路红绿灯与斑马线实拍",
+   "narrative": {
+    "role": "11.67–15.15s 重庆红墙街景→红砖小店→公交掠过色散收束",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "13.40-14.77",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：石拱桥、白墙黛瓦、锦鲤、书法石碑、竹编灯笼、油纸伞、重庆红墙超市、自行车与公交车的透视/光影/动作连续且符合真实物理；中央矩形画中画与上下黑边为二维叠层，内嵌画面仍是 OSMO ACTION 6 与手机的真实街拍，离线把暗调低照度、强运动模糊与双层画中画误判为 AI/3D/静帧推拉"
+   ],
+   "description": "金色公交车掠过（强运动模糊+色散）",
+   "narrative": {
+    "role": "11.67–15.15s 重庆红墙街景→红砖小店→公交掠过色散收束",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "14.77-18.17",
+   "label_probs": {
+    "code_render": 0.97
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：15.15–18.167s = 3.017s 抖音平台关注卡（圆形头像+「抖音号：And1992zhc」+「抖音搜索 失控的土豆」+「来抖音 发现更多创作者」+抖音 logo），属代码/模板渲染"
+   ],
+   "description": "镜头边界漏并：前 0.38s 色散实拍+黑场横纹过渡 + 15.15–18.167s 恰 3.017s 抖音平台关注卡（抖音号 And1992zhc / 抖音搜索 失控的土豆 / 来抖音 发现更多创作者）",
+   "narrative": {
+    "role": "15.15–18.167s 抖音平台关注卡（统计剔除）",
+    "point": "以「喜欢简单的东西和清楚的感觉」为题，用统一上下黑边+中央矩形画中画把两个机位视角并置，暗调冷色高对比，靠跳切快速切换观察点，零花哨转场"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "移动机位 62%、固定 24%、手持 14%（OSMO ACTION 6 第一视角 + 手机横幅双机位并置）；本例 aspects 统计覆盖全片 27 镜，可信度高于同作者 houzhi-houjue 的 2.0s 段",
+   "gear_guess": "大疆 OSMO ACTION 6 运动相机街拍套装 + 手机/主机位，原生 30fps"
+  },
+  "lighting": {
+   "lighting_overall": "自然日光与夜色/弱光混合，高对比暗调冷色；离线统计光比约 1.4:1、偏冷、背景虚化"
+  },
+  "grade": {
+   "grade_overall": "暗调低饱和电影感 + 高对比冷色，末段强色散故障特效；统一上下黑边与中央矩形画中画框"
+  },
+  "editing": {
+   "editing": "内容 0–14.762s / 26 镜，均 0.568s、中位 0.516s、最短 0.200s、105.68 刀/分；跳切 15 + 硬切 10 + 闪白 1；零内容字幕，仅常驻账号水印与画面内店招/OSMO ACTION 6 相机水印"
+  },
+  "format": {
+   "format": "1280×720 16:9，30.0fps 原生（native30=True，1.0），18.167s（含 3.017s 平台关注卡）"
+  }
+ },
+ "story": {
+  "summary": "@失控的土豆 18.167s 大疆 OSMO ACTION 6 街拍随拍，标题「喜欢简单的东西和清楚的感觉」未以字幕出现在画面中。0–4.97s 江南水街（街口黑车、石拱桥、水波、书法碑）→ 4.97–11.67s 用中央矩形画中画把运动相机与横幅机位的锦鲤、竹编灯笼、路牌双层并置 → 11.67–15.15s 重庆红墙超市、自行车小店、油纸伞与金色公交掠过（色散收束）→ 15.15–18.167s 3.017s 抖音关注卡。零内容字幕，常驻抖音账号水印与 OSMO ACTION 6 相机水印。",
+  "hook": "0–1.67s 街口黑车 0.200s 起手 + 中央矩形蒙版分屏，3 秒内亮明「简单分屏+清楚街拍」的形式约定",
+  "highlights": [
+   "4.97–8.80s 中央矩形画中画双层视角反复套用（锦鲤/竹编/路牌）",
+   "8.07–8.80s 连续 3 镜 0.233–0.267s 跳切加速",
+   "14.767s 强色散+黑场横纹收束后接 3.017s 平台卡"
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
