@@ -19,7 +19,7 @@ API = "https://api.github.com"
 
 
 def _git_exe():
-    """PATH 里的 Git\cmd 在本机是空壳（which 能命中但无法执行）；逐个候选实测。"""
+    r"""PATH 里的 Git\cmd 在本机是空壳（which 能命中但无法执行）；逐个候选实测。"""
     import os
     import shutil
     cands = []

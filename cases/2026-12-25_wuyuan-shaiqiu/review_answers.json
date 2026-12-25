@@ -1,0 +1,4101 @@
+{
+  "by": "研数(全量看图81/81：storyboard + 原尺寸3列分组拼图5组；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.63",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "徽派古建屋顶晒匾与远山，村民在屋顶劳作（开场）；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "徽派古建屋顶晒匾与远山，村民在屋顶劳作（开场）",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "1.63-2.77",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "古建筑马头墙与飞檐仰拍，蓝天；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "古建筑马头墙与飞檐仰拍，蓝天",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "2.77-3.53",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "竹匾盛红椒特写 + 手持摊晒；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "竹匾盛红椒特写 + 手持摊晒",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "3.53-5.07",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "院落门前多个圆形晒匾（红椒、黄豆、皇菊）；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "院落门前多个圆形晒匾（红椒、黄豆、皇菊）",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "5.07-6.37",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "村民在木架前翻晒红椒，侧光；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "村民在木架前翻晒红椒，侧光",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "6.37-7.27",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "红椒撒落竹匾特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "红椒撒落竹匾特写",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "7.27-9.00",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "晒秋女子在红椒晒匾旁微笑招手；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "晒秋女子在红椒晒匾旁微笑招手",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "9.00-10.17",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "「乡约江西 一起趣村游」节目标识 + 古村全景炊烟；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "「乡约江西 一起趣村游」节目标识 + 古村全景炊烟",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "10.17-10.83",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "玉米串与红椒挂墙特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "玉米串与红椒挂墙特写",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "10.83-11.73",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "两位村民在玉米架旁劳作；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "两位村民在玉米架旁劳作",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "11.73-13.27",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "篁岭古村航拍全景，晒匾点缀；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "篁岭古村航拍全景，晒匾点缀",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "13.27-14.67",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "徽派古建背影 + 挑担人物走过；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "徽派古建背影 + 挑担人物走过",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "14.67-17.43",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "山坡古村层层叠叠全景；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "山坡古村层层叠叠全景",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "17.43-18.10",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子背对镜头走向古村；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子背对镜头走向古村",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "18.10-18.97",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "白墙黛瓦与晒匾俯拍；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "白墙黛瓦与晒匾俯拍",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "18.97-19.90",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "窄巷石阶与挑担村民；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "窄巷石阶与挑担村民",
+      "narrative": {
+        "role": "开场/建立",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "19.90-20.73",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "竹篮盛红椒特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "竹篮盛红椒特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "20.73-22.03",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子在晒匾前分拣南瓜/柿子；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子在晒匾前分拣南瓜/柿子",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "22.03-22.80",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "古村航拍，晒匾红点分布；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "古村航拍，晒匾红点分布",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "22.80-23.53",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子在红椒背景前侧脸特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子在红椒背景前侧脸特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "23.53-24.00",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "红椒铺满竹匾特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "红椒铺满竹匾特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "24.00-25.27",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "古村屋顶晒匾航拍；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "古村屋顶晒匾航拍",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "25.27-25.77",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子背竹篓走石阶；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子背竹篓走石阶",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "25.77-26.67",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "窄巷中挑担村民与晒匾；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "窄巷中挑担村民与晒匾",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "26.67-27.47",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "石墙与屋顶晒匾仰拍；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "石墙与屋顶晒匾仰拍",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "27.47-28.73",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "白墙黛瓦与黄昏灯火全景；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "白墙黛瓦与黄昏灯火全景",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "28.73-30.33",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子在晒匾前劳作；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子在晒匾前劳作",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "30.33-30.80",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "逆光烟雾中的古村与屋檐；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "逆光烟雾中的古村与屋檐",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "30.80-31.60",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "马头墙与挑担杆特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "马头墙与挑担杆特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "31.60-32.50",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "古村屋檐下挂玉米与劳作女子；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "古村屋檐下挂玉米与劳作女子",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "32.50-33.83",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "古村全景，红黄晒匾密布；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "古村全景，红黄晒匾密布",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "33.83-34.67",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "前景红椒晒匾虚化 + 背景古村；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "前景红椒晒匾虚化 + 背景古村",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_033",
+      "time": "34.67-35.73",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "村民在木架挂辣椒；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "村民在木架挂辣椒",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_034",
+      "time": "35.73-36.47",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "双手端起黄豆晒匾；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "双手端起黄豆晒匾",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "36.47-38.03",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "屋顶木架晒匾群俯拍；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "屋顶木架晒匾群俯拍",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_036",
+      "time": "38.03-38.67",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "手捧红椒撒向大匾；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "手捧红椒撒向大匾",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_037",
+      "time": "38.67-39.37",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子侧脸，背景虚化黄花；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子侧脸，背景虚化黄花",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_038",
+      "time": "39.37-39.87",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "手拨黄色谷粒特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "手拨黄色谷粒特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_039",
+      "time": "39.87-40.47",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子在晒架前摊晒；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子在晒架前摊晒",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_040",
+      "time": "40.47-41.03",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "玉米粒铺满晒匾特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "玉米粒铺满晒匾特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_041",
+      "time": "41.03-42.10",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "双手剥玉米；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "双手剥玉米",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_042",
+      "time": "42.10-43.33",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "挂满玉米与红椒的木架 + 女子；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "挂满玉米与红椒的木架 + 女子",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_043",
+      "time": "43.33-44.10",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "篁岭古村炊烟航拍（复现 shot_008）；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "篁岭古村炊烟航拍（复现 shot_008）",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_044",
+      "time": "44.10-45.43",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "手掰玉米特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "手掰玉米特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_045",
+      "time": "45.43-46.10",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "玉米串与红椒串挂架；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "玉米串与红椒串挂架",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_046",
+      "time": "46.10-47.87",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "红头巾村民围坐分拣辣椒；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "红头巾村民围坐分拣辣椒",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_047",
+      "time": "47.87-49.37",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "两位红头巾村民与蓝衣女子一起劳作；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "两位红头巾村民与蓝衣女子一起劳作",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_048",
+      "time": "49.37-50.77",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "三人围坐分拣红椒近景；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "三人围坐分拣红椒近景",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_049",
+      "time": "50.77-52.33",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "屋顶晒匾与红椒俯拍；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "屋顶晒匾与红椒俯拍",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_050",
+      "time": "52.33-53.13",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "黄豆/谷粒特写，手在拨动；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "黄豆/谷粒特写，手在拨动",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_051",
+      "time": "53.13-54.73",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子在晒匾前劳作；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子在晒匾前劳作",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_052",
+      "time": "54.73-56.23",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子侧脸特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子侧脸特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_053",
+      "time": "56.23-57.60",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "晒架前摊晒红椒的女子全景；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "晒架前摊晒红椒的女子全景",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_054",
+      "time": "57.60-59.83",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "晒匾与玉米串满架的院落全景；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "晒匾与玉米串满架的院落全景",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_055",
+      "time": "59.83-60.53",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "手在红椒中翻拣特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "手在红椒中翻拣特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_056",
+      "time": "60.53-61.57",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子擦汗，背景晒匾与辣椒串；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子擦汗，背景晒匾与辣椒串",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_057",
+      "time": "61.57-62.80",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "玉米串与晒匾，女子背影；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "玉米串与晒匾，女子背影",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_058",
+      "time": "62.80-64.23",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "双手掰玉米特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "双手掰玉米特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_059",
+      "time": "64.23-65.37",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "古村屋顶晒匾与红黄作物俯拍；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "古村屋顶晒匾与红黄作物俯拍",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_060",
+      "time": "65.37-66.20",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "挂满玉米与辣椒的木架，远景；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "挂满玉米与辣椒的木架，远景",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_061",
+      "time": "66.20-67.67",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "竹篮中玉米与南瓜特写；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "竹篮中玉米与南瓜特写",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_062",
+      "time": "67.67-69.00",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "院落晒匾全景，两位村民劳作；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "院落晒匾全景，两位村民劳作",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_063",
+      "time": "69.00-69.63",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子端坐晒匾前分拣；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子端坐晒匾前分拣",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_064",
+      "time": "69.63-71.03",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "石阶与古村屋顶晒匾俯拍；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "石阶与古村屋顶晒匾俯拍",
+      "narrative": {
+        "role": "人文劳作与物产",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_065",
+      "time": "71.03-72.50",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "蓝衣女子在屋顶晒匾前劳作；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "蓝衣女子在屋顶晒匾前劳作",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_066",
+      "time": "72.50-73.97",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "篁岭古村航拍全景；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "篁岭古村航拍全景",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_067",
+      "time": "73.97-74.77",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "「婺源」图文框 + 女子在晒匾前劳作；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "「婺源」图文框 + 女子在晒匾前劳作",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_068",
+      "time": "74.77-75.17",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "「婺源」图文框 + 女子端竹匾；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "「婺源」图文框 + 女子端竹匾",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_069",
+      "time": "75.17-76.27",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "「婺源」图文框 + 女子在晒架前；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "「婺源」图文框 + 女子在晒架前",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_070",
+      "time": "76.27-77.73",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "古村全景，晒匾红黄点缀；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "古村全景，晒匾红黄点缀",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_071",
+      "time": "77.73-80.20",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "晒架前红头巾村民劳作；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "晒架前红头巾村民劳作",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_072",
+      "time": "80.20-81.97",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "红头巾村民摊晒玉米；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "红头巾村民摊晒玉米",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_073",
+      "time": "81.97-83.23",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "古村炊烟航拍；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "古村炊烟航拍",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_074",
+      "time": "83.23-84.80",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "炊烟中的红头巾村民劳作；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "炊烟中的红头巾村民劳作",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_075",
+      "time": "84.80-86.60",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "玉米串与两位女子（蓝衣+红头巾）；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "玉米串与两位女子（蓝衣+红头巾）",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_076",
+      "time": "86.60-88.10",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "晒架与远山，玉米串悬挂；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "晒架与远山，玉米串悬挂",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_077",
+      "time": "88.10-89.40",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "炊烟中的古村航拍；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "炊烟中的古村航拍",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_078",
+      "time": "89.40-90.80",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "村民节庆聚集，肩挑红辣椒/灯笼；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "村民节庆聚集，肩挑红辣椒/灯笼",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_079",
+      "time": "90.80-92.53",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "村民节庆列队，抬轿/红绸；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "村民节庆列队，抬轿/红绸",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_080",
+      "time": "92.53-94.27",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "「乡约江西 一起趣村游」节目片尾卡（实拍底 + 图形字）；全量原尺寸看图：真实人物、徽派古建、自然光影与景深连续，属实拍；离线 60fps 转码叠加 24p 源重复帧误判为 AI 生成"
+      ],
+      "description": "「乡约江西 一起趣村游」节目片尾卡（实拍底 + 图形字）",
+      "narrative": {
+        "role": "升华与收束",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_081",
+      "time": "94.27-97.22",
+      "label_probs": {
+        "code_render": 0.95,
+        "live_action": 0.05
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "抖音关注卡（头像 + 搜索框 + 来抖音发现更多创作者）；人工看图确认关注卡"
+      ],
+      "description": "抖音关注卡（头像 + 搜索框 + 来抖音发现更多创作者）",
+      "narrative": {
+        "role": "结尾关注卡",
+        "point": "晒秋色彩母题串起篁岭古村与人"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "",
+      "gear_guess": ""
+    },
+    "lighting": {
+      "lighting_overall": ""
+    },
+    "grade": {
+      "grade_overall": ""
+    },
+    "editing": {
+      "editing": "旁白驱动的人文纪实：红椒/金菊/黄豆/玉米色彩母题贯穿，特写→中景→全景交替，每3-5镜回一次古村全景建立空间，硬切77+跳切3，80%切点落在说话停顿处"
+    },
+    "format": {
+      "format": ""
+    }
+  },
+  "story": {
+    "summary": "@林千寻《在江西婺源，村里的人们把丰收晒成了一副秋日盛景》：97.217s/81镜，以旁白串起篁岭580年古村、明代宣德年间徽派古建、红椒金菊黄豆玉米晒秋，落到「山没有遗忘古村，古村也守住了烟火」的乡土传承。",
+    "hook": "0–3.5s 屋顶晒匾+马头墙+红椒摊晒三连，直接亮出晒秋色彩母题",
+    "highlights": [
+      "色彩母题（红椒/金菊/黄豆/玉米 vs 白墙黛瓦）贯穿 80 镜不换色系",
+      "历史坐标(580年/明代宣德)+物产清单+人物劳作三层递进，中段引入人物把风景转成烟火人"
+    ]
+  },
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_05",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_06",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_07",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_08",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_09",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_10",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_11",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_12",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_13",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_007",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_015",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_017",
+        "kind": ""
+      },
+      {
+        "id": "text_024",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_037",
+        "kind": ""
+      },
+      {
+        "id": "text_038",
+        "kind": ""
+      },
+      {
+        "id": "text_046",
+        "kind": ""
+      },
+      {
+        "id": "text_056",
+        "kind": ""
+      },
+      {
+        "id": "text_058",
+        "kind": ""
+      },
+      {
+        "id": "text_059",
+        "kind": ""
+      },
+      {
+        "id": "text_061",
+        "kind": ""
+      },
+      {
+        "id": "text_075",
+        "kind": ""
+      },
+      {
+        "id": "text_077",
+        "kind": ""
+      },
+      {
+        "id": "text_080",
+        "kind": ""
+      },
+      {
+        "id": "text_081",
+        "kind": ""
+      },
+      {
+        "id": "text_082",
+        "kind": ""
+      },
+      {
+        "id": "text_083",
+        "kind": ""
+      },
+      {
+        "id": "text_084",
+        "kind": ""
+      },
+      {
+        "id": "text_085",
+        "kind": ""
+      },
+      {
+        "id": "text_086",
+        "kind": ""
+      },
+      {
+        "id": "text_087",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

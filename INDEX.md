@@ -36,6 +36,7 @@
 | [`2026-12-25_info-density`](cases/2026-12-25_info-density/notes.md) · 剪辑甜柚酱《今天分享剪辑的底层原理：信息密度》 | 88.567s · 1280×720 | 53 | 1.671s | 59 句，均 8.1 字 | 99.4 | False | 研数(全量看图53/53：storyboard+原尺寸分组拼图+疑难镜放大拼图) |
 | [`2026-12-25_opening-rhythm-curve`](cases/2026-12-25_opening-rhythm-curve/notes.md) · 剪辑甜柚《为啥你的视频一上来就被划走？问题不在技术，在开场节奏》 | 80.367s · 1280×720 | 47 | 1.71s | 0（--no-ocr，ASR未装） | None | False | QwenWork(分镜+文字卡放大复核：四法条目逐字核实) |
 | [`2026-12-25_guizhou-arc`](cases/2026-12-25_guizhou-arc/notes.md) · @噢耶《用一道圆弧，串起我的家乡贵州》 | 23.133s · 1280×720 | 40 | 0.578s | 0 | 107.7 | False | 研数(全量看图40/40：storyboard+原尺寸3列分组拼图) |
+| [`2026-12-25_wuyuan-shaiqiu`](cases/2026-12-25_wuyuan-shaiqiu/notes.md) · @林千寻《在江西婺源，村里的人们把丰收晒成了一副秋日盛景》 | 97.217s · 1280×720 | 81 | 1.2s | 49 句，均 6.1 字 | 136.0 | False | 研数(全量看图81/81：storyboard+原尺寸3列分组拼图5组) |
 
 ## 未完成 / 待补跑
 
