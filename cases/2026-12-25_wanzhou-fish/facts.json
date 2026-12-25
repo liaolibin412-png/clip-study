@@ -1,0 +1,85 @@
+{
+  "case_id": "2026-12-25_wanzhou-fish",
+  "title": "@长安范儿 峡江之畔，有鱼相伴！万州烤鱼非遗片",
+  "source": "<WORKSPACE>/douyin_7722516459703782656.mp4",
+  "status": "完整拆解+抽样看图10/137",
+  "archived_from": "<WORKSPACE>/out_wanzhou-fish",
+  "source_meta": {
+    "filename": "douyin_7722516459703782656.mp4",
+    "sha256_head": "c447e69c292fba197923527f4c28f42def38bbe2f38530e50a3fa85bc14bee28",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "duration": 163.797,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 93% + 实拍 4% + 代码/模板渲染 2% + 静态图 + 推拉动效 1% + 3D 渲染 0%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（132.8s）、实拍视频素材（6.4s）；声音：人声 + BGM 156.6BPM（待确认，倾向现成曲库配乐） + 可能的音效 49 处（信号候选，待确认）；剪辑包装：字幕 47 句、花字 2 处、文字标注 38 处、贴纸/动图 9 处、可能有 31 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.581,
+  "reviewed_by_human": "研数(抽样看图10/137：storyboard+原尺寸帧；未全量并入)",
+  "shots": {
+    "count": 137,
+    "avg_duration_s": 1.196,
+    "median_duration_s": 0.968,
+    "min_duration_s": 0.133,
+    "max_duration_s": 3.804,
+    "transitions": {
+      "start": 1,
+      "cut": 130,
+      "blur": 1,
+      "whip": 2,
+      "flash": 1,
+      "jump": 1,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 156.6,
+    "tempo_alternatives": [
+      78.3,
+      313.2
+    ],
+    "rms_dbfs": -16.4,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.028,
+    "cuts_on_onset_ratio": 0.846,
+    "cuts_on_onset_chance": 0.909,
+    "cuts_on_beat_ratio": 0.206,
+    "cuts_on_beat_chance": 0.164,
+    "beat_synced_edit": false,
+    "sfx_count": 24
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 47 句（底部，最多 1 行）：黑字、白描边、字高 5.4%；入场：直接出现×24、滑入×8、淡入×8、缩放弹出×4、逐字出现×1；说到关键词时变色；句中有弹跳/变色动效",
+      "花字 2 处（字号大、多色/渐变）：「重·庆」、「爵」",
+      "文字标注 38 处（其中 1 个跟着物体移动）：「抖音」、「抖音号：CHANGANFAN」、「Q长安范儿」、「一摇」、「重庆的晚」、「来了重庆若不曾敞开肚皮尽兴品」等",
+      "贴纸/动图 动态贴纸/GIF 8 处、静态贴纸/图片 1 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 21 处、字幕出现 6 处、贴纸出现 3 处、切镜 1 处、花字出现 1 处",
+      "按台词定位 8 处（换文案时跟着这句话走，不按原秒数放）：动态贴纸/GIF → 「Q长安范儿」开始后 3.8s、动态贴纸/GIF → 「Q长安范儿」开始后 7.3s、动态贴纸/GIF → 「Q长安范儿」开始后 11.7s等",
+      "常驻图层 19 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–160.8s（3 段）、文字标注「抖音号：CHANGANFAN」 0.0–160.5s（2 段）、文字标注「Q长安范儿」 0.0–4.9s、文字标注「来了重庆若不曾敞开肚皮尽兴品」 2.0–5.6s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 47,
+        "huazi": 2,
+        "subtitle": 47,
+        "scene": 5
+      },
+      "stickers": 9
+    },
+    "subtitle_cues": 47,
+    "subtitle_mean_chars": 7.9,
+    "subtitle_median_chars": 6,
+    "subtitle_max_chars": 16,
+    "sfx_anchored_count": 25,
+    "audio_sfx_event_count": 24
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

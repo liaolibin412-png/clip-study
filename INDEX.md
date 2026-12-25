@@ -11,6 +11,7 @@
 | [`2026-12-24_xinjiang-86cuts`](cases/2026-12-24_xinjiang-86cuts/notes.md) · @王松傲寒 86 段新疆卡点 | 26.5s · 900×720 | 70（独立帧差 85） | 0.379s | 0 | 145.6（网格拟合 150.0） | False（工具误判，实为真卡点） | storyboard 看图确认实拍 |
 | [`2026-12-24_autoclip-baseline`](cases/2026-12-24_autoclip-baseline/notes.md) · autoclip 自产基线 | 23.9s · 1080×1920 | 6 | 3.989s | 6 句，均 8.8 字 | 129.2 | False | 全量 6 镜看图复核 + `apply-review` |
 | [`2026-12-25_yichun-ganpai`](cases/2026-12-25_yichun-ganpai/notes.md) · @林千予 宜春赣派建筑文旅片 | 73.883s · 1280×720 | 61 | 1.211s | 23 句，均 6.0 字 | 141.6 | False | QwenWork抽样看图(原尺寸帧+storyboard) |
+| [`2026-12-25_wanzhou-fish`](cases/2026-12-25_wanzhou-fish/notes.md) · @长安范儿 峡江之畔，有鱼相伴！万州烤鱼非遗片 | 163.797s · 1280×720 | 137 | 1.196s | 47 句，均 7.9 字 | 156.6 | False | 研数(抽样看图10/137：storyboard+原尺寸帧；未全量并入) |
 
 ## 未完成 / 待补跑
 
