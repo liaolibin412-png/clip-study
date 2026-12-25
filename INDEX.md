@@ -10,6 +10,7 @@
 | [`2026-12-24_shanxi-arch`](cases/2026-12-24_shanxi-arch/notes.md) · @长安范儿 山西古建文旅 | 284.6s · 1280×720 | 178 | 1.599s | 134 句，均 7.4 字 | 156.6 | False | 抽样 7 镜看图（未全量并入） |
 | [`2026-12-24_xinjiang-86cuts`](cases/2026-12-24_xinjiang-86cuts/notes.md) · @王松傲寒 86 段新疆卡点 | 26.5s · 900×720 | 70（独立帧差 85） | 0.379s | 0 | 145.6（网格拟合 150.0） | False（工具误判，实为真卡点） | storyboard 看图确认实拍 |
 | [`2026-12-24_autoclip-baseline`](cases/2026-12-24_autoclip-baseline/notes.md) · autoclip 自产基线 | 23.9s · 1080×1920 | 6 | 3.989s | 6 句，均 8.8 字 | 129.2 | False | 全量 6 镜看图复核 + `apply-review` |
+| [`2026-12-25_yichun-ganpai`](cases/2026-12-25_yichun-ganpai/notes.md) · @林千予 宜春赣派建筑文旅片 | 73.883s · 1280×720 | 61 | 1.211s | 23 句，均 6.0 字 | 141.6 | False | QwenWork抽样看图(原尺寸帧+storyboard) |
 
 ## 未完成 / 待补跑
 
