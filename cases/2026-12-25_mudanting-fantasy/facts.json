@@ -1,0 +1,77 @@
+{
+  "case_id": "2026-12-25_mudanting-fantasy",
+  "title": "tao.《为利禄为功名 一别流年似梦境》",
+  "source": "<WORKSPACE>/douyin_7690175559841742586.mp4",
+  "status": "抽样看图复核7/17，未全量并入",
+  "archived_from": "<WORKSPACE>/out_mudanting-fantasy",
+  "source_meta": {
+    "filename": "douyin_7690175559841742586.mp4",
+    "sha256_head": "e19bdff19676a9f01c703b75c32b07ced687438243d7083881303d2cadb992d2",
+    "width": 720,
+    "height": 960,
+    "fps": 54.927,
+    "duration": 17.15,
+    "aspect_ratio": "3:4",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 78% + 代码/模板渲染 17% + 3D 渲染 5%（其中 47% 时长实拍还是 AI 证据不足，待确认）；叠加层：文字标注、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（8.0s）、实拍视频素材（5.4s）；剪辑卡在音乐节拍上；声音：BGM 147.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 15 处（信号候选，待确认）；剪辑包装：花字 2 处、文字标注 23 处、可能有 8 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.728,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 17,
+    "avg_duration_s": 1.009,
+    "median_duration_s": 0.833,
+    "min_duration_s": 0.383,
+    "max_duration_s": 2.95,
+    "transitions": {
+      "start": 1,
+      "cut": 15,
+      "jump": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 147.7,
+    "tempo_alternatives": [
+      73.8,
+      295.3
+    ],
+    "rms_dbfs": -14.5,
+    "peak_dbfs": -0.2,
+    "silence_ratio": 0.151,
+    "cuts_on_onset_ratio": 0.812,
+    "cuts_on_onset_chance": 0.845,
+    "cuts_on_beat_ratio": 0.562,
+    "cuts_on_beat_chance": 0.268,
+    "beat_synced_edit": true,
+    "sfx_count": 8
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 2 处（字号大、倾斜、橙色字）：「舟山市旅游集散服务中心」、「依次排队」",
+      "文字标注 23 处：「抖音」、「抖音号: 805760413」、「Q tao.」、「华63」、「总航海成沸卷」、「总航海藏洁花」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 6 处、花字出现 2 处、切镜 2 处",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–14.2s（2 段）、文字标注「抖音号: 805760413」 0.0–14.1s（2 段）、文字标注「Q tao.」 0.0–14.1s（3 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 30,
+        "huazi": 2,
+        "scene": 1
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 7,
+    "audio_sfx_event_count": 8
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

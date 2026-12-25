@@ -63,6 +63,7 @@
 | [`2026-12-25_simple-clear`](cases/2026-12-25_simple-clear/notes.md) · @失控的土豆《喜欢简单的东西和清楚的感觉》 | 18.167s · 1280×720 | 27 | 0.673s | 0 | 136.0 | False | 研数(全量看图27/27：storyboard+原尺寸2列分组拼图3组+末镜提亮逐帧定位平台卡；apply-review 已并入) |
 | [`2026-12-25_shenghuo-dongci`](cases/2026-12-25_shenghuo-dongci/notes.md) �� ʧ�ص������������Ǹ����ʡ� | 18.333s �� 1280��720 | 37 | 0.496s | 0 | 149.8 | False | QwenWork(������ͼ����) |
 | [`2026-12-25_bgm-shangtou`](cases/2026-12-25_bgm-shangtou/notes.md) �� ���Ű��ҡ�����BGMҲ̫��ͷ�˰ɡ� | 21.4s �� 1280��720 | 27 | 0.793s | 0 | 166.7 | False | QwenWork(������ͼ����) |
+| [`2026-12-25_mudanting-fantasy`](cases/2026-12-25_mudanting-fantasy/notes.md) �� tao.��Ϊ��»Ϊ���� һ���������ξ��� | 17.15s �� 720��960 | 17 | 1.009s | 0 | 147.7 | True | QwenWork(������ͼ����) |
 
 ## 未完成 / 待补跑
 
