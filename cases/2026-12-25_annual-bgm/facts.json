@@ -1,0 +1,117 @@
+{
+  "case_id": "2026-12-25_annual-bgm",
+  "title": "小海《就用这首bgm作为我的年度总结》",
+  "source": "https://v.douyin.com/nHN8z3Cxz7U/",
+  "status": "待看图复核",
+  "archived_from": "<WORKSPACE>/out_annual-bgm",
+  "source_meta": {
+    "filename": "douyin_7720573955313251579.mp4",
+    "sha256_head": "2c255bc1cdbd4dca3cf19575efe7c42e44c68b5dd5561913159dce641575d428",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 25.08,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 84% + 代码/模板渲染 12% + 静态图 + 推拉动效 4% + 3D 渲染 1%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（10.0s）；剪辑卡在音乐节拍上；声音：BGM 132.5BPM（待确认，倾向现成曲库配乐） + 可能的音效 15 处（信号候选，待确认）；剪辑包装：花字 6 处、文字标注 6 处、贴纸/动图 2 处、可能有 10 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.578,
+  "reviewed_by_human": "QwenWork",
+  "shots": {
+    "count": 44,
+    "avg_duration_s": 0.57,
+    "median_duration_s": 0.34,
+    "min_duration_s": 0.2,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 43
+    }
+  },
+  "audio": {
+    "tempo_bpm": 132.5,
+    "tempo_alternatives": [
+      66.3,
+      265.0
+    ],
+    "rms_dbfs": -14.2,
+    "peak_dbfs": -0.9,
+    "silence_ratio": 0.102,
+    "cuts_on_onset_ratio": 1.0,
+    "cuts_on_onset_chance": 1.0,
+    "cuts_on_beat_ratio": 0.535,
+    "cuts_on_beat_chance": 0.251,
+    "beat_synced_edit": true,
+    "sfx_count": 5
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 6 处（字号大、多色/渐变、棕色字）：「抖音」、「抖音」、「Q小海海.」、「Q小海海.」、「Q小海海.」、「Q小海海.」",
+      "文字标注 6 处：「抖音号: XH2541999」、「Q小海海.」、「P」、「Q小海海」、「抖音号: XH2541999」、「Q小海海.」",
+      "贴纸/动图 动态贴纸/GIF 2 处",
+      "可能的音效卡点（信号候选，待确认）：花字出现 4 处、文字标注出现 4 处、切镜 4 处、贴纸出现 2 处",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：花字「抖音」 0.0–22.1s（2 段）、文字标注「抖音号: XH2541999」 0.0–22.1s（2 段）、文字标注「Q小海海.」 5.5–20.6s（3 段）"
+    ],
+    "counts": {
+      "text": {
+        "huazi": 6,
+        "label": 12
+      },
+      "stickers": 2
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 10,
+    "audio_sfx_event_count": 5
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  },
+  "verdict_verified": false,
+  "verdict_caveat": "confidence 0.578；『实拍还是AI待确认84%』来源判定不可引用(成片正常范围但未按屏录失真型处理)。时间轴/音频/字幕数据可用",
+  "critical_correction": {
+    "issue": "#44(22.08-25.08s, 3.00s) 是抖音平台自动生成的关注引导片尾卡，非作者剪辑内容",
+    "impact": "初算把它读成『尾部3.0s长镜定格』并推出快闪后长镜收束的结论——该结论已作废",
+    "clean_metrics": {
+      "shots": 43,
+      "content_dur_s": 22.08,
+      "avg_s": 0.513,
+      "median_s": 0.24,
+      "max_s": 0.96,
+      "last3_s": [
+        0.92,
+        0.72,
+        0.68
+      ]
+    },
+    "rule_added": "抖音成片做节奏统计前必须先核最后一镜是否为平台片尾卡"
+  },
+  "beat_grid_analysis": {
+    "bpm": 132.5,
+    "beat_s": 0.453,
+    "shot_len_modes": {
+      "0.4beat(0.18s)": 7,
+      "0.5beat(0.23s)": 15,
+      "1beat(0.45s)": 3,
+      "1.5beat(0.68-0.72s)": 3,
+      "2beat(0.86-0.95s)": 15
+    },
+    "on_grid_ratio": 0.98,
+    "cuts_on_whole_beat": 0.26,
+    "cuts_on_half_beat": 0.93,
+    "conclusion": "有效对齐单位是 ½ 拍，不是整拍"
+  },
+  "pace_curve_segments": {
+    "1-10": 0.228,
+    "11-20": 0.316,
+    "21-30": 0.528,
+    "31-43": 0.874,
+    "head_over_tail": 0.26,
+    "cross_check": "opening-rhythm-curve 同型比值 0.27 → T48 升为跨案例互证"
+  }
+}
