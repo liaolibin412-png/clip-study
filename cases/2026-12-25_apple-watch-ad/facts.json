@@ -1,0 +1,119 @@
+{
+  "case_id": "2026-12-25_apple-watch-ad",
+  "title": "Apple《别让懒拖后腿》Apple Watch S12 广告",
+  "source": "https://v.douyin.com/SAjVJeMKkDI/",
+  "status": "待看图复核",
+  "archived_from": "<WORKSPACE>/out_apple-watch-ad",
+  "source_meta": {
+    "filename": "douyin_7722689953997540651.mp4",
+    "sha256_head": "1d6434bbf91dd07982a46d876ee21d01d48a1fe703b3b9aa35631f46e3da70cb",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 33.0,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：AI 生成视频 40% + 3D 渲染 40% + 代码/模板渲染 19%（其中 40% 时长实拍还是 AI 待确认：平台转码抹掉了噪声证据，需开 VLM 或让 agent 看图复核）；叠加层：花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；声音：可能的音效 18 处（信号候选，待确认）；剪辑包装：花字 1 处、文字标注 17 处、可能有 6 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.45,
+  "reviewed_by_human": "QwenWork",
+  "shots": {
+    "count": 25,
+    "avg_duration_s": 1.32,
+    "median_duration_s": 1.08,
+    "min_duration_s": 0.64,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 23,
+      "zoom": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -18.1,
+    "peak_dbfs": -1.5,
+    "silence_ratio": 0.078,
+    "cuts_on_onset_ratio": 0.833,
+    "cuts_on_onset_chance": 0.901,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": 12
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 1 处（字号大、弹出入场）：「Q Apple」",
+      "文字标注 17 处（其中 1 个跟着物体移动）：「抖音」、「抖音号: Apple Q A」、「小抖音」、「06:56」、「抖音」、「抖音号: Apple Q A」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 5 处、切镜 4 处、花字出现 1 处",
+      "常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–30.0s（2 段）、文字标注「抖音号: Apple Q A」 0.0–29.6s（2 段）、花字「Q Apple」 2.5–28.6s（3 段）、文字标注「需要使用 iPhone 11」 26.7–30.0s"
+    ],
+    "counts": {
+      "text": {
+        "label": 34,
+        "huazi": 3,
+        "scene": 5
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 6,
+    "audio_sfx_event_count": 12
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  },
+  "verdict_verified": false,
+  "verdict_caveat": "严重误判：工具判 AI40%+3D40%+代码19%=99%合成/实拍0%，原尺寸逐帧看图实为 ~90% 实拍(#4/#8/#20实拍依据充分，#20有明显高ISO传感器噪点)+#1实拍+CG合成。confidence 0.45 为六条最低。素材归类数字禁止引用",
+  "new_distortion_type": {
+    "name": "电影级商业实拍被判为合成",
+    "differs_from": "evidence-first 记录的『屏录教程失真』(成因是录屏界面)，本型成因是高对比冷调+专业调色+暗光颗粒",
+    "tool_caveat_contradiction": "工具称『平台转码抹掉了噪声证据』，但看图在 #20 明确见高ISO噪点 -> 噪点判据在暗光镜头失效",
+    "implication": "看高质量参考片时 made_mix 不可引用；反推 autoclip 自身出片(统一调色+降噪)若被同类工具分析可能同遭误判(未验证)"
+  },
+  "endcard_check": {
+    "last_shot": "30.00-33.00 = 3.000s",
+    "is_platform_card": true,
+    "rule_score": "第4次命中，4/4 且0误报(3.00/3.00/2.95/3.00s)",
+    "extra": "packaging 把 #25 识别为全片唯一纯文字卡 -> 不剔除会误判『广告只有1个文字卡』"
+  },
+  "t48_counterexample": {
+    "segments_s": {
+      "1-6": 1.367,
+      "7-12": 1.053,
+      "13-18": 1.007,
+      "19-24": 1.573
+    },
+    "head_over_tail": 0.87,
+    "monotonic": false,
+    "direction": "reversed",
+    "note": "首镜2.40s为全片第二长(长镜立主题)，尾段最慢。方向与T48主张相反"
+  },
+  "commercial_reference": {
+    "content_shots": 24,
+    "content_dur_s": 30.0,
+    "avg_s": 1.25,
+    "median_s": 1.08,
+    "min_s": 0.64,
+    "max_s": 2.44,
+    "hard_cut_ratio": 0.96,
+    "transitions": {
+      "cut": 23,
+      "zoom": 1
+    },
+    "product_ui_cadence": "手腕/表盘特写约每5-6镜一次(#4/#8/#14/#20)",
+    "watch_ui_verbatim": [
+      "06:56 户外跑步",
+      "06:58 已跑完 5.41公里 总时间43:38 平均配速8'03\""
+    ],
+    "legal_disclaimer_layer": "「需要使用 iPhone 11」常驻 26.7-30.0s -> 商单必须预留免责位",
+    "persistent_layers": 4
+  }
+}
