@@ -1,0 +1,83 @@
+{
+  "case_id": "2026-12-25_chongqing-77",
+  "title": "@Time时光《这里是重庆 献礼祖国77周年华诞》",
+  "source": "<WORKSPACE>/douyin_7691167175335300392.mp4",
+  "status": "完整拆解+全量看图复核153/153已apply-review",
+  "archived_from": "<WORKSPACE>/out_chongqing-77",
+  "source_meta": {
+    "filename": "douyin_7691167175335300392.mp4",
+    "sha256_head": "c140508f378794926030e5bca47e4bc1805996f6730dbb89968b39d7125e82bf",
+    "width": 1280,
+    "height": 720,
+    "fps": 49.748,
+    "duration": 230.02,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 89% + 代码/模板渲染 11%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（204.7s）；声音：BGM 120.2BPM（待确认，倾向现成曲库配乐） + 可能的音效 53 处（信号候选，待确认）；剪辑包装：字幕 46 句、花字 7 处、文字标注 162 处、贴纸/动图 10 处、可能有 36 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.818,
+  "reviewed_by_human": "研数(全量看图153/153：storyboard+原尺寸3列分组拼图11组+关键帧放大；apply-review 已并入)",
+  "shots": {
+    "count": 153,
+    "avg_duration_s": 1.503,
+    "median_duration_s": 1.26,
+    "min_duration_s": 0.28,
+    "max_duration_s": 8.86,
+    "transitions": {
+      "start": 1,
+      "dissolve": 9,
+      "cut": 137,
+      "zoom": 2,
+      "flash": 4
+    }
+  },
+  "audio": {
+    "tempo_bpm": 120.2,
+    "tempo_alternatives": [
+      60.1,
+      240.4
+    ],
+    "rms_dbfs": -14.6,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.025,
+    "cuts_on_onset_ratio": 0.908,
+    "cuts_on_onset_chance": 0.997,
+    "cuts_on_beat_ratio": 0.204,
+    "cuts_on_beat_chance": 0.222,
+    "beat_synced_edit": false,
+    "sfx_count": 15
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 46 句（底部，最多 4 行）：灰字、字高 4.6%；入场：直接出现×26、淡入×10、滑入×3、缩放弹出×2、逐字出现×1",
+      "花字 7 处（字号大、黄色字、倾斜、橙色字、绿色字、多色/渐变）：「两万多李的《关于重」、「直将自己关在家里，奋笔疾书！」、「第七部份是《献中同志的意见，」、「愿你」、「洗如善徒」、「国」等",
+      "文字标注 162 处（其中 4 个跟着物体移动）：「HEREIS CHONGQI」、「献礼祖国77周年华诞」、「AER」、「山城」、「诚征全国」、「林：153611」等",
+      "贴纸/动图 动态贴纸/GIF 9 处、静态贴纸/图片 1 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 29 处、贴纸出现 5 处、切镜 4 处、字幕出现 1 处、花字出现 1 处",
+      "按台词定位 9 处（换文案时跟着这句话走，不按原秒数放）：文字标注「不要理想」 → 「囚禁于白公馆、渣滓洞的革命者，在黑暗」开始后 1.8s，对上「理想」、动态贴纸/GIF → 「Q Time时光」开始后 1.8s、动态贴纸/GIF → 「Q Time时光」说完后 0.0s等",
+      "常驻图层 9 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：动态贴纸/GIF 26.8–29.3s、动态贴纸/GIF 26.8–29.3s、静态贴纸/图片 44.7–50.2s、文字标注「Time时光」 100.7–193.9s（4 段）等"
+    ],
+    "counts": {
+      "text": {
+        "label": 180,
+        "subtitle": 46,
+        "scene": 27,
+        "huazi": 7
+      },
+      "stickers": 10
+    },
+    "subtitle_cues": 46,
+    "subtitle_mean_chars": 10.3,
+    "subtitle_median_chars": 8.0,
+    "subtitle_max_chars": 50,
+    "sfx_anchored_count": 38,
+    "audio_sfx_event_count": 15
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
