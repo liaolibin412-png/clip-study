@@ -1,0 +1,1465 @@
+{
+ "by": "研数(全量看图21/21：storyboard+原尺寸2列分组拼图3组+末镜12.7-15.9s逐帧放大定位平台卡切入；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-0.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "列车/车窗掠过运动模糊开场（近景实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "0.73-1.33",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "夜间车窗与暗色金属反光运动模糊（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "1.33-1.97",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "橱窗内蓝调灯光下的人形模特与镜面反射（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "1.97-2.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "日本清酒樽陈列，米白桶身蓝色图案与麻绳（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "2.50-3.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "雨伞下人群与满墙清酒樽书法字样（闪白切入，实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "3.23-3.90",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "红帽男子背影与清酒樽字墙（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "3.90-4.90",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "夜市街头白衣女子与行人（浅景深实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "4.90-5.70",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "倾斜构图霓虹街景与 109 招牌（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "5.70-6.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "东京城市天际线日景延时（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "6.07-6.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "东京城市天际线日→夜灯光延时（闪白切入，实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "6.50-7.27",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "俯拍斑马线人流穿梭（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "7.27-8.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "居酒屋内橙衣男子背影（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "8.07-9.43",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "街口斑马线、汽车与楼梯（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "9.43-9.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "红裙长靴行人过街脚步特写（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "9.73-10.03",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "白发老人过街与街景（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "10.03-10.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "白发老人侧脸与同行女子（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "10.53-11.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "寺院石狮与竖排说明牌（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "11.07-11.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "狮头雕像与参拜人群（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "11.57-12.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "「金龍ラーメン」红色灯笼店招与行人（实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "12.07-12.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：日本街景/清酒樽书法、橱窗模特与镜面反射、斑马线人流、石狮与寺院标牌、霓虹店招与东京天际线延时的透视/光影/动作连续，属真实实拍；离线把运动模糊、电影感调色与延时慢变化误判为 AI 生成或静帧推拉"
+   ],
+   "description": "霓虹夜街人潮与店招（闪白切入，实拍）",
+   "narrative": {
+    "role": "0–12.90s 日本街景电影感快剪（无字幕、无解说）",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "12.67-15.90",
+   "label_probs": {
+    "code_render": 0.97
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：12.90–15.90s 恰 3.00s 黑底圆形头像+「抖音搜索 马丁」+「来抖音 发现更多创作者」平台关注卡（与本镜前 0.233s 运动模糊实拍被算法漏切合并）"
+   ],
+   "description": "镜头边界漏并：前 0.233s 运动模糊实拍 + 12.90–15.90s 恰 3.00s 抖音平台关注卡，按时长主导判 code_render",
+   "narrative": {
+    "role": "12.90–15.90s 抖音平台关注卡",
+    "point": "以「喧哗世俗 vs 自由灵魂」的情绪对照，用城市/人群/夜色密集蒙太奇堆出电影感，零文字叙事"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "移动机位(稳定器/推镜)90%、手持10%；大量掠过式运动模糊与浅景深跟拍",
+   "gear_guess": "稳定器/手持电影机+浅景深定焦，30fps 原生"
+  },
+  "lighting": {
+   "lighting_overall": "日光与夜景霓虹混合，逆光/弱光街景多，光比约1.5:1、偏冷，背景虚化"
+  },
+  "grade": {
+   "grade_overall": "青蓝冷调电影感调色，压暗部、保霓虹高光，整体低饱和偏冷"
+  },
+  "editing": {
+   "editing": "内容 12.90s / 20 镜（均 0.633s、中位 0.600s、94.74 刀/分），硬切 15 + 闪白 5；零内容字幕，仅常驻水印与画面内日文招牌"
+  },
+  "format": {
+   "format": "1276×718 16:9，30.0fps 原生，15.900s（含末段 3.00s 平台卡）"
+  }
+ },
+ "story": {
+  "summary": "@马丁 15.9s 日本城市电影感快剪。0–4.90s 用高速掠过、橱窗人形与清酒樽字墙建立「喧哗世俗」质感，4.90–6.50s 插入东京天际线日→夜延时，6.50–12.90s 以斑马线人流、街角行人、寺院石狮与「金龍ラーメン」霓虹夜街收束，末 3.00s 为抖音平台关注卡。全片无解说、无内容字幕，标题「喧哗的世俗怎能拦住自由得灵魂」仅存在于发布文案。",
+  "hook": "0–2.50s 运动模糊掠过 + 蓝调橱窗人形，3 秒内用电影感色温与运动模糊抓住停留",
+  "highlights": [
+   "4.90–6.50s 东京天际线日→夜延时（3 镜 still_motion 离线误判）",
+   "6.50–12.90s 斑马线人流与街头行人 0.30–0.60s 快切",
+   "5 处闪白转场（shot_003/005/010/020/021）"
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
