@@ -1,0 +1,130 @@
+{
+  "case_id": "2026-12-25_jianghu-mashup",
+  "title": "阿邦剪影《江湖多少事，尽付杯中酒》武侠混剪",
+  "source": "https://v.douyin.com/CbLvZaXfxag/",
+  "status": "待看图复核",
+  "archived_from": "<WORKSPACE>/out_jianghu-mashup",
+  "source_meta": {
+    "filename": "douyin_7708728820680887595.mp4",
+    "sha256_head": "3e099d097c9bcea7201f3c2c0228c31db4622c3f4aa735e3ee8e7e09ce53778b",
+    "width": 1280,
+    "height": 720,
+    "fps": 57.385,
+    "duration": 33.267,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 70% + 代码/模板渲染 16% + 3D 渲染 10% + 静态图 + 推拉动效 4%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（10.1s）；声音：BGM 139.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 19 处（信号候选，待确认）；剪辑包装：字幕 8 句、花字 2 处、标题 1 处、文字标注 20 处、贴纸/动图 3 处、可能有 13 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.529,
+  "reviewed_by_human": "QwenWork",
+  "shots": {
+    "count": 50,
+    "avg_duration_s": 0.665,
+    "median_duration_s": 0.525,
+    "min_duration_s": 0.383,
+    "max_duration_s": 2.95,
+    "transitions": {
+      "start": 1,
+      "cut": 46,
+      "flash": 2,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 139.7,
+    "tempo_alternatives": [
+      69.8,
+      279.3
+    ],
+    "rms_dbfs": -12.8,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.077,
+    "cuts_on_onset_ratio": 0.918,
+    "cuts_on_onset_chance": 0.969,
+    "cuts_on_beat_ratio": 0.408,
+    "cuts_on_beat_chance": 0.222,
+    "beat_synced_edit": false,
+    "sfx_count": 8
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 8 句（底部，最多 1 行）：黑字、白描边、字高 5.0%；入场：缩放弹出×3、直接出现×3、滑入×1、淡入×1",
+      "花字 2 处（字号大、弹出入场、多色/渐变、粗描边）：「Q阿邦剪影.」、「C」",
+      "标题 1 处：「@ABANG.FILMS」",
+      "文字标注 20 处：「抖音」、「抖音号：9495737293」、「绣春刀」、「東邪」、「西毒」、「福」等",
+      "数字计数 4 处：「0 0」、「0」、「0」、「0」",
+      "贴纸/动图 动态贴纸/GIF 3 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 8 处、切镜 3 处、字幕出现 2 处、标题出现 1 处、花字出现 1 处、贴纸出现 1 处",
+      "按台词定位 8 处（换文案时跟着这句话走，不按原秒数放）：数字计数「0」 → 「天下风云出我辈」开始后 2.1s、数字计数「0 0」 → 「天下风云出我辈」开始后 2.2s、数字计数「0」 → 「天下风云出我辈」开始后 2.2s等",
+      "常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–30.4s（2 段）、文字标注「抖音号：9495737293」 0.0–30.1s（2 段）、文字标注「Q阿邦剪影.」 5.0–7.1s、文字标注「皇图霸业谈笑中」 13.3–16.2s"
+    ],
+    "counts": {
+      "text": {
+        "label": 28,
+        "huazi": 3,
+        "title": 1,
+        "subtitle": 8,
+        "counter": 4,
+        "scene": 1
+      },
+      "stickers": 3
+    },
+    "subtitle_cues": 8,
+    "subtitle_mean_chars": 6.2,
+    "subtitle_median_chars": 6.0,
+    "subtitle_max_chars": 7,
+    "sfx_anchored_count": 11,
+    "audio_sfx_event_count": 8
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  },
+  "verdict_verified": false,
+  "verdict_caveat": "confidence 0.582；『实拍还是AI待确认70%』不可引用(看图实为影视片段混剪)。时间轴/BPM/字幕文本可用",
+  "endcard_check": {
+    "last_shot": "30.32-33.27 = 2.950s",
+    "is_platform_card": true,
+    "verbatim_text": [
+      "抖音号: 94957372939",
+      "抖音搜索",
+      "阿邦剪影.",
+      "来抖音 发现更多创作者",
+      "抖音"
+    ],
+    "rule_score": "启发式第3次命中，3/3 有效且0误报(3.00/3.00/2.95s)"
+  },
+  "content_metrics": {
+    "shots": 49,
+    "dur_s": 30.32,
+    "avg_s": 0.665,
+    "fps": 60,
+    "bpm": 139.7,
+    "beat_s": 0.429
+  },
+  "t48_counterexample": {
+    "segments_s": {
+      "1-12": 0.407,
+      "13-24": 0.681,
+      "25-36": 0.718,
+      "37-49": 0.665
+    },
+    "head_over_tail": 0.61,
+    "monotonic": false,
+    "grid_alignment": {
+      "quarter_beat": 1.0,
+      "half_beat": 0.85,
+      "whole_beat": 0.25,
+      "shot_len_on_grid": 0.84
+    },
+    "finding": "16.6万赞爆款若按 hook<=body*0.5 会被误判『开场不够快』= 假阳性。真不变量是拍网格离散量化(落¼拍100%)，首末比只是所选刻度档位的副产品，非因果"
+  },
+  "transferable": {
+    "same_source_multi_angle": "#8-11 斗笠人物多景别连续切换 / #21-24 眼部特写与环境快切 -> 给T47『多机位』补上可在时间轴检测的形态",
+    "slow_motion": "#13火花 #19爆炸 #21血滴悬停 #41运动模糊 + 60fps导出；实测引擎 setpts 4处全为PTS归零无变速, minterpolate=0, atempo=0 -> 能力缺口",
+    "poem_subtitle_thread": "天下风云出我辈(#10)/入江湖岁月催(#20)/不胜人生一场醉(#23)+好酒(#46,47) 收尾呼应标题 -> narrative-thread 第4例,首条混剪型",
+    "color": "暗调高对比, 大面积冷色(蓝青) + 少量暖色爆点(黄爆炸/红衣)"
+  }
+}
