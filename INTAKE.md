@@ -77,3 +77,11 @@ python clip-study/tools/auto_learn.py \
 - 案例目录：`YYYY-MM-DD_<slug>`，`slug` 用简短英文标识（如 `shanxi-arch`、`xinjiang-86cuts`）。
 - 原片：`samples/douyin_<aweme_id>.mp4` 或 `samples/<slug>.mp4`。
 - 拆解输出：`rea-video-test/out_<slug>`。
+
+### ⚠️ 抖音成片统计前置核查：平台片尾卡
+
+分享链下载的**成片**，时间轴末段可能自带抖音自动生成的「关注引导片尾卡」（黑底 + 圆形头像 + 「抖音搜索」+「来抖音 发现更多创作者」，实测约 3.0s）。
+
+做均镜长 / 节奏曲线 / 最长镜等统计前**必须先看图确认最后一镜**：
+若属平台卡，**整镜剔除后再算**，否则会凭空多出一个超长收尾镜，把曲线结论带偏。
+实例：`cases/2026-12-25_annual-bgm`（44 镜→内容 43 镜，最长镜 3.00s→0.96s）。
