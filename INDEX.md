@@ -61,6 +61,7 @@
 | [`2026-12-25_free-soul`](cases/2026-12-25_free-soul/notes.md) · @马丁《喧哗的世俗怎能拦住自由得灵魂》 | 15.9s · 1276×718 | 21 | 0.757s | 0 | 147.7 | False | 研数(全量看图21/21：storyboard+原尺寸2列分组拼图3组+末镜逐帧放大定位平台卡；apply-review 已并入) |
 | [`2026-12-25_mask-reverse`](cases/2026-12-25_mask-reverse/notes.md) · @低谷老己《每日剪辑技能打卡｜Day35 练习✨｜蒙版倒放卡点片头》 | 26.267s · 1280×720 | 18 | 1.459s | 0 | 107.7 | False | 研数(全量看图18/18：storyboard+原尺寸2列分组拼图2组+末镜提亮逐帧+蒙版运动12帧放大；apply-review 已并入) |
 | [`2026-12-25_simple-clear`](cases/2026-12-25_simple-clear/notes.md) · @失控的土豆《喜欢简单的东西和清楚的感觉》 | 18.167s · 1280×720 | 27 | 0.673s | 0 | 136.0 | False | 研数(全量看图27/27：storyboard+原尺寸2列分组拼图3组+末镜提亮逐帧定位平台卡；apply-review 已并入) |
+| [`2026-12-25_shenghuo-dongci`](cases/2026-12-25_shenghuo-dongci/notes.md) �� ʧ�ص������������Ǹ����ʡ� | 18.333s �� 1280��720 | 37 | 0.496s | 0 | 149.8 | False | QwenWork(������ͼ����) |
 
 ## 未完成 / 待补跑
 

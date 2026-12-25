@@ -1,0 +1,78 @@
+{
+  "case_id": "2026-12-25_shenghuo-dongci",
+  "title": "失控的土豆《生活是个动词》",
+  "source": "<WORKSPACE>/samples/douyin_7695808889942941027.mp4",
+  "status": "抽样看图复核17/37，未全量并入",
+  "archived_from": "<WORKSPACE>/out_shenghuo-dongci",
+  "source_meta": {
+    "filename": "ref.mp4",
+    "sha256_head": "62241440df79b2307c370d03aaa85f5c7163f41fa39190c38bcdbc4a041733ef",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 18.333,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 64% + 代码/模板渲染 16% + 静态图 + 推拉动效 13% + 3D 渲染 7%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（7.9s）、实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（3.8s）；声音：人声 + BGM 149.8BPM（AI 生成音乐） + 可能的音效 9 处（信号候选，待确认）；剪辑包装：花字 4 处、文字标注 8 处、贴纸/动图 4 处、可能有 7 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.71,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 37,
+    "avg_duration_s": 0.496,
+    "median_duration_s": 0.4,
+    "min_duration_s": 0.233,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 31,
+      "jump": 3,
+      "blur": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 149.8,
+    "tempo_alternatives": [
+      74.9,
+      299.6
+    ],
+    "rms_dbfs": -14.6,
+    "peak_dbfs": -3.4,
+    "silence_ratio": 0.2,
+    "cuts_on_onset_ratio": 0.861,
+    "cuts_on_onset_chance": 0.889,
+    "cuts_on_beat_ratio": 0.306,
+    "cuts_on_beat_chance": 0.305,
+    "beat_synced_edit": false,
+    "sfx_count": 2
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 4 处（字号大、蓝色字、绿色字、弹出入场）：「抖音号: And1992zh」、「Q失控的土豆」、「Q 失控的土豆」、「Q 失控的土豆」",
+      "文字标注 8 处：「抖音」、「Q 失控的土豆」、「抖音号: And1992zh」、「抖音」、「P」、「200m」等",
+      "贴纸/动图 动态贴纸/GIF 4 处",
+      "可能的音效卡点（信号候选，待确认）：花字出现 3 处、文字标注出现 3 处、贴纸出现 1 处",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–15.1s（2 段）、花字「抖音号: And1992zh」 0.0–15.1s（2 段）、花字「Q 失控的土豆」 8.5–10.6s"
+    ],
+    "counts": {
+      "text": {
+        "label": 14,
+        "huazi": 4
+      },
+      "stickers": 4
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 7,
+    "audio_sfx_event_count": 2
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

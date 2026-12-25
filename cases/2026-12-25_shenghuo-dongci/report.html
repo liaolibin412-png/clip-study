@@ -1,0 +1,1346 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="script-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="generator" content="REA-VIDEO"><title>拆解：ref.mp4 · REA-VIDEO</title><style>
+:root{--bg:#f4f2ec;--fg:#191b20;--muted:#6b6d75;--card:#fffefb;--line:#e3dfd5;--soft:#f1eee6;--accent:#e8452c;--accent-soft:#fdeae5;--ink:#14161b;--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%2314161b12' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E");--wm-hero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%23ffffff14' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--fg:#ecebe7;--muted:#9a9ca5;--card:#191c22;--line:#2b2f37;--soft:#22262d;--accent:#ff6b4f;--accent-soft:#3a211c;--ink:#07080a;--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%23ffffff10' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E");--wm-hero:none}}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+.wm{position:fixed;inset:0;z-index:30;pointer-events:none;background-image:var(--wm);background-size:520px 300px}
+.brand{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;height:54px;padding:0 24px;background:var(--ink);color:#f5f3ee}
+.brand .logo{color:#fff;font-weight:800;letter-spacing:.14em;font-size:14px} .brand .logo i{display:inline-block;width:9px;height:9px;margin-right:9px;border-radius:50%;background:#ff5a3c}
+.brand span{color:#a4a6ae;font-size:12px} .brand .path{margin-left:auto;color:#d9d7d1;font-size:12px}
+.layout{display:grid;grid-template-columns:216px minmax(0,1fr);gap:32px;max-width:1320px;margin:auto;padding:24px}
+.toc{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font-size:13px}
+.toc div{margin:16px 0 5px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.06em} .toc a{display:block;padding:5px 10px;border-left:2px solid var(--line);color:var(--fg);line-height:1.4}
+.toc a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+main{min-width:0}
+.hero{padding:34px 36px 30px;border-radius:16px;background:var(--wm-hero) 0 0/520px 300px,var(--ink);color:#f5f3ee}
+.hero h1{margin:0;color:#ff7a5f;font-size:13px;font-weight:700;letter-spacing:.1em} .hero .src{margin-top:3px;color:#8f919a;font-size:12px;word-break:break-all}
+.says{margin:20px 0 22px} .say span{display:block;color:#9b9da6;font-size:12px} .say p{margin:2px 0 14px;font-size:17px;line-height:1.55}
+.say:first-child p{font-size:27px;line-height:1.38;font-weight:700;letter-spacing:-.01em;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:0 0 16px;border-radius:10px;overflow:hidden;background:#30333b}
+.stats div{padding:12px 16px;background:#1e2127} .stats b{display:block;color:#fff;font-size:22px;line-height:1.25} .stats span{color:#9b9da6;font-size:12px}
+.hero ul{list-style:none;padding:0;color:#c9c8c3;font-size:13px} .hero code{background:#2a2d34;color:#ffd5ca}
+.hero img.sb{margin:16px 0 0;width:100%;border-radius:10px}
+.part{display:flex;align-items:baseline;gap:14px;margin:42px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--fg)}
+.part span{color:var(--accent);font-size:13px;font-weight:800;white-space:nowrap} .part h1{margin:0;font-size:25px;line-height:1.3;letter-spacing:-.01em}
+h2{position:relative;margin:0 0 14px;padding-left:13px;font-size:20px;line-height:1.35} h2:before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:2px;background:var(--accent)}
+h3{margin:22px 0 7px;font-size:16px} h4{margin:14px 0 3px;color:var(--muted);font-size:13px}
+.card{margin:16px 0;padding:24px 26px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.mix{display:flex;height:30px;margin:14px 0;border-radius:7px;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.bar{padding:0 10px;color:#fff;font-size:12px;font-weight:600;line-height:30px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:8px} img.sb{display:block;margin:10px 0}
+.tw{margin:10px 0;overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.6}
+th,td{padding:8px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;min-width:3.2em}
+th{background:var(--soft);color:var(--muted);font-size:12px;font-weight:700;white-space:nowrap} tbody tr:last-child td{border-bottom:0} tbody tr:hover{background:var(--soft)}
+td img{max-height:96px} td audio{width:150px;height:30px}
+ul,ol{margin:6px 0;padding-left:21px} li{margin:4px 0} li::marker{color:var(--accent)} p{margin:8px 0}
+pre.prompt{margin:10px 0;padding:13px 15px;border-left:3px solid var(--accent);border-radius:8px;background:var(--soft);font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,"PingFang SC",monospace;white-space:pre-wrap;word-break:break-word}
+code{padding:1px 5px;border-radius:4px;background:var(--soft);font-size:.88em}
+details{margin:10px 0;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)} details[open]{background:transparent}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:6px 0} audio{vertical-align:middle;max-width:100%}
+.credit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:28px 0 8px;padding:16px 2px;border-top:1px solid var(--line);color:var(--muted);font-size:12px} .credit b{color:var(--fg);letter-spacing:.12em}
+@media screen and (max-width:920px){.layout{display:block;padding:12px}.toc{display:none}.brand{padding:0 16px}.brand span{display:none}.hero{padding:24px 20px}.say:first-child p{font-size:22px}.stats{grid-template-columns:repeat(2,1fr)}.card{padding:18px 16px}.part h1{font-size:21px}}
+@page{size:A4;margin:15mm 13mm 17mm;@bottom-left{content:"REA-VIDEO  ·  github.com/JuneYaooo/rea-video";color:#85878f;font-size:8pt}@bottom-right{content:counter(page) " / " counter(pages);color:#85878f;font-size:8pt}}
+@media print{:root{--bg:#fff;--fg:#191b20;--muted:#5d5f67;--card:#fff;--line:#dcd8ce;--soft:#f4f1ea;--accent:#d63d25;--ink:#14161b;--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%2314161b12' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E");--wm-hero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%23ffffff14' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E")}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact} html{scroll-behavior:auto} body{font-size:11.5px;line-height:1.62}
+.brand,.toc,audio,.stems{display:none}.layout{display:block;max-width:none;padding:0}
+.hero{break-inside:avoid;padding:24px 26px}.say:first-child p{font-size:21px}.card{margin:9px 0;padding:0;border:0;border-radius:0}
+.part{break-after:avoid;margin-top:20px} .part h1{font-size:20px} h2{font-size:15px}h3{font-size:13px} h2,h3,h4{break-after:avoid}
+img.sb{max-height:160mm;width:auto;margin:8px auto} tr,img,pre{break-inside:avoid}.tw{overflow:visible} table{font-size:10px} th,td{padding:5px 7px}
+details{padding:0;border:0} summary{color:var(--fg)} a{color:inherit}}
+</style></head><body><div class='wm' aria-hidden='true'></div><div class='brand'><a class='logo' href='https://github.com/JuneYaooo/rea-video'><i></i>REA-VIDEO</a><span>视频逆向拆解报告</span><a class='path' href='https://github.com/JuneYaooo/rea-video'>github.com/JuneYaooo/rea-video</a></div><div class='layout'><nav class='toc' aria-label='contents'><div>第一部分</div><a href='#s1'>核心看点</a><a href='#s2'>制作链路速览</a><a href='#s3'>内容与结构</a><a href='#s4'>分镜表</a><a href='#s5'>角色、场景与道具</a><a href='#s6'>拍法与打光</a><a href='#s7'>剪辑包装层</a><a href='#s8'>声音</a><a href='#s9'>不确定点</a><div>第二部分</div><a href='#s10'>自己复刻：按这个顺序做</a><a href='#s11'>附录</a></nav><main>
+<header class='hero'><h1>这条视频是怎么做的</h1><div class='src'>ref.mp4</div>
+<div class='says'><div class='say'><span>一句话</span><p>18秒无口播无字幕风景情绪混剪：实拍风景素材(海/鸟/桥/山/城市)+方形画中画小窗嵌套+Lo-fi BGM卡点快剪，36内容镜均镜约0.43s，末镜为平台片尾卡(已剔除)</p></div><div class='say'><span>怎么做的</span><p>混合制作：实拍 64% + 代码/模板渲染 16% + 静态图 + 推拉动效 13% + 3D 渲染 7%</p></div></div>
+<div class='stats'><div><b>0:18</b><span>时长</span></div><div><b>16:9</b><span>横屏</span></div><div><b>37</b><span>镜头</span></div><div><b>0.5s</b><span>平均镜长</span></div></div>
+<ul>
+<li>判断可靠度 71%，依据：工具测量 + AI 助手看图复核 17 镜</li>
+<li>⚠️ 有 22 处拿不准，见「不确定点」</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.6364;background:rgb(46,160,67)' title='实拍'>实拍 64%（其中 21% 待确认）</div><div class='bar' style='flex:0.1636;background:rgb(245,158,11)' title='代码/模板渲染'>代码/模板渲染 16%</div><div class='bar' style='flex:0.1309;background:rgb(168,85,247)' title='静态图 + 推拉动效'>静态图 + 推拉动效 13%</div><div class='bar' style='flex:0.0691;background:rgb(14,165,233)' title='3D 渲染'>3D 渲染 7%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+</header>
+<div class='part'><span>第一部分</span><h1>拆解：这条视频的结构</h1></div>
+<section class='card' id='s1'><h2>核心看点</h2>
+<ul>
+<li><b>开头怎么抓人</b>：首镜0.30s草地人影超短开场，0.30s后即进入海面飞鸟+0.77s起画中画小窗，前3镜建立视觉基调</li>
+<li>方形小窗画中画嵌套是主要包装手法(shot_004/008/009/010/017等)，用两层实拍素材拼贴制造构图层次</li>
+<li>末镜shot_037=平台片尾卡恰好3.00s，第10例命中平台卡预警，统计剔除</li>
+<li>全片无字幕无口播，纯画面+BGM；确定性打分器对平台转码风景素材大量低置信误报AI生成，看图复核全部推翻(16/16内容镜实拍)</li>
+</ul>
+</section>
+<section class='card' id='s2'><h2>制作链路速览</h2>
+<div class='tw'><table><thead><tr><th>环节</th><th>本片实际构成</th><th>复刻要点</th></tr></thead><tbody><tr><td><b>底层画面</b></td><td>实拍 25 镜（64%），待确认、代码/模板渲染 1 镜（16%）、静态图 + 推拉动效 7 镜（13%）、3D 渲染 4 镜（7%）；含真实素材 25 镜（64%）</td><td>分 12 个场景拍；AI 分 3 次生成；录屏 / 代码做动效；一张图做静帧或推拉</td></tr><tr><td><b>后期包装</b></td><td>花字 4 处（字号大、蓝色字、绿色字、弹出入场）：「抖音号: And1992zh」、「Q失控的土豆」、「Q 失控的土豆」、「Q 失控的土豆」；文字标注 8 处：「抖音」、「Q 失控的土豆」、「抖音号: And1992zh」、「抖音」、「P」、「200m」等；贴纸/动图 动态贴纸/GIF 4 处；可能的音效卡点（信号候选，待确认）：花字出现 3 处、文字标注出现 3 处、贴纸出现 1 处；常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–15.1s（2 段）、花字「抖音号: And1992zh」 0.0–15.1s（2 段）、花字「Q 失控的土豆」 8.5–10.6s</td><td>导出 <code>packaging/overlays.ass</code> 对齐时间轴</td></tr><tr><td><b>声音配置</b></td><td>人声（真人录音）、背景音乐（150 BPM、AI 生成音乐）、音效 9 处</td><td>人声：自己录；配乐：按节奏和情绪找同类曲；音效：按时间点从音效库加</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s3'><h2>内容与结构</h2>
+<ul>
+<li>这次没有分析整片内容（要开 AI 看图）；字幕原文见「剪辑包装层」</li>
+</ul>
+<ul>
+<li>这次没有整理出叙事线（每个镜头在讲什么，要开 AI 看图）；可以先看分镜表的「画面」列</li>
+</ul>
+</section>
+<section class='card' id='s4'><h2>分镜表</h2>
+<div class='tw'><table><thead><tr><th>#</th><th>截图</th><th>时间</th><th>画面</th><th>运镜</th><th>制作方式</th></tr></thead><tbody><tr><td>1</td><td><img src="shots/shot_001_first.jpg" alt="#1" loading="lazy"></td><td>0:00.0 · 0.3s</td><td>—</td><td>固定</td><td>实拍</td></tr><tr><td>2</td><td><img src="shots/shot_002_first.jpg" alt="#2" loading="lazy"></td><td>0:00.3 · 0.5s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>3</td><td><img src="shots/shot_003_first.jpg" alt="#3" loading="lazy"></td><td>0:00.8 · 0.4s</td><td>—</td><td>手持晃动</td><td>实拍</td></tr><tr><td>4</td><td><img src="shots/shot_004_first.jpg" alt="#4" loading="lazy"></td><td>0:01.1 · 0.5s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>5</td><td><img src="shots/shot_005_first.jpg" alt="#5" loading="lazy"></td><td>0:01.7 · 0.3s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>6</td><td><img src="shots/shot_006_first.jpg" alt="#6" loading="lazy"></td><td>0:01.9 · 0.3s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>7</td><td><img src="shots/shot_007_first.jpg" alt="#7" loading="lazy"></td><td>0:02.2 · 0.3s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>8</td><td><img src="shots/shot_008_first.jpg" alt="#8" loading="lazy"></td><td>0:02.5 · 0.4s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>9</td><td><img src="shots/shot_009_first.jpg" alt="#9" loading="lazy"></td><td>0:02.9 · 0.4s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>10</td><td><img src="shots/shot_010_first.jpg" alt="#10" loading="lazy"></td><td>0:03.3 · 1.3s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>11</td><td><img src="shots/shot_011_first.jpg" alt="#11" loading="lazy"></td><td>0:04.6 · 0.4s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>12</td><td><img src="shots/shot_012_first.jpg" alt="#12" loading="lazy"></td><td>0:05.0 · 0.4s</td><td>—</td><td>整图推拉/平移</td><td>静态图 + 推拉动效</td></tr><tr><td>13</td><td><img src="shots/shot_013_first.jpg" alt="#13" loading="lazy"></td><td>0:05.4 · 0.5s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>14</td><td><img src="shots/shot_014_first.jpg" alt="#14" loading="lazy"></td><td>0:05.9 · 0.8s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>15</td><td><img src="shots/shot_015_first.jpg" alt="#15" loading="lazy"></td><td>0:06.7 · 0.4s</td><td>—</td><td>整图推拉/平移</td><td>静态图 + 推拉动效</td></tr><tr><td>16</td><td><img src="shots/shot_016_first.jpg" alt="#16" loading="lazy"></td><td>0:07.1 · 0.5s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>17</td><td><img src="shots/shot_017_first.jpg" alt="#17" loading="lazy"></td><td>0:07.6 · 0.5s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>18</td><td><img src="shots/shot_018_first.jpg" alt="#18" loading="lazy"></td><td>0:08.1 · 0.2s</td><td>—</td><td>整图推拉/平移</td><td>静态图 + 推拉动效</td></tr><tr><td>19</td><td><img src="shots/shot_019_first.jpg" alt="#19" loading="lazy"></td><td>0:08.3 · 0.3s</td><td>—</td><td>整图推拉/平移</td><td>静态图 + 推拉动效</td></tr><tr><td>20</td><td><img src="shots/shot_020_first.jpg" alt="#20" loading="lazy"></td><td>0:08.6 · 0.3s</td><td>—</td><td>整图推拉/平移</td><td>静态图 + 推拉动效</td></tr><tr><td>21</td><td><img src="shots/shot_021_first.jpg" alt="#21" loading="lazy"></td><td>0:08.9 · 0.4s</td><td>—</td><td>整图推拉/平移</td><td>静态图 + 推拉动效</td></tr><tr><td>22</td><td><img src="shots/shot_022_first.jpg" alt="#22" loading="lazy"></td><td>0:09.3 · 0.4s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>23</td><td><img src="shots/shot_023_first.jpg" alt="#23" loading="lazy"></td><td>0:09.7 · 0.5s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>24</td><td><img src="shots/shot_024_first.jpg" alt="#24" loading="lazy"></td><td>0:10.2 · 0.8s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>25</td><td><img src="shots/shot_025_first.jpg" alt="#25" loading="lazy"></td><td>0:11.0 · 0.4s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>26</td><td><img src="shots/shot_026_first.jpg" alt="#26" loading="lazy"></td><td>0:11.4 · 0.4s</td><td>—</td><td>平滑运镜</td><td>3D 渲染</td></tr><tr><td>27</td><td><img src="shots/shot_027_first.jpg" alt="#27" loading="lazy"></td><td>0:11.8 · 0.5s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>28</td><td><img src="shots/shot_028_first.jpg" alt="#28" loading="lazy"></td><td>0:12.3 · 0.3s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>29</td><td><img src="shots/shot_029_first.jpg" alt="#29" loading="lazy"></td><td>0:12.6 · 0.3s</td><td>—</td><td>平滑运镜</td><td>3D 渲染</td></tr><tr><td>30</td><td><img src="shots/shot_030_first.jpg" alt="#30" loading="lazy"></td><td>0:12.9 · 0.3s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>31</td><td><img src="shots/shot_031_first.jpg" alt="#31" loading="lazy"></td><td>0:13.1 · 0.4s</td><td>—</td><td>固定</td><td>实拍</td></tr><tr><td>32</td><td><img src="shots/shot_032_first.jpg" alt="#32" loading="lazy"></td><td>0:13.5 · 0.4s</td><td>—</td><td>整图推拉/平移</td><td>静态图 + 推拉动效</td></tr><tr><td>33</td><td><img src="shots/shot_033_first.jpg" alt="#33" loading="lazy"></td><td>0:14.0 · 0.5s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>34</td><td><img src="shots/shot_034_first.jpg" alt="#34" loading="lazy"></td><td>0:14.4 · 0.3s</td><td>—</td><td>平滑运镜</td><td>3D 渲染</td></tr><tr><td>35</td><td><img src="shots/shot_035_first.jpg" alt="#35" loading="lazy"></td><td>0:14.8 · 0.3s</td><td>—</td><td>平滑运镜</td><td>3D 渲染</td></tr><tr><td>36</td><td><img src="shots/shot_036_first.jpg" alt="#36" loading="lazy"></td><td>0:15.0 · 0.3s</td><td>—</td><td>平滑运镜</td><td>实拍</td></tr><tr><td>37</td><td><img src="shots/shot_037_first.jpg" alt="#37" loading="lazy"></td><td>0:15.3 · 3.0s</td><td>—</td><td>平滑运镜</td><td>代码/模板渲染</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s5'><h2>角色、场景与道具</h2>
+<ul>
+<li>这次没有整理出角色（要开 AI 看图）</li>
+</ul>
+</section>
+<section class='card' id='s6'><h2>拍法与打光</h2>
+<ul>
+<li>取景：景别 中景 57%、近景 29%、全景 11%；主体是画面清晰区域（没有人脸，景别为估算）</li>
+<li>机位：移动机位（稳定器/手持平移） 91%、固定机位（三脚架/支架/放在桌上） 6%、手持 3%；常见运镜 推</li>
+<li>打光：正面柔光（平光）。主光 正面（光从镜头方向来，主体两侧亮度接近），从上往下（顶灯/路灯/高位光源）；光比 约 1.2:1（相差 0.2 档）；柔光（明暗过渡宽）；色温偏冷（日光/冷白 LED）；背景明显虚化（浅景深/人像模式）</li>
+<li>调色：自然（接近原色）；饱和度正常、对比正常、黑位正常、整体偏冷</li>
+<li>形式：手持拍物品（开箱/带货/第一视角）（人脸为主体 0%、物品/手为主体 100%、手持 94%）</li>
+</ul>
+<details class="ref"><summary>逐项测量与看图结果（6 项）</summary>
+<div class='tw'><table><thead><tr><th>维度</th><th>项目</th><th>结论</th><th>来源</th></tr></thead><tbody><tr><td>取景</td><td>景别</td><td>中景</td><td>测量</td></tr><tr><td>机位</td><td>拍摄方式</td><td>移动机位（稳定器/手持平移）</td><td>测量</td></tr><tr><td>打光</td><td>软硬</td><td>柔光（明暗过渡宽）</td><td>测量</td></tr><tr><td>打光</td><td>色温</td><td>偏冷（日光/冷白 LED）</td><td>测量</td></tr><tr><td>调色</td><td>调色风格</td><td>自然（接近原色）</td><td>测量</td></tr><tr><td>形式</td><td>视频形式</td><td>手持拍物品（开箱/带货/第一视角）</td><td>测量</td></tr></tbody></table></div>
+<ul>
+<li>说明：光比、软硬、色温、景别由主体像素测得（有人脸用人脸，没有用画面清晰区域，后者是估算）；平台转码会压暗部，软硬和补光偏保守；机位角度、光源种类、眼神光、轮廓光以看图结果为准。测量和看图不一致时两者都列出。</li>
+</ul>
+</details>
+</section>
+<section class='card' id='s7'><h2>剪辑包装层（字幕 / 花字 / 贴纸 / 音效卡点）</h2>
+<ul>
+<li>花字 4 处（字号大、蓝色字、绿色字、弹出入场）：「抖音号: And1992zh」、「Q失控的土豆」、「Q 失控的土豆」、「Q 失控的土豆」</li>
+<li>文字标注 8 处：「抖音」、「Q 失控的土豆」、「抖音号: And1992zh」、「抖音」、「P」、「200m」等</li>
+<li>贴纸/动图 动态贴纸/GIF 4 处</li>
+<li>可能的音效卡点（信号候选，待确认）：花字出现 3 处、文字标注出现 3 处、贴纸出现 1 处</li>
+<li>常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–15.1s（2 段）、花字「抖音号: And1992zh」 0.0–15.1s（2 段）、花字「Q 失控的土豆」 8.5–10.6s</li>
+</ul>
+<details class="ref"><summary>文字时间轴（12 条）</summary>
+<div class='tw'><table><thead><tr><th>时间</th><th>类型</th><th>文字</th><th>样式</th><th>入场 / 出场</th><th>音效</th></tr></thead><tbody><tr><td>0.00–5.00s</td><td>文字标注</td><td>抖音</td><td>白字、字高 9.7%（约 70px）</td><td>直接消失（中途有弹跳/变色）</td><td>—</td></tr><tr><td>0.00–4.60s</td><td>花字</td><td>抖音号: And1992zhc ⏎ Q 失控的土豆</td><td>蓝字、白描边、字高 4.7%（约 34px）</td><td>淡出（中途有弹跳/变色）</td><td>—</td></tr><tr><td>0.00–0.80s</td><td>文字标注</td><td>Q 失控的土豆</td><td>灰字、白描边、字高 5.0%（约 36px）</td><td>直接消失</td><td>—</td></tr><tr><td>2.00–2.10s</td><td>花字</td><td>Q失控的土豆</td><td>绿字、字高 5.4%（约 39px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>5.00–15.10s</td><td>文字标注</td><td>抖音号: And1992zhc ⏎ Q 失控的土豆</td><td>蓝字、白描边、字高 4.5%（约 32px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>5.00–15.10s</td><td>文字标注</td><td>抖音</td><td>白字、字高 7.9%（约 57px）</td><td>直接出现</td><td>—</td></tr><tr><td>5.50–6.80s</td><td>文字标注</td><td>P</td><td>白字、字高 8.8%（约 63px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>8.50–10.60s</td><td>花字</td><td>Q 失控的土豆</td><td>黑字、白描边、粗体、字高 4.6%（约 33px）</td><td>弹出</td><td>pop</td></tr><tr><td>9.90–10.20s</td><td>文字标注</td><td>200m</td><td>白字、粗体、字高 2.5%（约 18px）</td><td>淡入 / 直接消失</td><td>—</td></tr><tr><td>11.00–12.60s</td><td>花字</td><td>Q 失控的土豆</td><td>蓝字、白描边、粗体、字高 4.6%（约 33px）</td><td>直接出现</td><td>pop</td></tr><tr><td>13.00–14.50s</td><td>文字标注</td><td>Q 失控的土豆</td><td>黑字、白描边、字高 5.0%（约 36px）</td><td>—</td><td>pop</td></tr><tr><td>14.50–14.80s</td><td>文字标注</td><td>Q 失控的土豆</td><td>黑字、白描边、粗体、字高 4.6%（约 33px）</td><td>直接出现</td><td>—</td></tr></tbody></table></div>
+</details>
+<p><b>贴纸 / 动图 / 画中画</b></p>
+<div class='tw'><table><thead><tr><th>时间</th><th>类型</th><th>位置</th><th>动态</th><th>置信</th><th>截图</th></tr></thead><tbody><tr><td>9.40–10.10s</td><td>动态贴纸/GIF</td><td>x60% y36% 宽20% 高27%</td><td>在动</td><td>中（跨切镜不变）</td><td><img src="packaging/sticker_01.jpg" alt="sticker_01" loading="lazy"></td></tr><tr><td>9.40–10.10s</td><td>动态贴纸/GIF</td><td>x85% y36% 宽15% 高18%</td><td>在动</td><td>中（跨切镜不变）</td><td><img src="packaging/sticker_02.jpg" alt="sticker_02" loading="lazy"></td></tr><tr><td>11.10–11.70s</td><td>动态贴纸/GIF</td><td>x85% y46% 宽15% 高27%</td><td>在动</td><td>中（跨切镜不变）</td><td><img src="packaging/sticker_03.jpg" alt="sticker_03" loading="lazy"></td></tr><tr><td>11.50–12.20s</td><td>动态贴纸/GIF</td><td>x35% y64% 宽15% 高18%</td><td>在动</td><td>中（跨切镜不变）</td><td><img src="packaging/sticker_04.jpg" alt="sticker_04" loading="lazy"></td></tr></tbody></table></div>
+<ul>
+<li>复刻：带样式的字幕/花字版本在 <code>packaging/overlays.ass</code>；贴纸和动图去素材库找同款</li>
+</ul>
+</section>
+<section class='card' id='s8'><h2>声音</h2>
+<p><b>人声</b></p>
+<ul>
+<li>偏女声；是唱的</li>
+<li>来源：真人录音</li>
+<li>复刻：自己录：手机或领夹麦贴近嘴，安静房间里录；台词照「内容与结构」的脚本表改写</li>
+</ul>
+<p><b>配乐</b></p>
+<ul>
+<li>节奏：150 BPM；F# minor；片尾ends_with_video</li>
+<li>来源：AI 生成音乐</li>
+<li>复刻：原曲倾向 AI 生成：用 Suno 等（capsule-cinema UniversalMusicGenerationTool）按风格/BPM/调性重新生成，MV 类连歌词一起按新内容写</li>
+</ul>
+<p><b>音效</b>（9 处）</p>
+<div class='tw'><table><thead><tr><th>时间</th><th>试听</th><th>类型</th><th>描述</th><th>对应画面</th></tr></thead><tbody><tr><td>2.12s</td><td><audio controls preload="none" src="sfx/sfx_01.wav" title="试听"></audio></td><td>pop</td><td>花字「Q失控的土豆」出现</td><td>花字「Q失控的土豆」出现</td></tr><tr><td>4.92s</td><td><audio controls preload="none" src="sfx/sfx_02.wav" title="试听"></audio></td><td>pop</td><td>文字标注「抖音号: And1992zhc 」出现</td><td>文字标注「抖音号: And1992zhc 」出现</td></tr><tr><td>5.45s</td><td><audio controls preload="none" src="sfx/sfx_03.wav" title="试听"></audio></td><td>pop</td><td>文字标注「P」出现</td><td>文字标注「P」出现</td></tr><tr><td>8.52s</td><td><audio controls preload="none" src="sfx/sfx_04.wav" title="试听"></audio></td><td>pop</td><td>花字「Q 失控的土豆」出现</td><td>花字「Q 失控的土豆」出现</td></tr><tr><td>9.33s</td><td><audio controls preload="none" src="sfx/sfx_05.wav" title="试听"></audio></td><td>pop</td><td>动态贴纸/GIF出现</td><td>动态贴纸/GIF出现</td></tr><tr><td>10.91s</td><td><audio controls preload="none" src="sfx/sfx_06.wav" title="试听"></audio></td><td>pop</td><td>花字「Q 失控的土豆」出现</td><td>花字「Q 失控的土豆」出现</td></tr><tr><td>13.04s</td><td><audio controls preload="none" src="sfx/sfx_07.wav" title="试听"></audio></td><td>pop</td><td>文字标注「Q 失控的土豆」出现</td><td>文字标注「Q 失控的土豆」出现</td></tr><tr><td>16.38s</td><td><audio controls preload="none" src="sfx/sfx_08.wav" title="试听"></audio></td><td>ding</td><td>—</td><td>—</td></tr><tr><td>16.59s</td><td><audio controls preload="none" src="sfx/sfx_09.wav" title="试听"></audio></td><td>ding</td><td>—</td><td>—</td></tr></tbody></table></div>
+<ul>
+<li>复刻：到剪辑软件的音效库找同类音效，按时间点放</li>
+</ul>
+<details class="ref"><summary>声音的测量和判断依据</summary>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>响度 -14.6 dBFS，峰值 -3.4 dBFS</li>
+<li>声音跨切点连续，是后期整体铺的（切点处背景声变化 6.9dB，镜头内 57.3dB）</li>
+<li>人声占 76% 时长，基频约 279.1Hz</li>
+<li>人声来源：真人录音（真人录音 73%，TTS 配音 20%，AI 视频原生对白（随画面生成） 7%）</li>
+<ul>
+<li>64% 的画面偏实拍（还没看图确认）：人声多为同期录音或真人配音</li>
+</ul>
+<li>速度也可能是 74.9/299.6 BPM；配乐占 87% 时长（0.0–15.98s）；段落变化点 13.5s；31% 的切点落在节拍上（随机约 30%）</li>
+<li>配乐来源：AI 生成音乐（AI 生成音乐 52%，现成知名歌曲 26%，现成曲库配乐 22%）</li>
+<ul>
+<li>整片音乐不间断，人声是唱的（持续音高占比 0.32）：像一首带人声的歌/音乐 MV，AI 歌概率高（未开 VLM，按 MV 先验但降权）</li>
+<li>音乐与视频同时收尾：按片长剪辑或定制过（两种来源都可能，弱证据）</li>
+<li>确认方法：在抖音/小红书原视频页面看音乐标签：显示歌名 → 现成曲目；显示「@作者创作的原声」→ 作者自己上传（MV 类多为 AI 歌）</li>
+<li>确认方法：用汽水音乐/QQ 音乐「听歌识曲」或 ACRCloud 识别：识别得到就是现成歌曲</li>
+</ul>
+<li>音效来源：实拍同期声（实拍同期声 65%，音效库/剪辑软件后期添加 24%，AI 视频模型随画面生成（原生音频） 12%）</li>
+<ul>
+<li>画面以实拍为主：环境声多为同期声</li>
+<li>3D/动画类视频的卡通音效也常由程序合成或音效库添加（例如 capsule-cinema plush 配方用程序合成）</li>
+</ul>
+</ul>
+</details>
+</section>
+<section class='card' id='s9'><h2>不确定点</h2>
+<ul>
+<li>镜头 #7（2.2–2.5s）：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>镜头 #12（5.0–5.4s）：照片/图片素材 是真实素材还是生成的，待确认</li>
+<li>镜头 #14（5.9–6.7s）：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>镜头 #15（6.7–7.1s）：照片/图片素材 是真实素材还是生成的，待确认</li>
+<li>镜头 #16（7.1–7.6s）：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>镜头 #18（8.1–8.3s）：照片/图片素材 是真实素材还是生成的，待确认</li>
+<li>镜头 #19（8.3–8.6s）：照片/图片素材 是真实素材还是生成的，待确认</li>
+<li>镜头 #20（8.6–8.9s）：照片/图片素材 是真实素材还是生成的，待确认</li>
+<li>镜头 #21（8.9–9.3s）：照片/图片素材 是真实素材还是生成的，待确认</li>
+<li>镜头 #22（9.3–9.7s）：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>镜头 #23（9.7–10.2s）：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>镜头 #25（11.0–11.4s）：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>镜头 #26（11.4–11.8s）：3D 渲染 只有 38% 置信，次选 实拍</li>
+<li>镜头 #28（12.3–12.6s）：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>镜头 #29（12.6–12.9s）：3D 渲染 只有 40% 置信，次选 实拍</li>
+<li>镜头 #31（13.1–13.5s）：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>镜头 #32（13.5–14.0s）：照片/图片素材 是真实素材还是生成的，待确认</li>
+<li>镜头 #34（14.4–14.8s）：3D 渲染 只有 33% 置信，次选 实拍</li>
+<li>镜头 #35（14.8–15.0s）：3D 渲染 只有 37% 置信，次选 实拍</li>
+<li>镜头 #36（15.0–15.3s）：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>声音没有 AI 听过（复核只看了画面）：人声是真人还是 TTS 是按波形推断的；音效是从混音里按突然变响的点找的，人声的爆破音、配乐的鼓点也可能被算进去。可以在「声音」里试听分轨和每处音效核对</li>
+<li>背景音乐来源待确认：更像AI 生成音乐（52%），确认方法见「声音」</li>
+</ul>
+</section>
+<div class='part'><span>第二部分</span><h1>复刻方案</h1></div>
+<p>按 <b>MiniMax H3 / H3 Max</b> 排：单次 ≤15 秒，一次可出多个镜头，能吃参考视频（3 段，总长 ≤15 秒），参考图 ≤9 张，首尾帧，能直接出声。想用别的模型直接说，分段、时长和提示词会按那个模型重排。</p>
+<section class='card' id='s10'><h2>自己复刻：按这个顺序做</h2>
+<p>复刻的是做法和节奏，不是照抄画面：保留每一段在讲什么，换成自己的内容和素材。</p>
+<p>这条属于「桌拍 / 开箱 / 带货」。按下面的顺序做，每步要的细节在后面对应的小节里。</p>
+<ol>
+<li><b>写内容</b>：照分镜表的 37 个镜头逐镜写自己的画面</li>
+<li><b>拍摄</b>：12 个场景，同一场景的镜头一起拍；以中景为主；光：正面柔光（平光），桌面正上方/镜头后方放一盏大柔光灯（或两盏左右对称 45°）；调色自然（接近原色）（机位清单在「拍摄」）</li>
+<li><b>补提示词</b>：这次没开看图，生成单元里的镜头描述是空的；先让 agent 看图补写</li>
+<li><b>AI 生成</b>：3 次生成（共 1 秒），每次连着出几个镜头。每个镜头给一张原片画面定构图（已擦掉字幕，在 <code>remake/refs/</code>），换进去的人、动物、商品各给一张参考图，提示词按镜头顺序写动作</li>
+<li><b>按模型改提示词</b>：每段的草稿已按 MiniMax H3 / H3 Max 的分镜、素材标签和声音字段排好；生成前对照它的提示词指南细化，也可以让 agent 按指南自动重写</li>
+<li><b>配音</b>：原片是真人录音；自己录或用 TTS 配</li>
+<li><b>剪辑</b>：按分镜表的顺序和时长剪，原片 37 个镜头、平均 0.5 秒一刀；5 处转场在「剪辑」</li>
+<li><b>字幕和花字</b>：花字 4 处、贴纸/动图 4 处；时间和样式在「剪辑包装层」</li>
+<li><b>配乐</b>：找同速度、同情绪的曲子（来源AI 生成音乐（倾向，待确认），约 150 BPM）</li>
+<li><b>音效</b>：9 处，按「声音」里的时间点从音效库找同类的放上</li>
+<li><b>拼回对照</b>：做好的镜头交给 agent 拼回原时间线（没做的先用原片占位），出一条和原片并排的对比片</li>
+</ol>
+<h3>拍摄</h3>
+<p>同一场景的镜头集中拍完再换场景；场景内先拍大景别再拍特写，不用重新布光。每条前后多留约 1s 余量。</p>
+<p><b>S1</b>：镜头 #1（成片 0.3s）</p>
+<ul>
+<li>布光：正面柔光（平光），主光正面，偏冷（日光/冷白 LED）</li>
+<li>机位 中景 · 固定机位（三脚架/支架/放在桌上） · 固定：镜头 #1，成片 0.3s，建议拍 2.3s</li>
+</ul>
+<p><b>S2</b>：镜头 #2、#3、#16、#27、#33（成片 2.3s）</p>
+<ul>
+<li>布光：侧前方主光 + 补光（标准布光），主光画面右侧偏前方，偏冷（日光/冷白 LED）</li>
+<li>机位 中景 · 移动机位（稳定器/手持平移） · 固定/推：镜头 #16、#27，成片 1.0s，建议拍 5.0s</li>
+<li>机位 近景 · 移动机位（稳定器/手持平移） · 推/摇/移：镜头 #2、#33，成片 0.93s，建议拍 4.9s</li>
+<li>机位 近景 · 手持 · 拉：镜头 #3，成片 0.37s，建议拍 2.4s</li>
+</ul>
+<p><b>S3</b>：镜头 #4（成片 0.53s）</p>
+<ul>
+<li>布光：正面柔光（平光），主光正面，偏冷（日光/冷白 LED）</li>
+<li>机位 全景 · 移动机位（稳定器/手持平移） · 拉：镜头 #4，成片 0.53s，建议拍 2.5s</li>
+</ul>
+<p><b>S4</b>：镜头 #5（成片 0.27s）</p>
+<ul>
+<li>布光：正面柔光（平光），主光正面，偏暖（约 3000–4000K）</li>
+<li>机位 中景 · 移动机位（稳定器/手持平移） · 推：镜头 #5，成片 0.27s，建议拍 2.3s</li>
+</ul>
+<p><b>S5</b>：镜头 #6（成片 0.27s）</p>
+<ul>
+<li>布光：侧前方主光 + 补光（标准布光），主光画面左侧偏前方，偏暖（约 3000–4000K）</li>
+<li>机位 中景 · 移动机位（稳定器/手持平移） · 摇/移：镜头 #6，成片 0.27s，建议拍 2.3s</li>
+</ul>
+<p><b>S6</b>：镜头 #7（成片 0.27s）</p>
+<ul>
+<li>布光：正面柔光（平光），主光正面，偏冷（日光/冷白 LED）</li>
+<li>机位 中景 · 移动机位（稳定器/手持平移） · 推：镜头 #7，成片 0.27s，建议拍 2.3s</li>
+</ul>
+<p><b>S7</b>：镜头 #8、#9、#23（成片 1.33s）</p>
+<ul>
+<li>布光：夜景/弱光环境光，没有专门补光，主光正面，偏冷（日光/冷白 LED）</li>
+<li>机位 中景 · 移动机位（稳定器/手持平移） · 固定/摇/移：镜头 #8、#9，成片 0.8s，建议拍 4.8s</li>
+<li>机位 近景 · 移动机位（稳定器/手持平移） · 固定：镜头 #23，成片 0.53s，建议拍 2.5s</li>
+</ul>
+<p><b>S8</b>：镜头 #10、#11、#17、#24（成片 3.07s）</p>
+<ul>
+<li>布光：正面柔光（平光），主光正面，偏冷（日光/冷白 LED）</li>
+<li>机位 中景 · 移动机位（稳定器/手持平移） · 固定/推/摇/移：镜头 #10、#17、#24，成片 2.67s，建议拍 8.7s</li>
+<li>机位 近景 · 移动机位（稳定器/手持平移） · 推：镜头 #11，成片 0.4s，建议拍 2.4s</li>
+</ul>
+<p><b>S9</b>：镜头 #13、#14、#22、#30、#31（成片 2.4s）</p>
+<ul>
+<li>布光：逆光/背景比主体亮，主光正面，偏冷（日光/冷白 LED）</li>
+<li>机位 全景 · 移动机位（稳定器/手持平移） · 推：镜头 #22，成片 0.4s，建议拍 2.4s</li>
+<li>机位 中景 · 移动机位（稳定器/手持平移） · 拉/推：镜头 #14、#30，成片 1.07s，建议拍 5.1s</li>
+<li>机位 近景 · 移动机位（稳定器/手持平移） · 拉：镜头 #13，成片 0.53s，建议拍 2.5s</li>
+<li>机位 特写 · 固定机位（三脚架/支架/放在桌上） · 固定：镜头 #31，成片 0.4s，建议拍 2.4s</li>
+</ul>
+<p><b>S10</b>：镜头 #25（成片 0.37s）</p>
+<ul>
+<li>布光：夜景/弱光环境光，没有专门补光，主光画面右侧偏前方，偏冷（日光/冷白 LED）</li>
+<li>机位 全景 · 移动机位（稳定器/手持平移） · 拉：镜头 #25，成片 0.37s，建议拍 2.4s</li>
+</ul>
+<p><b>S11</b>：镜头 #28（成片 0.27s）</p>
+<ul>
+<li>布光：侧前方主光 + 补光（标准布光），主光画面右侧偏前方，偏冷（日光/冷白 LED）</li>
+<li>机位 近景 · 移动机位（稳定器/手持平移） · 固定：镜头 #28，成片 0.27s，建议拍 2.3s</li>
+</ul>
+<p><b>S12</b>：镜头 #36（成片 0.3s）</p>
+<ul>
+<li>布光：夜景/弱光环境光，没有专门补光，主光正面，偏冷（日光/冷白 LED）</li>
+<li>机位 近景 · 移动机位（稳定器/手持平移） · 拉：镜头 #36，成片 0.3s，建议拍 2.3s</li>
+</ul>
+<p>器材（按测得的光线推的）：</p>
+<ul>
+<li>桌面正上方/镜头后方放一盏大柔光灯（或两盏左右对称 45°）</li>
+<li>白色桌面或白卡反光，阴影会更淡</li>
+</ul>
+<h3>AI 生成</h3>
+<p><b>分 3 次生成，共 1 秒</b></p>
+<p>&gt; ⚠️ G1、G2、G3 的提示词是工具草稿，已按 MiniMax H3 / H3 Max 的格式排好。生成前对照它的写法和同类优质提示词核对、改好，放进 <code>remake/prompts.json</code>；写好后让 agent 再检查一遍格式。</p>
+<ul>
+<li><b>生成方式</b>：关键帧参考，一次出多个镜头</li>
+</ul>
+<div class='tw'><table><thead><tr><th>段</th><th>镜头</th><th>时间</th><th>时长</th><th>要准备</th></tr></thead><tbody><tr><td>G1</td><td>#26</td><td>11.4–11.8s</td><td>生成 4s，剪到 0.4s</td><td>参考图</td></tr><tr><td>G2</td><td>#29</td><td>12.6–12.9s</td><td>生成 4s，剪到 0.3s</td><td>参考图</td></tr><tr><td>G3</td><td>#34、#35</td><td>14.4–15.0s</td><td>生成 4s，剪到 0.6s</td><td>参考图</td></tr></tbody></table></div>
+<details class="ref"><summary>这样分段的原因</summary>
+<ul>
+<li>分组：连着的镜头尽量放进同一次生成，单次 ≤10 秒、≤4 个镜头；段太长时优先在换场景处切开</li>
+<li>输入：这个模型也能吃参考视频，这里用多张关键帧图：每个镜头给一张关键帧图定构图和外观，换进去的东西各给参考图</li>
+<li>声音：模型可以同时生成动作音效和环境声；口播是真人录的：单独录好再混进去，不让视频模型生成，方便改文案和卡时间</li>
+<li>包装层：生成镜头上的文字标注、花字、贴纸属于后期包装，不写进提示词；原片参考上带着的已擦掉，生成后按「剪辑包装层」的时间轴叠回</li>
+</ul>
+</details>
+<details><summary>先做的图（4 张）</summary>
+<p>要换人、换物或改成逐镜图生视频时，按下表准备每个镜头的首帧图：</p>
+<div class='tw'><table><thead><tr><th>镜头</th><th>用途</th><th>怎么做</th><th>参考图</th><th>存成</th></tr></thead><tbody><tr><td>#26</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_026_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot026.png</code></td></tr><tr><td>#29</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_029_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot029.png</code></td></tr><tr><td>#34</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_034_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot034.png</code></td></tr><tr><td>#35</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_035_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot035.png</code></td></tr></tbody></table></div>
+<ul>
+<li><b>#26 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：横屏 16:9。近景，主体在画面正中，镜头拉</li>
+</ul>
+<li><b>#29 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：横屏 16:9。近景，主体在画面下部正中，镜头拉</li>
+</ul>
+<li><b>#34 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：横屏 16:9。中景，主体在画面下部右侧，镜头推</li>
+</ul>
+<li><b>#35 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：横屏 16:9。近景，主体在画面下部右侧，镜头摇/移</li>
+</ul>
+</ul>
+</details>
+<details><summary>G1 · 镜头 #26 · 0.4s</summary>
+<ul>
+<li>参考图：原片镜头 #26 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] (no description: write one in the image review) (composition: &lt;Picture 1&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G2 · 镜头 #29 · 0.3s</summary>
+<ul>
+<li>参考图：原片镜头 #29 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] (no description: write one in the image review) (composition: &lt;Picture 1&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G3 · 镜头 #34、#35 · 0.6s</summary>
+<ul>
+<li>参考图：原片镜头 #34、#35 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] (no description: write one in the image review) (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.333, the camera cuts to: (no description: write one in the image review) (composition: &lt;Picture 2&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>MiniMax H3 / H3 Max 的提示词写法</summary>
+<ul>
+<li><b>结构</b>：分字段写：integrated_multimodal_description:（画面和动作）→ overall_soundscape:（环境声和音效，1–4 句）→ non_diegetic_music:（配乐的乐器和速度，1–3 句，没有写 N/A）。两个声音字段不要留空，留空容易出多余的人声</li>
+<li><b>语言</b>：提示词用英文；台词和画面文字保留原语言</li>
+<li><b>长度</b>：7000 字符以内</li>
+<li><b>多镜头和时间</b>：「[Shot 1] …」不带时间；后面的镜头写「[Shot 2] At 00:03.500, the camera cuts to...」，用单个递增的时间点，不用时间段。叠化和淡入淡出只在需要时写</li>
+<li><b>参考素材怎么指代</b>：标记 &lt;Subject N&gt;（可复用的人和物）、&lt;Picture N&gt;（关键帧 / 分镜锚点）、&lt;Video N&gt;（整段编辑、续写或照它的结构）、&lt;Audio N&gt;，视频和音频各自编号；summary 开头用方括号写任务类型（reference generation、video editing、video continuation、audio reference 等，多个用 &quot; + &quot; 连接），每个参考只给一个用途并写明，比如只管运镜和切点；参考生成的提示词分六段：subject_definitions、summary、retention_analysis、detailed_description、overall_soundscape、non_diegetic_music，并标明保留程度（fully_preserved / partially_preserved / attribute_transfer / weak_reference）。托管 API 也收白话写法（&quot;following the motion in reference video 1&quot;）</li>
+<li><b>台词和声音</b>：说话人编号 (S1)、(S2)，全片不变，台词放在 &lt;d&gt;[English] I get off at the next station.&lt;/d&gt; 里，语气和动作写在标签外；旁白写 &quot;says in an off-screen voiceover&quot; 并说明嘴闭着。台词跨切镜用 &lt;scenetrans&gt;，被片尾截断用 &lt;cutoff&gt;。台词里不要用省略号。英文双引号表示画面上的文字，原文照抄、不翻译</li>
+<li><b>不想要的内容</b>：没有负面字段；列禁止项会把这些概念带进画面，用正面描述</li>
+<li><b>运镜</b>：自然语言写运动类型、幅度和速度（&quot;slow push-in with small amplitude&quot;），中等幅度、正常速度不用写；只改景别或角度时优先写运镜，不另切一刀。第三方指南测到只写 &quot;slow dolly-in&quot; 推得很小，写清起幅和落幅（从全景推到特写）更明显；它还建议一个镜头一个主运动，不用 then 串动作</li>
+<li><b>首帧 / 首尾帧模式下写什么</b>：第一行写对齐句，再空一行：图生视频 &quot;For the target video, at 0.00 seconds into the target video, &lt;Picture 1&gt; (from [Shot 1]) is fully referenced.&quot;；首尾帧把 &lt;Picture N&gt; 对到具体秒数。帧模式和参考模式不能混用</li>
+<li><b>帧图和参考图</b>：图片边长 256–5760 px，宽高比 0.4–2.5，30 MB 以内；参考最多 9 图、3 段视频（共 15 秒）、3 段音频</li>
+<li><b>自动改写</b>：只有 H3 Max 有 prompt_expansion_mode（disabled / balanced / quality），要精确控制就设 disabled</li>
+<li><b>注意</b>：</li>
+<ul>
+<li>带音频参考时容易说错人，把台词绑到看得见的动作上</li>
+<li>参考模式细节容易漂：同一个标签不重新定义，但每个镜头用同样的话重写一遍要保持的外观（发型、衣服、道具）；每个镜头留够时长，5 秒切三刀每镜不到两秒（第三方指南）</li>
+<li>时间点只是计划：第三方实测切镜只晚零点一秒左右，台词却可能晚两秒多；台词卡点要求严时把时间点写早、前面的动作写短</li>
+<li>参考生成的 detailed_description 通常 350–500 个英文词；台词多时以装下完整台词时间线为准，不硬凑字数</li>
+</ul>
+</ul>
+</details>
+<h3>代码合成</h3>
+<p>让编程能力强的模型（如 Claude Opus 5.5 及以上、Gemini 4 系列）写代码重做成一个工程，可以参考 HyperFrames、Remotion 这类 HTML 视频框架：切点、转场和每镜关键帧照「节奏与关键帧」，版式、配色和元素照下面的场景；文字、界面 100% 可控，改文案只改数据。</p>
+<ul>
+<li>段1：镜头 #37（15.3–18.3s）</li>
+</ul>
+<p>复刻资产（都在报告目录里，复刻时和下面的数据一起交给写代码的人或 LLM）：</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>：每镜首尾帧原分辨率，对版式、字号、留白</li>
+<li><code>shots/shot_XXX_strip.jpg</code>：约每 0.5 秒一张的关键帧条，看动画过程</li>
+<li><code>shots/shot_XXX_elements.jpg</code> 和 <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>：每个元素停稳后的原分辨率截图，编号对应动效时间轴；图形照着重画，图标、Logo、插画这类画不出来的可以直接抠图用</li>
+<li><code>packaging/overlays.ass</code>、<code>packaging/timeline.json</code>：文字的时间、位置、颜色</li>
+</ul>
+<p>画面做法（按工具测得的画面类型）：</p>
+<ul>
+<li>界面/文档：HTML/CSS 按截图还原卡片和版式（圆角、阴影、字号），元素用 spring() 进场；真界面可直接录屏</li>
+</ul>
+<div class='tw'><table><thead><tr><th>镜头</th><th>时间</th><th>做法</th><th>画面</th><th>运镜</th><th>主色</th><th>画面文字</th></tr></thead><tbody><tr><td>#37</td><td>15.3–18.3s</td><td>界面/文档</td><td>（待看图补：画面元素拼成什么、怎么动）</td><td>固定机位，画面内元素在动</td><td>底 #0b0f1b · #111322 #181d2f #2d303f #63706f · 前景 #5a6564 #f9f8fb #8c8a92 #c9bab9</td><td>来抖音 发现更多创作者 / 抖音 / 抖音号: And1992zhc</td></tr></tbody></table></div>
+<p><b>画面场景</b>（镜头内画上去的东西整体换了位置或形状就算新场景。<code>frames/</code> 里每个场景有首 / 中 / 尾原尺寸帧，<code>scene_XX_layer.png</code> 是中间帧画上去的那一层（背景和文字已去掉，透明度按突出程度），<code>frames/points/scene_XX.json</code> 是从这一层取的采样点，每行 <code>x y r g b a</code>，x、y 是 0–1 坐标；按这些摆粒子、描线或重画图形，不用照文字描述去猜形状。<code>frames/scenes.json</code> 的 <code>track</code> 是这一层的重心和散开程度随时间的变化）</p>
+<div class='tw'><table><thead><tr><th>场景</th><th>镜头</th><th>时间</th><th>底色</th><th>背景光</th><th>前景颜色</th><th>块数</th><th>范围 (x0 y0 x1 y1)</th><th>运动</th></tr></thead><tbody><tr><td>scene_01</td><td>#37</td><td>15.3–18.3s</td><td>#0d1019</td><td>#797b82，中心 (0.36, 0.50)，半径 0.10</td><td>#59715f #f8f9fa #b99390</td><td>3</td><td>0.25 0.10 0.73 0.90</td><td>基本不动</td></tr></tbody></table></div>
+<p>逐镜动效时间轴（工具测量：位置是占画面宽高的百分比，颜色是元素稳定后的取色；配合关键帧条看）</p>
+<details class="ref"><summary>动效 #37 15.3–18.3s · 0 个</summary>
+<img class='sb' src="shots/shot_037_strip.jpg" alt="#37 15.3–18.3s" loading="lazy">
+<ul>
+<li>背景 #0b0f1b；其他主色 #111322 #181d2f #2d303f #63706f；前景（画上去的那层）#5a6564 #f9f8fb #8c8a92 #c9bab9</li>
+</ul>
+<p>元素截图（编号对应下面的动效；L 是持续运动层的镜头中段和结尾，S 是整镜不动的元素），原分辨率单张在 <code>shots/</code> 里：</p>
+<img class='sb' src="shots/shot_037_elements.jpg" alt="#37 15.3–18.3s" loading="lazy">
+<ul>
+<li>S1. 整镜不动：图形/文字块 · x 24%–76%，y 8%–59% · #c9c6ca · 文字「抖音号: And1992zhc / 抖音搜索 / 失控的土豆」 · <a href="shots/shot_037_st_01.jpg">截图</a></li>
+<li>S2. 整镜不动：图形/文字块 · x 48%–64%，y 47%–55% · #787985 · 文字「失控的土豆」 · <a href="shots/shot_037_st_02.jpg">截图</a></li>
+<li>S3. 整镜不动：图形/文字块 · x 33%–67%，y 67%–75% · #74757e · 文字「来抖音 发现更多创作者」 · <a href="shots/shot_037_st_03.jpg">截图</a></li>
+<li>持续运动层：1% 的画面整镜都在动（x 42%–58%，y 80%–96%），如漂移的渐变、粒子流、辉光呼吸</li>
+</ul>
+</details>
+<h3>本地重建</h3>
+<ul>
+<li>#12 静态图 + 推拉动效 0.4s；#15 静态图 + 推拉动效 0.4s；#18 静态图 + 推拉动效 0.2s；#19 静态图 + 推拉动效 0.3s；#20 静态图 + 推拉动效 0.3s；#21 静态图 + 推拉动效 0.4s；#32 静态图 + 推拉动效 0.4s：一张图 + 测得的缩放/平移参数，ffmpeg 直接出</li>
+</ul>
+<h3>剪辑</h3>
+<ul>
+<li>按「分镜表」的顺序和时长剪</li>
+<li>节奏：每分钟 117.8 刀，实拍镜头平均 0.47s；机位/场景 3 个；同机位跳切 0 处、推近切 1 处；插入画面（截图/录屏/卡片/素材）占 36%；18% 的切点落在说话停顿处；转场 模糊转场×2、硬切×31、跳剪×3</li>
+</ul>
+<p><b>转场</b></p>
+<div class='tw'><table><thead><tr><th>时间</th><th>进入镜头</th><th>转场</th></tr></thead><tbody><tr><td>6.7–6.7s</td><td>#15</td><td>模糊转场</td></tr><tr><td>6.8–7.1s</td><td>#16</td><td>模糊转场，0.3 秒</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s11'><h2>附录</h2>
+<h3>逐镜取证</h3>
+<p>每个镜头分两块：画面里看得到的，和工具推断的制作方式（附判断依据）；最后是复刻提示词。默认折叠，点开看。</p>
+<details class="ref"><summary>#1 00:00.000–00:00.300 · 实拍 + 代码/剪辑叠加（花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；固定机位（三脚架/支架/放在桌上）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.3:1（相差 0.4 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（标题/top）：抖音</li>
+<li>文字轨（标题/top）：抖音号: And1992zhc / Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 78%，3D 渲染 5%，AI 生成视频 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.19、用色 63 种、平坦块 6%</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#2 00:00.300–00:00.767 · 实拍 + 代码/剪辑叠加（图形贴片、花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：近景；移动机位（稳定器/手持平移）；侧前方主光 + 补光（标准布光）；主光画面右侧偏前方；光比约 1.4:1（相差 0.5 档）；硬光（明暗分界清楚）</li>
+<li>文字轨（标题/top）：小抖音</li>
+<li>文字轨（标题/top）：抖音号: And1992zhc / Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 78%，3D 渲染 6%，AI 生成视频 4%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.62、用色 54 种、平坦块 4%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#3 00:00.767–00:01.133 · 实拍 + 代码/剪辑叠加（花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：近景；手持；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.1:1（相差 0.1 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（标题/top）：抖音</li>
+<li>文字轨（标题/top）：抖音号: And1992zhc / Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 78%，3D 渲染 5%，影视片段 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 2.33、逐像素不变比例 8%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#4 00:01.133–00:01.667 · 实拍 + 代码/剪辑叠加（花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：全景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.0:1（相差 0.0 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（标题/top）：抖音</li>
+<li>文字轨（标题/top）：抖音号: And1992zhc / Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 75%，影视片段 5%，AI 生成视频 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.39、用色 79 种、平坦块 1%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#5 00:01.667–00:01.933 · 实拍 + 代码/剪辑叠加（图形贴片、花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.1:1（相差 0.1 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（标题/top）：抖音</li>
+<li>文字轨（标题/top）：抖音号：And1992zhc / Q失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 82%，影视片段 5%，3D 渲染 3%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=1.69、用色 92 种、平坦块 0%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 1.95、逐像素不变比例 12%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#6 00:01.933–00:02.200 · 实拍 + 代码/剪辑叠加（花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；侧前方主光 + 补光（标准布光）；主光画面左侧偏前方；光比约 1.5:1（相差 0.6 档）；柔光（明暗过渡宽）</li>
+<li>文字轨（标题/top）：小抖音</li>
+<li>文字轨（标题/top）：抖音号: And1992zhc / Q失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 83%，影视片段 5%，2D 动画 2%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=5.38、用色 115 种、平坦块 2%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 1.93、逐像素不变比例 7%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#7 00:02.200–00:02.467 · 实拍 + 代码/剪辑叠加（花字）；引入真实素材（实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认））</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.2:1（相差 0.2 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（标题/top）：抖音</li>
+<li>文字轨（标题/top）：抖音号：And1992zhc</li>
+<li>文字轨（标题/top）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 49%，AI 生成视频 35%，3D 渲染 6%（deterministic）</li>
+<li>⚠️ 待确认：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>素材来源：用户真实素材（是不是实拍、自己拍的还是影视片段，都要看图确认）：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.61、用色 101 种、平坦块 1%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#8 00:02.467–00:02.867 · 实拍 + 代码/剪辑叠加（花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；夜景/弱光环境光，没有专门补光；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.2:1（相差 0.2 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（标题/top）：抖音</li>
+<li>文字轨（标题/top）：抖音号: And1992zhc</li>
+<li>文字轨（标题/top）：Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 76%，影视片段 5%，AI 生成视频 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.23、用色 106 种、平坦块 11%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#9 00:02.867–00:03.267 · 实拍 + 代码/剪辑叠加（花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.2:1（相差 0.2 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（标题/top）：小抖音</li>
+<li>文字轨（标题/top）：抖音号: And1992zhc / Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 77%，影视片段 5%，AI 生成视频 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.35、用色 113 种、平坦块 3%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#10 00:03.267–00:04.600 · 实拍 + 代码/剪辑叠加（花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.2:1（相差 0.2 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（标题/top）：抖音 / 小抖音</li>
+<li>文字轨（标题/top）：抖音号: And1992zhc</li>
+<li>文字轨（标题/top）：Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 78%，3D 渲染 5%，AI 生成视频 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.19、用色 63 种、平坦块 7%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#11 00:04.600–00:05.000 · 实拍 + 代码/剪辑叠加（标题）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：近景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.1:1（相差 0.1 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（标题/top）：抖音</li>
+<li>文字轨（标题/top）：抖音号：And1992zhc</li>
+<li>文字轨（标题/top）：Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 78%，影视片段 5%，3D 渲染 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=1.68、用色 47 种、平坦块 0%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 2.40、逐像素不变比例 7%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#12 00:05.000–00:05.400 · 静态图 + 推拉动效 + 代码/剪辑叠加（文字标注、图形贴片）</summary>
+<img class='sb' src="shots/shot_012.jpg" alt="shot_012" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：静态图 + 推拉动效 83%，AI 生成视频 10%，屏幕录制/截图 2%（deterministic）</li>
+<li>静帧来源：unknown</li>
+<li>素材来源：待确认；待确认是否真实：照片/图片素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整帧按单一刚体变换运动（拟合内点 97%，残差 0.09px，无局部运动）→ 静态图推拉：缩放 +0.9%/s，平移 11px/s</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：静态图推拉：用一张图 + 测得的缩放/平移参数在本地 ffmpeg 精确复刻</li>
+</ul>
+</details>
+<details class="ref"><summary>#13 00:05.400–00:05.933 · 实拍 + 代码/剪辑叠加（字幕、文字标注）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_013.jpg" alt="shot_013" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：近景；移动机位（稳定器/手持平移）；逆光/背景比主体亮；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.3:1（相差 0.4 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（字幕/bottom）：P / 抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 73%，影视片段 5%，3D 渲染 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.25、用色 64 种、平坦块 3%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#14 00:05.933–00:06.733 · 实拍 + 代码/剪辑叠加（字幕、文字标注）；引入真实素材（实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认））</summary>
+<img class='sb' src="shots/shot_014.jpg" alt="shot_014" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；逆光/背景比主体亮；主光画面左侧偏前方；光比约 2.2:1（相差 1.1 档）；柔光（明暗过渡宽）</li>
+<li>文字轨（字幕/bottom）：小抖音 / 抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 42%，AI 生成视频 39%，3D 渲染 9%（deterministic）</li>
+<li>⚠️ 待确认：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>素材来源：用户真实素材（是不是实拍、自己拍的还是影视片段，都要看图确认）：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.35、用色 105 种、平坦块 1%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#15 00:06.733–00:07.133 · 静态图 + 推拉动效 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_015.jpg" alt="shot_015" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：静态图 + 推拉动效 75%，AI 生成视频 16%，屏幕录制/截图 2%（deterministic）</li>
+<li>静帧来源：unknown</li>
+<li>素材来源：待确认；待确认是否真实：照片/图片素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整帧按单一刚体变换运动（拟合内点 94%，残差 0.18px，无局部运动）→ 静态图推拉：缩放 +4.5%/s，平移 30px/s</li>
+<li>纹理呈照片/视频特征：噪声 σ=0.19、用色 57 种、平坦块 8%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：静态图推拉：用一张图 + 测得的缩放/平移参数在本地 ffmpeg 精确复刻</li>
+</ul>
+</details>
+<details class="ref"><summary>#16 00:07.133–00:07.600 · 实拍 + 代码/剪辑叠加（文字标注、字幕）；引入真实素材（实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认））</summary>
+<img class='sb' src="shots/shot_016.jpg" alt="shot_016" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.1:1（相差 0.2 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（字幕/bottom）：抖音号: And1992zhc / Q失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 60%，3D 渲染 22%，AI 生成视频 6%（deterministic）</li>
+<li>⚠️ 待确认：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>素材来源：用户真实素材（是不是实拍、自己拍的还是影视片段，都要看图确认）：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=1.94、用色 63 种、平坦块 0%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 2.47、逐像素不变比例 5%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#17 00:07.600–00:08.100 · 实拍 + 代码/剪辑叠加（文字标注、图形贴片）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_017.jpg" alt="shot_017" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.0:1（相差 0.1 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 80%，影视片段 5%，AI 生成视频 3%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.99、用色 131 种、平坦块 1%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 1.30、逐像素不变比例 27%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#18 00:08.100–00:08.333 · 静态图 + 推拉动效 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_018.jpg" alt="shot_018" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号：And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：静态图 + 推拉动效 80%，AI 生成视频 12%，屏幕录制/截图 3%（deterministic）</li>
+<li>静帧来源：unknown</li>
+<li>素材来源：待确认；待确认是否真实：照片/图片素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整帧按单一刚体变换运动（拟合内点 97%，残差 0.06px，无局部运动）→ 静态图推拉：缩放 +0.1%/s，平移 6px/s</li>
+<li>纹理呈照片/视频特征：噪声 σ=0.33、用色 103 种、平坦块 1%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：静态图推拉：用一张图 + 测得的缩放/平移参数在本地 ffmpeg 精确复刻</li>
+</ul>
+</details>
+<details class="ref"><summary>#19 00:08.333–00:08.600 · 静态图 + 推拉动效 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_019.jpg" alt="shot_019" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：静态图 + 推拉动效 84%，AI 生成视频 11%，屏幕录制/截图 1%（deterministic）</li>
+<li>静帧来源：unknown</li>
+<li>素材来源：待确认；待确认是否真实：照片/图片素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整帧按单一刚体变换运动（拟合内点 97%，残差 0.06px，无局部运动）→ 静态图推拉：缩放 +0.5%/s，平移 3px/s</li>
+<li>纹理呈照片/视频特征：噪声 σ=0.31、用色 146 种、平坦块 3%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：静态图推拉：用一张图 + 测得的缩放/平移参数在本地 ffmpeg 精确复刻</li>
+</ul>
+</details>
+<details class="ref"><summary>#20 00:08.600–00:08.867 · 静态图 + 推拉动效 + 代码/剪辑叠加（文字标注、花字）</summary>
+<img class='sb' src="shots/shot_020.jpg" alt="shot_020" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：静态图 + 推拉动效 86%，AI 生成视频 9%，屏幕录制/截图 1%（deterministic）</li>
+<li>静帧来源：unknown</li>
+<li>素材来源：待确认；待确认是否真实：照片/图片素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整帧按单一刚体变换运动（拟合内点 97%，残差 0.06px，无局部运动）→ 静态图推拉：缩放 +0.9%/s，平移 5px/s</li>
+<li>纹理呈照片/视频特征：噪声 σ=0.26、用色 130 种、平坦块 5%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：静态图推拉：用一张图 + 测得的缩放/平移参数在本地 ffmpeg 精确复刻</li>
+</ul>
+</details>
+<details class="ref"><summary>#21 00:08.867–00:09.267 · 静态图 + 推拉动效 + 代码/剪辑叠加（文字标注、花字）</summary>
+<img class='sb' src="shots/shot_021.jpg" alt="shot_021" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：静态图 + 推拉动效 83%，AI 生成视频 11%，屏幕录制/截图 2%（deterministic）</li>
+<li>静帧来源：unknown</li>
+<li>素材来源：待确认；待确认是否真实：照片/图片素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整帧按单一刚体变换运动（拟合内点 96%，残差 0.05px，无局部运动）→ 静态图推拉：缩放 +0.9%/s，平移 6px/s</li>
+<li>纹理呈照片/视频特征：噪声 σ=0.25、用色 79 种、平坦块 4%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：静态图推拉：用一张图 + 测得的缩放/平移参数在本地 ffmpeg 精确复刻</li>
+</ul>
+</details>
+<details class="ref"><summary>#22 00:09.267–00:09.667 · 实拍 + 代码/剪辑叠加（文字标注、花字、动态贴纸/GIF）；引入真实素材（实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认））</summary>
+<img class='sb' src="shots/shot_022.jpg" alt="shot_022" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：全景；移动机位（稳定器/手持平移）；夜景/弱光环境光，没有专门补光；主光画面右侧（侧光）；光比约 4.4:1（相差 2.1 档）；柔光（明暗过渡宽）</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 34%，AI 生成视频 31%，3D 渲染 22%（deterministic）</li>
+<li>⚠️ 待确认：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>素材来源：用户真实素材（是不是实拍、自己拍的还是影视片段，都要看图确认）：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.26、用色 62 种、平坦块 2%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#23 00:09.667–00:10.200 · 实拍 + 代码/剪辑叠加（文字标注、花字、动态贴纸/GIF）；引入真实素材（实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认））</summary>
+<img class='sb' src="shots/shot_023.jpg" alt="shot_023" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：近景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.3:1（相差 0.4 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q失控的土豆</li>
+<li>文字轨（文字/middle）：200m</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 43%，AI 生成视频 40%，3D 渲染 7%（deterministic）</li>
+<li>⚠️ 待确认：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>素材来源：用户真实素材（是不是实拍、自己拍的还是影视片段，都要看图确认）：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.61、用色 98 种、平坦块 0%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#24 00:10.200–00:11.033 · 实拍 + 代码/剪辑叠加（文字标注、花字）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_024.jpg" alt="shot_024" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.2:1（相差 0.2 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 77%，3D 渲染 5%，影视片段 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 2.63、逐像素不变比例 2%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#25 00:11.033–00:11.400 · 实拍 + 代码/剪辑叠加（文字标注、字幕、花字、动态贴纸/GIF）；引入真实素材（实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认））</summary>
+<img class='sb' src="shots/shot_025.jpg" alt="shot_025" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：全景；移动机位（稳定器/手持平移）；夜景/弱光环境光，没有专门补光；主光画面右侧偏前方；光比约 2.3:1（相差 1.2 档）；硬光（明暗分界清楚）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（字幕/bottom）：抖音号: And1992zhc / Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 33%，AI 生成视频 31%，3D 渲染 23%（deterministic）</li>
+<li>⚠️ 待确认：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>素材来源：用户真实素材（是不是实拍、自己拍的还是影视片段，都要看图确认）：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.19、用色 126 种、平坦块 20%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#26 00:11.400–00:11.800 · 3D 渲染 + 代码/剪辑叠加（文字标注、花字、动态贴纸/GIF）</summary>
+<img class='sb' src="shots/shot_026.jpg" alt="shot_026" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>构图/光影：近景；居中；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：3D 渲染 38%，实拍 31%，AI 生成视频 15%（deterministic）</li>
+<li>素材来源：制作方渲染</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 2.45、逐像素不变比例 6%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：3D 渲染：可以用视频模型近似（见复刻方案的生成单元）；需要精确多角度时走 3D 建模 + Blender 渲染</li>
+</ul>
+</details>
+<details class="ref"><summary>#27 00:11.800–00:12.333 · 实拍 + 代码/剪辑叠加（文字标注、图形贴片、花字、动态贴纸/GIF）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_027.jpg" alt="shot_027" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.2:1（相差 0.2 档）；硬光（明暗分界清楚）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 73%，3D 渲染 5%，影视片段 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.52、用色 64 种、平坦块 5%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#28 00:12.333–00:12.600 · 实拍 + 代码/剪辑叠加（文字标注、图形贴片、花字）；引入真实素材（实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认））</summary>
+<img class='sb' src="shots/shot_028.jpg" alt="shot_028" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：近景；移动机位（稳定器/手持平移）；侧前方主光 + 补光（标准布光）；主光画面右侧偏前方；光比约 1.6:1（相差 0.6 档）；柔光（明暗过渡宽）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 39%，AI 生成视频 37%，3D 渲染 13%（deterministic）</li>
+<li>⚠️ 待确认：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>素材来源：用户真实素材（是不是实拍、自己拍的还是影视片段，都要看图确认）：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.26、用色 138 种、平坦块 15%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#29 00:12.600–00:12.867 · 3D 渲染 + 代码/剪辑叠加（文字标注、图形贴片）</summary>
+<img class='sb' src="shots/shot_029.jpg" alt="shot_029" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>构图/光影：近景；居中；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号：And1992zhc</li>
+<li>文字轨（文字/bottom）：Q失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：3D 渲染 40%，实拍 21%，AI 生成视频 20%（deterministic）</li>
+<li>素材来源：制作方渲染</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：3D 渲染：可以用视频模型近似（见复刻方案的生成单元）；需要精确多角度时走 3D 建模 + Blender 渲染</li>
+</ul>
+</details>
+<details class="ref"><summary>#30 00:12.867–00:13.133 · 实拍 + 代码/剪辑叠加（文字标注）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_030.jpg" alt="shot_030" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：中景；移动机位（稳定器/手持平移）；侧前方主光 + 补光（标准布光）；主光画面左侧偏前方；光比约 1.5:1（相差 0.5 档）；中等柔度</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 76%，3D 渲染 7%，AI 生成视频 4%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#31 00:13.133–00:13.533 · 实拍 + 代码/剪辑叠加（文字标注、图形贴片）；引入真实素材（实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认））</summary>
+<img class='sb' src="shots/shot_031.jpg" alt="shot_031" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：特写；固定机位（三脚架/支架/放在桌上）；逆光/背景比主体亮；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.1:1（相差 0.2 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 33%，AI 生成视频 30%，3D 渲染 23%（deterministic）</li>
+<li>⚠️ 待确认：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>素材来源：用户真实素材（是不是实拍、自己拍的还是影视片段，都要看图确认）：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.40、用色 88 种、平坦块 0%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#32 00:13.533–00:13.967 · 静态图 + 推拉动效 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_032.jpg" alt="shot_032" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号：And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：静态图 + 推拉动效 80%，AI 生成视频 13%，屏幕录制/截图 2%（deterministic）</li>
+<li>静帧来源：unknown</li>
+<li>素材来源：待确认；待确认是否真实：照片/图片素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整帧按单一刚体变换运动（拟合内点 97%，残差 0.16px，无局部运动）→ 静态图推拉：缩放 +0.5%/s，平移 4px/s</li>
+<li>纹理呈照片/视频特征：噪声 σ=0.48、用色 67 种、平坦块 3%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：静态图推拉：用一张图 + 测得的缩放/平移参数在本地 ffmpeg 精确复刻</li>
+</ul>
+</details>
+<details class="ref"><summary>#33 00:13.967–00:14.433 · 实拍 + 代码/剪辑叠加（文字标注）；引入真实素材（实拍视频素材）</summary>
+<img class='sb' src="shots/shot_033.jpg" alt="shot_033" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：近景；移动机位（稳定器/手持平移）；正面柔光（平光）；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.1:1（相差 0.1 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q失控的土豆</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：光源一致性/物理合理性/质感均符合实拍；工具确定性打分器低置信(&lt;35%)误报AI，看图推翻</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 77%，3D 渲染 5%，影视片段 5%（fused_agent）</li>
+<li>素材来源：用户真实素材：实拍视频素材</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 2.23、逐像素不变比例 10%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#34 00:14.433–00:14.767 · 3D 渲染 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_034.jpg" alt="shot_034" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>构图/光影：中景；偏右；运镜推；主光画面左侧偏前方；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：3D 渲染 33%，实拍 27%，AI 生成视频 25%（deterministic）</li>
+<li>素材来源：制作方渲染</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：3D 渲染：可以用视频模型近似（见复刻方案的生成单元）；需要精确多角度时走 3D 建模 + Blender 渲染</li>
+</ul>
+</details>
+<details class="ref"><summary>#35 00:14.767–00:15.033 · 3D 渲染 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_035.jpg" alt="shot_035" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>构图/光影：近景；偏右；运镜摇/移；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：3D 渲染 37%，实拍 23%，AI 生成视频 21%（deterministic）</li>
+<li>素材来源：制作方渲染</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>经过平台二次转码（Douyin/TikTok），传感器噪声被压没了；但整片和这一镜都是原生 30fps、没有 24fps 源的重复帧，略偏手机实拍（生成模型也能出 30fps，插帧也不留重复帧）</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：3D 渲染：可以用视频模型近似（见复刻方案的生成单元）；需要精确多角度时走 3D 建模 + Blender 渲染</li>
+</ul>
+</details>
+<details class="ref"><summary>#36 00:15.033–00:15.333 · 实拍 + 代码/剪辑叠加（文字标注）；引入真实素材（实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认））</summary>
+<img class='sb' src="shots/shot_036.jpg" alt="shot_036" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>拍法/打光：近景；移动机位（稳定器/手持平移）；夜景/弱光环境光，没有专门补光；主光正面（光从镜头方向来，主体两侧亮度接近）；光比约 1.1:1（相差 0.1 档）；柔光（几乎没有明暗分界）</li>
+<li>文字轨（文字/bottom）：抖音</li>
+<li>文字轨（文字/bottom）：抖音号: And1992zhc</li>
+<li>文字轨（文字/bottom）：Q 失控的土豆</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：实拍 53%，AI 生成视频 20%，3D 渲染 11%（deterministic）</li>
+<li>⚠️ 待确认：实拍还是 AI 待看图确认：还没有看图模型（VLM 或能看图的 agent）看过画面，帧率、噪声和设备信息都能被插帧、转码、手机导出改掉</li>
+<li>素材来源：用户真实素材（是不是实拍、自己拍的还是影视片段，都要看图确认）：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.91、用色 75 种、平坦块 0%</li>
+<li>整片是原生 30fps、实拍类镜头没有 24fps 源的重复帧（100% 时长）：手机直出常见，但生成模型也能出 30fps、插帧也不留重复帧，只算弱证据</li>
+<li>时域噪声 1.89、逐像素不变比例 14%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为实拍：按拍摄方案（景别/机位/打光）重新拍摄；也可以改用 AI 生成；需要用户提供真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（整个画面）</li>
+</ul>
+</details>
+<details class="ref"><summary>#37 00:15.333–00:18.333 · 代码/模板渲染</summary>
+<img class='sb' src="shots/shot_037.jpg" alt="shot_037" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>文字轨（画面内容文字/bottom）：来抖音 发现更多创作者</li>
+<li>文字轨（画面内容文字/bottom）：抖音</li>
+<li>文字轨（画面内容文字/middle）：抖音号: And1992zhc</li>
+<li>文字轨（画面内容文字/middle）：抖音搜索 / 失控的土豆 / Q</li>
+<li>[QwenWork(抽样看图复核17/37) 看图] 全尺寸看图：黑底+圆形头像+抖音号And1992zhc+搜索框(失控的土豆)+来抖音发现更多创作者+抖音字标，静态定格恰好3.00s，判定平台片尾卡(第10例命中，统计剔除)</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：代码/模板渲染 80%，AI 生成视频 9%，屏幕录制/截图 7%（fused_agent）</li>
+<li>素材来源：制作方渲染</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>画面由平滑彩色渐变构成、几乎没有材质纹理（细纹理像素 4%；实拍、AI 和 3D 渲染的布料/皮肤/噪点都会留下纹理）：代码绘制的矢量/渐变图形</li>
+<li>纹理呈渲染特征：平坦色块 76%、95% 像素仅用 8 种颜色、横竖直边 30%</li>
+<li>平坦底色上有大量细小高频细节（小字号文字/界面），像截图或文档画面</li>
+<li>背景 99% 像素逐帧完全不变、只有局部元素在动：2D 合成/代码动效特征</li>
+<li>重复帧呈 24→30 规律（16%，周期 6）：原始素材为 24/25fps 后转码，常见于 AI 生成视频、3D/动画渲染或电影素材</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：代码渲染：让编程能力强的模型（如 Claude Opus 5.5 及以上、Gemini 4 系列）按节奏表、关键帧和版式写代码重建，可以参考 HyperFrames、Remotion 这类 HTML 视频框架；100% 可控，不需要视频模型</li>
+</ul>
+</details>
+<h3>元数据线索</h3>
+<ul>
+<li>编码器：<code>Lavf58.76.100</code></li>
+<li>platform：Douyin/TikTok</li>
+</ul>
+<h3>说明</h3>
+<ul>
+<li>确定性取证对「是否在动、是否整图推拉、是否渲染纹理、是否 24→30 帧率转换」很可靠；对实拍 / AI / 3D 的区分要靠看图（看图模型或 AI 助手复核），最好再自己对照截图看一眼。</li>
+<li>元数据经平台转码常被清除，缺失不代表没有。</li>
+<li>完整数据在 <code>breakdown.json</code>；给模型读的拆片包从 <code>VIDEO.md</code> 开始。</li>
+</ul>
+</section>
+<footer class='credit'><span><b>REA-VIDEO</b> · 视频逆向拆解报告</span><a href='https://github.com/JuneYaooo/rea-video'>github.com/JuneYaooo/rea-video</a></footer></main></div></body></html>
