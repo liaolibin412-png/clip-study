@@ -1,0 +1,923 @@
+{
+  "by": "研数(全量看图 16/16：storyboard + 原尺寸 4x4 首帧拼图 + 讲解段关键帧细节拼图；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-0.50",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "剪映时间线局部放大特写 + 白色鼠标指针，开场快切钩子；离线判 cg_3d 0.56 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "0.50-0.63",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "剪映时间线轨道特写 + 鼠标指针操作；0.133s 极短镜；离线判 cg_3d 0.55 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "0.63-1.00",
+      "label_probs": {
+        "screen_capture": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "剪映预览窗内汽车视频片段（Right Back 字样）+ 白色鼠标指针，仍属屏幕录制画面；离线判 cg_3d 0.60 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "1.00-1.17",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "剪映时间线黄色分割线 + 鼠标指针拖动特写；离线判 code_render 0.69 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "1.17-1.63",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "剪映时间线斜向轨道与鼠标指针特写；离线判 cg_3d 0.38 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "1.63-1.97",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "剪映时间线蓝线/白线 + 鼠标指针特写；离线判 code_render 0.50 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "1.97-8.77",
+      "label_probs": {
+        "code_render": 0.85,
+        "live_action": 0.15
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "黑底大字标题「递增式剪辑」+ 底部汽车实拍缩略条与 5 镜实拍拼贴；旁白解释定义；内嵌实拍演示素材"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "8.77-9.30",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "剪映时间线全览，出现「举个例子」字幕，切入实操演示；离线判 code_render 0.56 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "9.30-17.67",
+      "label_probs": {
+        "screen_capture": 0.85,
+        "code_render": 0.15
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "剪映时间线实操讲解：红色「递增」箭头 + 大数字 7F/13F/18F/21F 逐个弹出 +「收尾处理（放缓节奏）」+「画面的冲击力一下就出来了」；叠加文字为后期合成"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "17.67-24.87",
+      "label_probs": {
+        "screen_capture": 0.85,
+        "code_render": 0.15
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "剪映时间线红框高亮最后一镜「收尾处理」+ 7F 13F 18F 21F；红色「递增」箭头；离线判 code_render 0.91 为屏录+文字合成失误"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "24.87-25.10",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍保时捷正面行驶（0.233s=7F），雨林赛道真实光影与运动模糊；对应教程第 1 镜 7F；离线判 ai_video 0.33 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "25.10-25.53",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍保时捷尾部行驶（0.433s=13F），真实路面/护栏/运动模糊；对应教程第 2 镜 13F；离线判 cg_3d 0.46 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "25.53-26.13",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍保时捷方向盘与仪表盘（0.600s=18F），真实仪表反光与手部/车内透视；对应教程第 3 镜 18F；离线判 code_render 0.55 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "26.13-26.83",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍白色跑车赛道行驶（0.700s=21F），真实路肩红白纹与森林背景；对应教程第 4 镜 21F；离线判 ai_video 0.31 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "26.83-29.13",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍山路弯道俯瞰长镜（2.300s=69F，收尾放缓），真实林线、弯道透视与光影连续；离线判 ai_video 0.60 误判"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "29.13-32.13",
+      "label_probs": {
+        "code_render": 0.95,
+        "live_action": 0.05
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "抖音关注卡（头像 + 搜索框 + 采抖 发现更多创作者）；判 code_render 正确"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "",
+      "gear_guess": ""
+    },
+    "lighting": {
+      "lighting_overall": ""
+    },
+    "grade": {
+      "grade_overall": ""
+    },
+    "editing": {
+      "editing": "递增式剪辑：5 镜按 7F→13F→18F→21F→收尾长镜(69F)依次拉长，前快后慢制造反差"
+    },
+    "format": {
+      "format": ""
+    }
+  },
+  "story": {
+    "summary": "@剪辑甜柚酱《视频节奏总是平？试试递增式剪辑》教程：先讲定义（镜头时长依次拉长），再在剪映时间线逐镜演示 7F/13F/18F/21F + 收尾放缓，最后放成片效果。",
+    "hook": "0–2s 六镜剪映界面快切 +「今天我们学习的是递增式剪辑」字幕",
+    "highlights": [
+      "7F→13F→18F→21F→69F 的帧数递增实测与教程口述完全吻合",
+      "最后一镜放缓形成快慢反差，字幕点明「和前面的快节奏形成强烈反差」"
+    ]
+  },
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_007",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_017",
+        "kind": ""
+      },
+      {
+        "id": "text_019",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_024",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_031",
+        "kind": ""
+      },
+      {
+        "id": "text_033",
+        "kind": ""
+      },
+      {
+        "id": "text_035",
+        "kind": ""
+      },
+      {
+        "id": "text_036",
+        "kind": ""
+      },
+      {
+        "id": "text_037",
+        "kind": ""
+      },
+      {
+        "id": "text_038",
+        "kind": ""
+      },
+      {
+        "id": "text_039",
+        "kind": ""
+      },
+      {
+        "id": "text_040",
+        "kind": ""
+      },
+      {
+        "id": "text_041",
+        "kind": ""
+      },
+      {
+        "id": "text_042",
+        "kind": ""
+      },
+      {
+        "id": "text_043",
+        "kind": ""
+      },
+      {
+        "id": "text_044",
+        "kind": ""
+      },
+      {
+        "id": "text_045",
+        "kind": ""
+      },
+      {
+        "id": "text_046",
+        "kind": ""
+      },
+      {
+        "id": "text_047",
+        "kind": ""
+      },
+      {
+        "id": "text_048",
+        "kind": ""
+      },
+      {
+        "id": "text_049",
+        "kind": ""
+      },
+      {
+        "id": "text_050",
+        "kind": ""
+      },
+      {
+        "id": "text_051",
+        "kind": ""
+      },
+      {
+        "id": "text_052",
+        "kind": ""
+      },
+      {
+        "id": "text_053",
+        "kind": ""
+      },
+      {
+        "id": "text_054",
+        "kind": ""
+      },
+      {
+        "id": "text_055",
+        "kind": ""
+      },
+      {
+        "id": "text_056",
+        "kind": ""
+      },
+      {
+        "id": "text_057",
+        "kind": ""
+      },
+      {
+        "id": "text_060",
+        "kind": ""
+      },
+      {
+        "id": "text_061",
+        "kind": ""
+      },
+      {
+        "id": "text_062",
+        "kind": ""
+      },
+      {
+        "id": "text_063",
+        "kind": ""
+      },
+      {
+        "id": "text_064",
+        "kind": ""
+      },
+      {
+        "id": "text_065",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "case_id": "2026-12-25_progressive-editing",
+  "title": "剪辑甜柚酱《视频节奏总是平？试试递增式剪辑》",
+  "source": "<WORKSPACE>/douyin_7720268704700779810.mp4",
+  "status": "完整拆解+全量看图16/16并入(apply-review改判12，2个分歧未改判)",
+  "archived_from": "<WORKSPACE>/out_progressive-editing",
+  "source_meta": {
+    "filename": "douyin_7720268704700779810.mp4",
+    "sha256_head": "f1c2fd186d503b93a64583ff5fcc1fbb4e3c7b18dc8de4e34aa157d327c7a4d4",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 32.133,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 53% + 屏幕录制/截图 34% + AI 生成视频 7% + 实拍 6%；叠加层：花字、文字标注、字幕（代码/剪辑软件合成）；用到真实素材：录屏素材（10.9s）、实拍视频素材（2.0s）；声音：人声 + BGM 172.3BPM（待确认，倾向现成曲库配乐） + 可能的音效 10 处（信号候选，待确认）；剪辑包装：字幕 14 句、花字 2 处、文字标注 21 处、可能有 2 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.739,
+  "reviewed_by_human": "研数(全量看图16/16：storyboard+原尺寸4x4首帧拼图+讲解段细节拼图)",
+  "shots": {
+    "count": 16,
+    "avg_duration_s": 2.008,
+    "median_duration_s": 0.516,
+    "min_duration_s": 0.133,
+    "max_duration_s": 8.367,
+    "transitions": {
+      "start": 1,
+      "cut": 13,
+      "dissolve": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 172.3,
+    "tempo_alternatives": [
+      86.1,
+      344.5
+    ],
+    "rms_dbfs": -15.2,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.081,
+    "cuts_on_onset_ratio": 0.667,
+    "cuts_on_onset_chance": 0.95,
+    "cuts_on_beat_ratio": 0.2,
+    "cuts_on_beat_chance": 0.287,
+    "beat_synced_edit": false,
+    "sfx_count": 3
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 14 句（底部，最多 2 行）：白字、字高 5.8%；入场：直接出现×13",
+      "花字 2 处（倾斜、多色/渐变、字号大、弹出入场）：「OTNESPORT」、「抖音」",
+      "文字标注 21 处：「4」、「2.3」、「2.1 har」、「Bot」、「2131」、「Nürburgring」等",
+      "可能的音效卡点（信号候选，待确认）：切镜 2 处、字幕出现 1 处、文字标注出现 1 处"
+    ],
+    "counts": {
+      "text": {
+        "label": 41,
+        "subtitle": 14,
+        "huazi": 5,
+        "scene": 4,
+        "title": 1
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 14,
+    "subtitle_mean_chars": 8.6,
+    "subtitle_median_chars": 7.0,
+    "subtitle_max_chars": 23,
+    "sfx_anchored_count": 7,
+    "audio_sfx_event_count": 3
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
