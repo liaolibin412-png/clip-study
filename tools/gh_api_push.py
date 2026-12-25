@@ -127,11 +127,15 @@ def main():
 
     entries = []
     for rel in changed:
-        fp = ROOT / rel
-        if not fp.is_file():
+        # 必须上传 HEAD 里已归一化的 blob，而不是工作区原始字节：
+        # 读盘会把 CRLF 原样推上去，绕开 git 的换行归一化，
+        # 导致远端 blob sha 与本地提交永远不一致（表现为大量假差异）。
+        data = subprocess.run([_git_exe(), "cat-file", "blob", "HEAD:" + rel],
+                              cwd=ROOT, capture_output=True).stdout
+        if not data and (ROOT / rel).stat().st_size > 0:
             continue
         blob = api("POST", f"/repos/{OWNER}/{REPO}/git/blobs",
-                   {"content": base64.b64encode(fp.read_bytes()).decode("ascii"),
+                   {"content": base64.b64encode(data).decode("ascii"),
                     "encoding": "base64"}, TOKEN)
         entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": blob["sha"]})
     if not entries:
