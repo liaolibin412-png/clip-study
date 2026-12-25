@@ -1,0 +1,82 @@
+{
+  "case_id": "2026-12-25_simple-edit-tutorial",
+  "title": "@木木大XX 剪辑不用太复杂教程",
+  "source": "<WORKSPACE>/douyin_7719760750805290280.mp4",
+  "status": "拆解完成+抽样看图4/79并入(教程类)",
+  "archived_from": "<WORKSPACE>/out_simple_edit_tut",
+  "source_meta": {
+    "filename": "douyin_7719760750805290280.mp4",
+    "sha256_head": "1b78d7e6c3a57dc3712638a1d0b1725ff1e9fa1e71ffbb5a440cd4c2f303290d",
+    "width": 960,
+    "height": 720,
+    "fps": 29.97,
+    "duration": 308.008,
+    "aspect_ratio": "4:3",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 79% + 代码/模板渲染 12% + 3D 渲染 7% + 静态图 + 推拉动效 3%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（215.9s）；声音：人声 + 可能的音效 141 处（信号候选，待确认）；剪辑包装：字幕 191 句、花字 4 处、文字标注 42 处、贴纸/动图 14 处、可能有 51 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.45,
+  "reviewed_by_human": "QwenWork抽样看图(口播+风景+电影片段确认)",
+  "shots": {
+    "count": 79,
+    "avg_duration_s": 3.899,
+    "median_duration_s": 2.102,
+    "min_duration_s": 0.234,
+    "max_duration_s": 19.786,
+    "transitions": {
+      "start": 1,
+      "cut": 67,
+      "dissolve": 3,
+      "wipe": 3,
+      "jump": 5
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -15.6,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.033,
+    "cuts_on_onset_ratio": 0.846,
+    "cuts_on_onset_chance": 0.896,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": 110
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 191 句（底部，最多 2 行）：白字、字高 5.8%；入场：直接出现×81、淡入×8、滑入×8、逐字出现×5、缩放弹出×3；说到关键词时变色",
+      "花字 4 处（字号大、倾斜、红色字、多色/渐变、黄色字）：「Qu」、「强调重点」、「前方高能预警！！！ A胆小慎」、「反」",
+      "文字标注 42 处：「抖音」、「Q 木木大xx」、「抖音号: mumudaxx」、「张力」、「ETE」、「剪裁」等",
+      "贴纸/动图 动态贴纸/GIF 3 处、静态贴纸/图片 11 处",
+      "可能的音效卡点（信号候选，待确认）：字幕出现 29 处、切镜 13 处、文字标注出现 12 处、贴纸出现 8 处、花字出现 2 处",
+      "按台词定位 16 处（换文案时跟着这句话走，不按原秒数放）：文字标注「快一点」 → 「那还可以让它快一点」说完后 0.7s，对上「快一点」、文字标注「镜头运动的相似性」 → 「就是镜头运动的相似性」开始后 0.0s，对上「镜头运动的相似性」、文字标注「制造情绪」 → 「好的故事都是不断的制造情绪」开始后 1.2s，对上「制造情绪」等",
+      "常驻图层 7 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：动态贴纸/GIF 38.8–46.0s、文字标注「简单剪辑04:58:08」 96.3–100.3s、文字标注「品品」 100.4–103.2s、动态贴纸/GIF 103.2–112.8s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 91,
+        "subtitle": 191,
+        "scene": 118,
+        "huazi": 7,
+        "title": 1,
+        "counter": 2
+      },
+      "stickers": 14
+    },
+    "subtitle_cues": 191,
+    "subtitle_mean_chars": 9.9,
+    "subtitle_median_chars": 9,
+    "subtitle_max_chars": 21,
+    "sfx_anchored_count": 31,
+    "audio_sfx_event_count": 110
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

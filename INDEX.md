@@ -23,6 +23,7 @@
 | [`2026-12-25_breakout-3d`](cases/2026-12-25_breakout-3d/notes.md) · @琉年教剪辑 人物如何冲出画面（裸眼3D教程） | 46.9s · 720×1280 | 10 | 4.69s | 25 句，均 12.7 字 | None | False | 研数(全量看图10/10：storyboard+原尺寸多帧拼图；apply-review已并入) |
 | [`2026-12-25_vlog-kadian-tutorial`](cases/2026-12-25_vlog-kadian-tutorial/notes.md) · @帧帧爱剪辑 剪映vlog卡点教程 | 278.667s · 1280×720 | 58 | 4.805s | 79 句，均 9.0 字 | 120.2 | False | QwenWork抽样看图(屏幕录制UI确认) |
 | [`2026-12-25_music-ending`](cases/2026-12-25_music-ending/notes.md) · @北京映美剪辑实战学院 万能音乐收尾技巧（四个声音设计方法） | 289.8s · 1280×720 | 30 | 9.66s | 66 句，均 10.9 字 | 139.7 | False | 研数(抽样看图11/30：storyboard+原尺寸多帧拼图；未全量并入) |
+| [`2026-12-25_simple-edit-tutorial`](cases/2026-12-25_simple-edit-tutorial/notes.md) · @木木大XX 剪辑不用太复杂教程 | 308.008s · 960×720 | 79 | 3.899s | 191 句，均 9.9 字 | None | False | QwenWork抽样看图(口播+风景+电影片段确认) |
 
 ## 未完成 / 待补跑
 
