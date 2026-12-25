@@ -88,4 +88,5 @@ python clip-study/tools/auto_learn.py \
 
 > **预警信号（2026-12-26 补）**：两次独立观测（`2026-12-25_annual-bgm` 末镜 22.08–25.08、`2026-12-25_three-openings` 末镜 96.10–99.10）**四次观测末镜均 ≈ exactly 3.00s**。
 > 故：**末镜时长恰好 ≈ 3.00s 时优先怀疑平台片尾卡**，看图确认后剔除再统计。
-> 验证进度：已连续 **4 例命中且 0 误报**（annual-bgm 3.00 / three-openings 3.00 / jianghu-mashup 2.95 / apple-watch-ad 3.00），四例均经看图逐字确认为平台卡。
+> 验证进度：已连续 **4 例命中且 0 误报**（annual-bgm 3.00 / three-openings 3.00 / jianghu-mashup 2.95 / apple-watch-ad 3.00），前四例均经看图逐字确认为平台卡。
+> 最新进度（2026-12-26）：已累计 **6 次触发**，其中 **5/5 经看图确认为平台卡、0 误报**（新增 updream-tvc-skill 2.95s 已确认）；第 6 次（acepro3-hk 3.003s）**看图待补**（多模态网关连续 HTTP 429），暂不计入已验证。

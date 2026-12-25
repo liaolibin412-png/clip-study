@@ -1,0 +1,110 @@
+{
+  "case_id": "2026-12-25_updream-tvc-skill",
+  "title": "Sharkie AIGC《我做了一个AI汽车TVC的Skill》+updream三项编辑",
+  "source": "https://v.douyin.com/VKGVyy9Q0_M/",
+  "status": "待看图复核",
+  "archived_from": "<WORKSPACE>/out_updream-tvc-skill",
+  "source_meta": {
+    "filename": "douyin_7716488672724538747.mp4",
+    "sha256_head": "5e2cd33eb29b06033ab67052c058b481fbd749a674a8eb7d96f777c970e54714",
+    "width": 1280,
+    "height": 720,
+    "fps": 57.54,
+    "duration": 36.183,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：AI 生成视频 82% + 代码/模板渲染 10% + 静态图 + 推拉动效 8%（其中 69% 时长实拍还是 AI 待确认：平台转码抹掉了噪声证据，需开 VLM 或让 agent 看图复核）；叠加层：动态贴纸/GIF、图形贴片（代码/剪辑软件合成）；声音：BGM 123.0BPM（待确认，倾向现成曲库配乐） + 可能的音效 13 处（信号候选，待确认）；剪辑包装：贴纸/动图 4 处、可能有 3 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.505,
+  "reviewed_by_human": "QwenWork",
+  "shots": {
+    "count": 38,
+    "avg_duration_s": 0.952,
+    "median_duration_s": 0.817,
+    "min_duration_s": 0.267,
+    "max_duration_s": 3.033,
+    "transitions": {
+      "start": 1,
+      "cut": 32,
+      "flash": 3,
+      "zoom": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 123.0,
+    "tempo_alternatives": [
+      61.5,
+      246.1
+    ],
+    "rms_dbfs": -14.2,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.071,
+    "cuts_on_onset_ratio": 0.784,
+    "cuts_on_onset_chance": 0.958,
+    "cuts_on_beat_ratio": 0.081,
+    "cuts_on_beat_chance": 0.108,
+    "beat_synced_edit": false,
+    "sfx_count": 10
+  },
+  "packaging": {
+    "summary_zh": [
+      "贴纸/动图 动态贴纸/GIF 4 处",
+      "可能的音效卡点（信号候选，待确认）：切镜 4 处、贴纸出现 3 处",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：动态贴纸/GIF 28.6–30.6s、动态贴纸/GIF 29.3–31.5s"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 4
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 3,
+    "audio_sfx_event_count": 10
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  },
+  "verdict_verified": false,
+  "verdict_caveat": "confidence 未逐帧看图；素材归类不引用。时间轴/BPM 可用",
+  "content_verification_gap": {
+    "issue": "宣称演示 updream 局部调色/光影重构/元素替换三功能，但分镜中除末镜平台卡外无任何软件界面录屏",
+    "no_before_after": "未识别到明确的同镜头前后对比画面；看图模型答『有对比』依据是背景色突变推测，不采信",
+    "implication": "三个编辑功能与Skill拆分思路均来自视频文案(用户粘贴文字)，非画面实证 -> 属产品主张，不作可复算技术证据",
+    "still_useful": "『改局部不必从头重来』方向对 autoclip 有价值(现改一版需整条重渲)，与 blend=multiply、常驻图层分离同向"
+  },
+  "endcard_check": {
+    "last_shot": "33.23-36.18 = 2.950s",
+    "is_platform_card": true,
+    "verbatim": [
+      "抖音号: Sharkie",
+      "抖音搜索",
+      "Sharkie | AIGC",
+      "来抖音 发现更多创作者"
+    ]
+  },
+  "t48_data": {
+    "segments_s": {
+      "1-9": 0.726,
+      "10-18": 0.726,
+      "19-27": 1.131,
+      "28-37": 0.998
+    },
+    "head_over_tail": 0.73,
+    "monotonic": false,
+    "verdict": "反例"
+  },
+  "beat_grid": {
+    "bpm": 123.0,
+    "beat_s": 0.488,
+    "cuts_quarter": 1.0,
+    "cuts_half": 0.72,
+    "cuts_whole": 0.28,
+    "shot_len_on_grid": 0.59,
+    "hard_cut_ratio": 0.84
+  }
+}
