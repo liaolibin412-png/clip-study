@@ -1,0 +1,84 @@
+{
+  "case_id": "2026-12-25_chongqing-monorail",
+  "title": "@白鲸语蓝《镜头美学｜你也来重庆拍轻轨了吗？》",
+  "source": "<WORKSPACE>/douyin_7691303254461926699.mp4",
+  "status": "完整拆解+全量看图复核33/33(apply-review已并入)",
+  "archived_from": "<WORKSPACE>/out_chongqing-monorail",
+  "source_meta": {
+    "filename": "douyin_7691303254461926699.mp4",
+    "sha256_head": "650fd88eb91c5804005707d17350d759196fcf5c14902365da04cb95fe24ba0e",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 298.48,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 61% + 代码/模板渲染 26% + AI 生成视频 13%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（181.9s）；声音：人声 + BGM 139.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 55 处（信号候选，待确认）；剪辑包装：字幕 138 句、花字 6 处、文字标注 103 处、贴纸/动图 4 处、可能有 36 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.777,
+  "reviewed_by_human": "研数：全量33/33(storyboard+原尺寸3列分组拼图1组+原尺寸2列放大拼图2组)",
+  "shots": {
+    "count": 33,
+    "avg_duration_s": 9.045,
+    "median_duration_s": 6.04,
+    "min_duration_s": 1.44,
+    "max_duration_s": 52.52,
+    "transitions": {
+      "start": 1,
+      "cut": 25,
+      "dissolve": 2,
+      "jump": 3,
+      "blur": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 139.7,
+    "tempo_alternatives": [
+      69.8,
+      279.3
+    ],
+    "rms_dbfs": -19.3,
+    "peak_dbfs": -0.3,
+    "silence_ratio": 0.018,
+    "cuts_on_onset_ratio": 0.844,
+    "cuts_on_onset_chance": 0.912,
+    "cuts_on_beat_ratio": 0.125,
+    "cuts_on_beat_chance": 0.17,
+    "beat_synced_edit": false,
+    "sfx_count": 21
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 138 句（中部/底部/顶部，最多 2 行）：黑字、字高 5.6%；入场：直接出现×74、淡入×9、缩放弹出×6、逐字出现×4、滑入×4；说到关键词时变色",
+      "花字 6 处（黄色字、多色/渐变、弹出入场、字号大、倾斜、粗描边）：「子石」、「e」、「Exit」、「7」、「乘车」、「小心驾驶」",
+      "文字标注 103 处（其中 1 个跟着物体移动）：「抖音」、「LONhERX/UAIN」、「LONEBX/IKAIN」、「抖音」、「卫7」、「换乘」等",
+      "另有 1 处疑似贴纸（画面里一块突然变了，可能只是画面内容），需要看图确认",
+      "贴纸/动图 动态贴纸/GIF 2 处、静态贴纸/图片 2 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 20 处、字幕出现 15 处、贴纸出现 1 处",
+      "按台词定位 7 处（换文案时跟着这句话走，不按原秒数放）：文字标注「视平线」 → 「两个镜头一个低机位视平线在胸部以下」开始后 1.5s，对上「视平线」、文字标注「视平线」 → 「一个视平线高过头部」开始后 2.0s，对上「视平线」、文字标注「框架构图」 → 「二分构图」说完后 1.0s，对上「构图」等",
+      "常驻图层 8 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 7.5–295.5s（2 段）、文字标注「大坪大」 155.9–160.7s、文字标注「出口」 155.9–160.7s、动态贴纸/GIF 173.4–200.2s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 131,
+        "subtitle": 138,
+        "scene": 33,
+        "huazi": 7
+      },
+      "stickers": 7
+    },
+    "subtitle_cues": 138,
+    "subtitle_mean_chars": 10.5,
+    "subtitle_median_chars": 9.0,
+    "subtitle_max_chars": 51,
+    "sfx_anchored_count": 34,
+    "audio_sfx_event_count": 21
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
