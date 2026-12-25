@@ -1,0 +1,82 @@
+{
+  "case_id": "2026-12-25_music-ending",
+  "title": "@北京映美剪辑实战学院 万能音乐收尾技巧（四个声音设计方法）",
+  "source": "<WORKSPACE>/douyin_7696100074643787023.mp4",
+  "status": "完整拆解+抽样看图11/30",
+  "archived_from": "<WORKSPACE>/out_music-ending",
+  "source_meta": {
+    "filename": "douyin_7696100074643787023.mp4",
+    "sha256_head": "fc82454be10a9c917c70177cfe56542148430c762f1d2403a213d7e299a49149",
+    "width": 1280,
+    "height": 720,
+    "fps": 49.8,
+    "duration": 289.8,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 84% + AI 生成视频 11% + 3D 渲染 3% + 实拍 1% + 静态图 + 推拉动效 0%；叠加层：文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（2.1s）、实拍视频素材（1.9s）、真实照片（0.7s）；声音：人声 + BGM 139.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 91 处（信号候选，待确认）；剪辑包装：字幕 66 句、文字标注 16 处、可能有 18 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.629,
+  "reviewed_by_human": "研数(抽样看图11/30：storyboard+原尺寸多帧拼图；未全量并入)",
+  "shots": {
+    "count": 30,
+    "avg_duration_s": 9.66,
+    "median_duration_s": 5.77,
+    "min_duration_s": 0.72,
+    "max_duration_s": 40.26,
+    "transitions": {
+      "start": 1,
+      "cut": 20,
+      "wipe": 3,
+      "slide": 6
+    }
+  },
+  "audio": {
+    "tempo_bpm": 139.7,
+    "tempo_alternatives": [
+      69.8,
+      279.3
+    ],
+    "rms_dbfs": -16.0,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.055,
+    "cuts_on_onset_ratio": 0.828,
+    "cuts_on_onset_chance": 0.917,
+    "cuts_on_beat_ratio": 0.103,
+    "cuts_on_beat_chance": 0.13,
+    "beat_synced_edit": false,
+    "sfx_count": 45
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 66 句（中部/底部/顶部，最多 2 行）：白字、字高 5.2%；入场：直接出现×43、缩放弹出×3、淡入×2、滑入×2、逐字出现×2；说到关键词时变色",
+      "文字标注 16 处：「抖音」、「ORACLE」、「ORACLE」、「sound of natur」、「2.音乐&机械音效.」、「3.混响效果」等",
+      "数字计数 1 处：「12:09」",
+      "可能的音效卡点（信号候选，待确认）：字幕出现 10 处、文字标注出现 8 处、切镜 8 处",
+      "常驻图层 1 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–5.2s"
+    ],
+    "counts": {
+      "text": {
+        "label": 222,
+        "subtitle": 66,
+        "counter": 16,
+        "scene": 367,
+        "huazi": 2,
+        "title": 1
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 66,
+    "subtitle_mean_chars": 10.9,
+    "subtitle_median_chars": 11.0,
+    "subtitle_max_chars": 31,
+    "sfx_anchored_count": 46,
+    "audio_sfx_event_count": 45
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
