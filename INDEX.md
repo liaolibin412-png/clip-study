@@ -17,6 +17,7 @@
 | [`2026-12-25_vlog-beat-tutorial`](cases/2026-12-25_vlog-beat-tutorial/notes.md) · @帧帧爱剪辑 今天学习vlog卡点效果（剪映实操教程） | 278.667s · 1280×720 | 58 | 4.805s | 79 句，均 9.0 字 | 120.2 | False | 研数(抽样看图8/58：storyboard+原尺寸帧；未全量并入) |
 | [`2026-12-25_hulunbuir-leba`](cases/2026-12-25_hulunbuir-leba/notes.md) · @长安范儿 呼伦贝尔列巴飘香 | 191.391s · 1280×720 | 116 | 1.65s | 49 句，均 11.3 字 | 101.3 | False | QwenWork抽样看图(原尺寸帧全实拍确认) |
 | [`2026-12-25_2026-grand-exit`](cases/2026-12-25_2026-grand-exit/notes.md) · @Paulowade.晓书 四面八方皆是前方，我的2026即将迎来盛大退场（旅拍器材快剪） | 37.12s · 1280×720 | 38 | 0.977s | 33 句，均 9.9 字 | 132.5 | False | 研数(抽样看图13/38：storyboard+原尺寸多帧拼图；未全量并入) |
+| [`2026-12-25_ai-edit-fata`](cases/2026-12-25_ai-edit-fata/notes.md) · @Vikki的无限进化 AI剪辑大法合集 | 97.7s · 1280×720 | 47 | 2.079s | 78 句，均 10.1 字 | 127.6 | False | QwenWork抽样看图(真人出镜+界面演示确认) |
 
 ## 未完成 / 待补跑
 
