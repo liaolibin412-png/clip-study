@@ -1,0 +1,73 @@
+{
+  "case_id": "2026-12-25_go4x4-slow-pace-analysis",
+  "title": "@明禄 GO4X4慢节奏为何不拖沓拉片分析",
+  "source": "<WORKSPACE>/douyin_7697222092542070079.mp4",
+  "status": "拆解完成(--no-ocr)+抽样看图并入(拉片分析类)",
+  "archived_from": "<WORKSPACE>/out_go4x4_slow_analysis",
+  "source_meta": {
+    "filename": "douyin_7697222092542070079.mp4",
+    "sha256_head": "d98442ac29b4baaa1c5756f9e63f5a74f59e318597ad0a75aebc1a3f50673e2f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 408.333,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 79% + 代码/模板渲染 19% + 3D 渲染 2%；叠加层：动态贴纸/GIF、图形贴片、静态贴纸（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（20.3s）；声音：人声 + 可能的音效 98 处（信号候选，待确认）；剪辑包装：贴纸/动图 5 处、可能有 7 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.501,
+  "reviewed_by_human": "QwenWork抽样看图(笔记+原片分类确认)",
+  "shots": {
+    "count": 100,
+    "avg_duration_s": 4.083,
+    "median_duration_s": 3.216,
+    "min_duration_s": 0.333,
+    "max_duration_s": 21.6,
+    "transitions": {
+      "start": 1,
+      "dissolve": 9,
+      "jump": 38,
+      "cut": 41,
+      "flash": 5,
+      "blur": 6
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -25.6,
+    "peak_dbfs": -0.2,
+    "silence_ratio": 0.006,
+    "cuts_on_onset_ratio": 0.768,
+    "cuts_on_onset_chance": 0.86,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": 86
+  },
+  "packaging": {
+    "summary_zh": [
+      "另有 2 处疑似贴纸（画面里一块突然变了，可能只是画面内容），需要看图确认",
+      "贴纸/动图 静态贴纸/图片 2 处、动态贴纸/GIF 3 处",
+      "可能的音效卡点（信号候选，待确认）：贴纸出现 7 处、切镜 4 处",
+      "常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：动态贴纸/GIF 61.7–70.1s、动态贴纸/GIF 100.0–109.8s、静态贴纸/图片 209.8–217.8s、动态贴纸/GIF 273.4–284.7s"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 22
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 12,
+    "audio_sfx_event_count": 86
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
