@@ -24,6 +24,7 @@
 | [`2026-12-25_vlog-kadian-tutorial`](cases/2026-12-25_vlog-kadian-tutorial/notes.md) · @帧帧爱剪辑 剪映vlog卡点教程 | 278.667s · 1280×720 | 58 | 4.805s | 79 句，均 9.0 字 | 120.2 | False | QwenWork抽样看图(屏幕录制UI确认) |
 | [`2026-12-25_music-ending`](cases/2026-12-25_music-ending/notes.md) · @北京映美剪辑实战学院 万能音乐收尾技巧（四个声音设计方法） | 289.8s · 1280×720 | 30 | 9.66s | 66 句，均 10.9 字 | 139.7 | False | 研数(抽样看图11/30：storyboard+原尺寸多帧拼图；未全量并入) |
 | [`2026-12-25_simple-edit-tutorial`](cases/2026-12-25_simple-edit-tutorial/notes.md) · @木木大XX 剪辑不用太复杂教程 | 308.008s · 960×720 | 79 | 3.899s | 191 句，均 9.9 字 | None | False | QwenWork抽样看图(口播+风景+电影片段确认) |
+| [`2026-12-25_breathing-room`](cases/2026-12-25_breathing-room/notes.md) · @小柒教剪辑 什么是剪辑中的呼吸感？ | 35.133s · 1280×720 | 25 | 1.405s | 14 句，均 8.7 字 | 97.5 | False | 研数(全量看图25/25：storyboard+原尺寸多帧拼图；apply-review已并入但改判0个) |
 
 ## 未完成 / 待补跑
 

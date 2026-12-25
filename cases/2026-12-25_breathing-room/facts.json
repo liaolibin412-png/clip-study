@@ -1,0 +1,84 @@
+{
+  "case_id": "2026-12-25_breathing-room",
+  "title": "@小柒教剪辑 什么是剪辑中的呼吸感？",
+  "source": "<WORKSPACE>/douyin_7707264410573720858.mp4",
+  "status": "完整拆解+全量看图25/25",
+  "archived_from": "<WORKSPACE>/out_breathing-room",
+  "source_meta": {
+    "filename": "douyin_7707264410573720858.mp4",
+    "sha256_head": "dc600d9bf33f761e4a972c749e06f7da9b3c707b9b5f69ae6a7824b86923482b",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 35.133,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 49% + 实拍 38% + 静态图 + 推拉动效 10% + AI 生成视频 3%；叠加层：动态贴纸/GIF、花字、文字标注、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（13.3s）；声音：人声 + BGM 97.5BPM（待确认，倾向现成曲库配乐） + 可能的音效 10 处（信号候选，待确认）；剪辑包装：字幕 14 句、花字 1 处、文字标注 7 处、贴纸/动图 1 处、可能有 3 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.825,
+  "reviewed_by_human": "研数(全量看图25/25：storyboard+原尺寸多帧拼图；apply-review已并入但改判0个)",
+  "shots": {
+    "count": 25,
+    "avg_duration_s": 1.405,
+    "median_duration_s": 0.767,
+    "min_duration_s": 0.167,
+    "max_duration_s": 6.3,
+    "transitions": {
+      "start": 1,
+      "cut": 19,
+      "glitch": 1,
+      "flash": 2,
+      "blur": 1,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 97.5,
+    "tempo_alternatives": [
+      48.8,
+      195.0
+    ],
+    "rms_dbfs": -15.4,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.102,
+    "cuts_on_onset_ratio": 0.75,
+    "cuts_on_onset_chance": 0.901,
+    "cuts_on_beat_ratio": 0.042,
+    "cuts_on_beat_chance": 0.068,
+    "beat_synced_edit": false,
+    "sfx_count": 4
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 14 句（底部，最多 2 行）：白字、黑描边、字高 6.4%；入场：直接出现×11、滑入×1",
+      "花字 1 处（字号大、多色/渐变）：「Q小柒教剪辑」",
+      "文字标注 7 处（其中 1 个跟着物体移动）：「抖音」、「抖音号: 607472458」、「Q小柒教剪辑」、「抖音号：6074724589」、「Q小柒教剪辑」、「S:GT3992」等",
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "可能的音效卡点（信号候选，待确认）：字幕出现 2 处、切镜 1 处、文字标注出现 1 处",
+      "按台词定位 2 处（换文案时跟着这句话走，不按原秒数放）：文字标注「Q小柒教剪辑」 → 「抖音号: 60747245893 Q」开始后 2.0s，对上「q小柒教剪辑」、花字「Q小柒教剪辑」 → 「就是在视频节奏里」开始后 0.5s",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–5.0s、文字标注「抖音号: 607472458」 0.0–28.6s（2 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 19,
+        "subtitle": 14,
+        "huazi": 2,
+        "scene": 1
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 14,
+    "subtitle_mean_chars": 8.7,
+    "subtitle_median_chars": 7.0,
+    "subtitle_max_chars": 23,
+    "sfx_anchored_count": 6,
+    "audio_sfx_event_count": 4
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

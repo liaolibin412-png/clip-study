@@ -1,0 +1,1241 @@
+{
+  "by": "研数(全量看图25/25：storyboard+原尺寸多帧拼图001-025)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-0.33",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍夜间车内挡风玻璃与车灯虚化，运动模糊连续，离线判 live_action 0.47 正确（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "0.33-0.50",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍鱼缸中金鱼游动特写，鱼鳍与水体折射自然，离线判 ai_video 0.46 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "0.50-1.27",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍金鱼特写切车内男子侧脸与红色窗框，人物与光影连续，离线判 ai_video 0.40 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "1.27-2.23",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "白底黑框「呼吸感 / 请借鉴」标题卡，离线判 cg_3d 0.61 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "2.23-3.40",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍海面古帆船侧景，帆索与海面透视连续，离线判 ai_video 0.70 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "3.40-4.43",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍帆船正面推进与海面远山，离线判 cg_3d 0.32 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "4.43-6.10",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍海浪卷起水花与柔光光斑，离线判 cg_3d 0.44 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "6.10-12.40",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "黑底教学示意图卡：蓝→橙→「升格镜头」色块与「快节奏后接入 升格镜头」说明，离线判 code_render 0.85 正确（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "12.40-13.30",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍荒漠公路车行远景与扬尘，离线判 ai_video 0.37 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "13.30-13.73",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍车内仪表盘指针由141到160，物理刻度与反光连续，离线判 cg_3d 0.54 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "13.73-13.90",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍手握红色换挡/把手与挡杆特写，离线判 ai_video 0.39 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "13.90-14.13",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍车内暗部手部与挡杆连续动作，离线判 cg_3d 0.57 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "14.13-14.73",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍车内手部与仪表盘近景并带光斑转场，离线判 cg_3d 0.40 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "14.73-15.20",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍公路卡车疾驰与蓝紫光斑，离线判 ai_video 0.37 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "15.20-17.53",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍蓝色汽车尾部跟随与光斑转场，离线判 ai_video 0.35 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "17.53-23.60",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "黑底示意图卡续：蓝→橙→「升格镜头」分段高亮与红字标注，离线判 code_render 0.85 正确（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "23.60-27.03",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍瀑布升格慢镜头与逆光水雾，用于「快节奏后压节奏」的升格示范，离线判 still_motion 0.81 误判为静帧推拉（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "27.03-27.67",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍升格水雾/浪花慢镜头，离线判 cg_3d 0.31 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "27.67-28.00",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍靴子踩入泥地水花慢镜头，离线判 ai_video 0.32 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "28.00-28.33",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍山岩水珠飞溅升格慢动作，离线判 live_action 0.35 正确（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "28.33-28.67",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍人物雨中抬手与车身升格慢动作，离线判 ai_video 0.37 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "28.67-29.27",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍林间人物脚步与枯叶升格慢动作，离线判 ai_video 0.32 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "29.27-30.20",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "29.27-29.83s 纯黑场停顿 + 29.83-30.20s 峡谷小舟淡入，正是「短暂黑场停顿」示范，离线判 code_render 0.93 仅反映黑帧（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "30.20-32.13",
+      "label_probs": {
+        "live_action": 0.9,
+        "ai_video": 0.1
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍峡谷江面小舟慢镜头，黑场后的升格留白段，离线判 ai_video 0.32 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "32.13-35.13",
+      "label_probs": {
+        "code_render": 0.9
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "深蓝底抖音关注卡「小柒教剪辑 / 关注」+ 头像，离线判 code_render 0.79 正确（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "两组素材交替：①高速快切实拍（车夜景/金鱼/帆船/公路/仪表盘/换挡）②升格慢镜实拍（瀑布/水雾/泥地脚步/水珠/雨中人物/峡谷小舟），另有标题卡与示意图卡",
+      "gear_guess": "实拍+升格拍摄+图文卡，非 AI 生成、非 3D 渲染"
+    },
+    "grade": {
+      "grade_overall": "暗调低饱和电影感，整体偏冷；快切段与慢镜段共享调色，仅靠速度变化制造节奏落差"
+    },
+    "editing": {
+      "editing": "35.13s / 25 镜，均镜 1.405s / 中位 0.767s，9 镜 <0.5s、4 镜 ≥3s，42.7 刀/分；口播人声 True(0.455)+97.5BPM F major，卡点 False；字幕 14 句、花字 2、文字标注 19、贴纸动图 1、常驻图层 3"
+    },
+    "format": {
+      "format": "1280x720 横屏、30fps、35.13s，剪辑概念教学片（定义+两法示范+首尾关注卡），全实拍素材+图文卡"
+    }
+  },
+  "story": {
+    "summary": "@小柒教剪辑「什么是剪辑中的呼吸感？」：35s 概念教学片。定义呼吸感=在视频节奏里留给观众喘息的余地；给两种方法——①快节奏剪辑段后接升格慢镜头把节奏压下来、留出放空间隙；②两段画面衔接处加短暂黑场停顿，既区分段落也带出呼吸感。点赞 1427、收藏 1221、评论 15、转发 311。",
+    "hook": "0-1.27s 夜车/金鱼/车内三镜快切叠加「什么是剪辑中的」设问，1.27s 黑底「呼吸感 / 请借鉴」标题卡揭题",
+    "highlights": [
+      "全片自身即示范：0-15.2s 快切段 16 镜中位约 0.57s → 23.6-27.03s 3.43s 瀑布升格慢镜 → 29.27-30.20s 黑场停顿 → 30.2-32.13s 峡谷小舟慢镜收束",
+      "用 6.1-12.4s 与 17.53-23.6s 两段 6s 蓝→橙→「升格镜头」示意图卡做信息停顿，画面静止但口播继续解释",
+      "收藏/点赞比 85.6%（1221/1427），概念型「一句话定义+两法示范」结构利于收藏"
+    ]
+  },
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_019",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_031",
+        "kind": ""
+      },
+      {
+        "id": "text_032",
+        "kind": ""
+      },
+      {
+        "id": "text_033",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_035",
+        "kind": ""
+      },
+      {
+        "id": "text_036",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}
