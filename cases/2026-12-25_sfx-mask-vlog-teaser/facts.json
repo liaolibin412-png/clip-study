@@ -1,0 +1,73 @@
+{
+  "case_id": "2026-12-25_sfx-mask-vlog-teaser",
+  "title": "@两个达不溜 音效蒙版旅行Vlog预告",
+  "source": "<WORKSPACE>/douyin_7692686043476266250.mp4",
+  "status": "拆解完成(--no-ocr)+抽样看图并入(成片预告)",
+  "archived_from": "<WORKSPACE>/out_sfx_mask_vlog",
+  "source_meta": {
+    "filename": "douyin_7692686043476266250.mp4",
+    "sha256_head": "e2225a38d4e7647c1aa78f04f58613be7be434bd01632edf7e27cadd3b98d75f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 24.133,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 64% + 代码/模板渲染 22% + 静态图 + 推拉动效 10% + 3D 渲染 4%；叠加层：动态贴纸/GIF、图形贴片（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（13.5s）；剪辑卡在音乐节拍上；声音：人声 + BGM 123.0BPM（待确认，倾向现成曲库配乐） + 可能的音效 8 处（信号候选，待确认）；剪辑包装：贴纸/动图 2 处、可能有 2 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.526,
+  "reviewed_by_human": "QwenWork抽样看图(遮罩转场帧确认)",
+  "shots": {
+    "count": 34,
+    "avg_duration_s": 0.71,
+    "median_duration_s": 0.5,
+    "min_duration_s": 0.133,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "jump": 3,
+      "wipe": 1,
+      "cut": 26,
+      "zoom": 1,
+      "flash": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 123.0,
+    "tempo_alternatives": [
+      61.5,
+      246.1
+    ],
+    "rms_dbfs": -10.8,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.115,
+    "cuts_on_onset_ratio": 0.938,
+    "cuts_on_onset_chance": 0.887,
+    "cuts_on_beat_ratio": 0.75,
+    "cuts_on_beat_chance": 0.18,
+    "beat_synced_edit": true,
+    "sfx_count": 6
+  },
+  "packaging": {
+    "summary_zh": [
+      "贴纸/动图 动态贴纸/GIF 2 处",
+      "可能的音效卡点（信号候选，待确认）：贴纸出现 2 处、切镜 2 处"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 2
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 2,
+    "audio_sfx_event_count": 6
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
