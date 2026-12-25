@@ -1,0 +1,816 @@
+{
+  "by": "研数(全量看图 10/10：storyboard + 原尺寸多帧拼图 001-010)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-0.13",
+      "label_probs": {
+        "code_render": 0.6,
+        "live_action": 0.25,
+        "ai_video": 0.15
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "实拍草原人物照片作底 + 黄色花体「Film Editing / 人物如何冲出画面 / 从零开始学剪辑」与多层描边边框，代码/设计合成封面卡（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "0.13-4.47",
+      "label_probs": {
+        "code_render": 0.95
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "黑底标题动效卡「人物如何冲出画面」→「你可以不用 但一定要会」（白字转红字旋转），code_render 0.87 判定正确（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "4.47-11.13",
+      "label_probs": {
+        "screen_capture": 0.9,
+        "code_render": 0.05,
+        "live_action": 0.05
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "剪映手机 App 录屏：导入视频素材并复制一份，底部黄色步骤字幕，离线判 code_render 0.69 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "11.13-12.40",
+      "label_probs": {
+        "screen_capture": 0.9,
+        "code_render": 0.05,
+        "live_action": 0.05
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "剪映手机 App 录屏：选中后段素材→编辑→调整大小，预览窗为街景实拍素材，离线判 code_render 0.82 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "12.40-15.40",
+      "label_probs": {
+        "screen_capture": 0.9,
+        "code_render": 0.05,
+        "live_action": 0.05
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "剪映手机 App 录屏：选 16:9 并调整画面大小位置，预览窗显示柯基奔跑实拍素材，离线判 code_render 0.76 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "15.40-16.30",
+      "label_probs": {
+        "screen_capture": 0.9,
+        "code_render": 0.05,
+        "live_action": 0.05
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "剪映手机 App 录屏：选中前段素材→切画中画，黑色画布中嵌 16:9 横条预览，离线判 code_render 0.77 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "16.30-23.97",
+      "label_probs": {
+        "screen_capture": 0.9,
+        "code_render": 0.05,
+        "live_action": 0.05
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "剪映手机 App 录屏：自定义抠像涂抹柯基、添加红色矩形蒙版/贴纸，离线判 code_render 0.48 误判（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "23.97-40.33",
+      "label_probs": {
+        "screen_capture": 0.85,
+        "live_action": 0.1,
+        "code_render": 0.05
+      },
+      "image_source": "screenshot",
+      "evidence": [
+        "剪映手机 App 录屏后半段（时间线后移/放大关键帧参数）+ 2 个实拍成片效果演示画中画（柯基冲出画面），离线判 code_render 0.46 忽略内嵌实拍（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "40.33-43.90",
+      "label_probs": {
+        "live_action": 0.85,
+        "code_render": 0.15
+      },
+      "image_source": "photo",
+      "evidence": [
+        "成片效果演示：白色建筑走廊实拍女生奔跑，抠像人物逐帧放大冲出横屏上下黑边，物理光影连续，离线判 cg_3d 0.59 误判为 3D 渲染（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "43.90-46.90",
+      "label_probs": {
+        "code_render": 0.95
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "深蓝底抖音关注卡「抖音号: 2906099139 / 抖音搜索 琉年教剪辑 / 来抖音 发现更多创作者」，code_render 0.87 判定正确（人工看图：原尺寸多帧拼图）"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "剪映手机 App 全屏录屏（预览窗 + 底部时间轴 + 参数面板）为主，内嵌街景柯基与白色走廊人物两组实拍素材；另有设计封面卡与关注卡",
+      "gear_guess": "手机屏幕录制 + 实拍素材 + 软件抠像/关键帧，非 3D 渲染，非 AI 生成"
+    },
+    "grade": {
+      "grade_overall": "剪映界面深灰/黑底 + 亮黄色步骤字幕统一视觉；内嵌实拍素材保留自然色，成片演示加上下黑边做横屏画框"
+    },
+    "editing": {
+      "editing": "46.90s / 10 镜，均镜 4.69s / 中位 3.284s，12.8 刀/分；TTS 口播人声 True(0.542)、音乐 False、卡点 False；字幕 25 句、花字 2、文字标注 4、贴纸/动图 2、常驻图层 3"
+    },
+    "format": {
+      "format": "720×1280 竖屏、30fps、46.90s，剪映手机版「人物冲出画面（裸眼3D）」实操教程 + 封面卡 + 成片演示 + 关注卡"
+    }
+  },
+  "story": {
+    "summary": "@琉年教剪辑「人物如何冲出画面」：46.9s 剪映手机端裸眼 3D 抠像教程。用同一段素材复制两份做「横屏背景层 + 画中画人物层」，自定义抠像抠出人物，在冲出画面处打关键帧并逐段放大，实现人物破框冲出屏幕。点赞 24008、收藏 46444（收藏/点赞比 193.5%）、评论 523、转发 9293。",
+    "hook": "0-0.13s 草原封面卡「人物如何冲出画面 / 从零开始学剪辑」，0.13-4.47s 黑底标题「你可以不用，但一定要会」制造必学感",
+    "highlights": [
+      "双层结构：后段素材编辑→16:9 调整大小作横屏背景，前段素材→切画中画→自定义抠像作人物层",
+      "关键帧三点放大：人物即将冲出画面处打首个关键帧 → 时间线后移放大 → 结尾再放大一点",
+      "收藏/点赞比 193.5%（46444/24008）为目前全库最高，工具类「可复用效果配方」的收藏驱动极强"
+    ]
+  },
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_007",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_015",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_019",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_024",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_021",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_031",
+        "kind": ""
+      },
+      {
+        "id": "text_040",
+        "kind": ""
+      },
+      {
+        "id": "text_033",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_035",
+        "kind": ""
+      },
+      {
+        "id": "text_036",
+        "kind": ""
+      },
+      {
+        "id": "text_037",
+        "kind": ""
+      },
+      {
+        "id": "text_038",
+        "kind": ""
+      },
+      {
+        "id": "text_041",
+        "kind": ""
+      },
+      {
+        "id": "text_042",
+        "kind": ""
+      },
+      {
+        "id": "text_043",
+        "kind": ""
+      },
+      {
+        "id": "text_044",
+        "kind": ""
+      },
+      {
+        "id": "text_045",
+        "kind": ""
+      },
+      {
+        "id": "text_046",
+        "kind": ""
+      },
+      {
+        "id": "text_048",
+        "kind": ""
+      },
+      {
+        "id": "text_049",
+        "kind": ""
+      },
+      {
+        "id": "text_050",
+        "kind": ""
+      },
+      {
+        "id": "text_051",
+        "kind": ""
+      },
+      {
+        "id": "text_052",
+        "kind": ""
+      },
+      {
+        "id": "text_053",
+        "kind": ""
+      },
+      {
+        "id": "text_054",
+        "kind": ""
+      },
+      {
+        "id": "text_056",
+        "kind": ""
+      },
+      {
+        "id": "text_057",
+        "kind": ""
+      },
+      {
+        "id": "text_060",
+        "kind": ""
+      },
+      {
+        "id": "text_059",
+        "kind": ""
+      },
+      {
+        "id": "text_062",
+        "kind": ""
+      },
+      {
+        "id": "text_063",
+        "kind": ""
+      },
+      {
+        "id": "text_064",
+        "kind": ""
+      },
+      {
+        "id": "text_065",
+        "kind": ""
+      },
+      {
+        "id": "text_066",
+        "kind": ""
+      },
+      {
+        "id": "text_067",
+        "kind": ""
+      },
+      {
+        "id": "text_069",
+        "kind": ""
+      },
+      {
+        "id": "text_068",
+        "kind": ""
+      },
+      {
+        "id": "text_070",
+        "kind": ""
+      },
+      {
+        "id": "text_071",
+        "kind": ""
+      },
+      {
+        "id": "text_072",
+        "kind": ""
+      },
+      {
+        "id": "text_073",
+        "kind": ""
+      },
+      {
+        "id": "text_075",
+        "kind": ""
+      },
+      {
+        "id": "text_077",
+        "kind": ""
+      },
+      {
+        "id": "text_078",
+        "kind": ""
+      },
+      {
+        "id": "text_079",
+        "kind": ""
+      },
+      {
+        "id": "text_082",
+        "kind": ""
+      },
+      {
+        "id": "text_083",
+        "kind": ""
+      },
+      {
+        "id": "text_084",
+        "kind": ""
+      },
+      {
+        "id": "text_085",
+        "kind": ""
+      },
+      {
+        "id": "text_086",
+        "kind": ""
+      },
+      {
+        "id": "text_087",
+        "kind": ""
+      },
+      {
+        "id": "text_088",
+        "kind": ""
+      },
+      {
+        "id": "text_089",
+        "kind": ""
+      },
+      {
+        "id": "text_090",
+        "kind": ""
+      },
+      {
+        "id": "text_091",
+        "kind": ""
+      },
+      {
+        "id": "text_092",
+        "kind": ""
+      },
+      {
+        "id": "text_093",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

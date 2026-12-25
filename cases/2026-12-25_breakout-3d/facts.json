@@ -1,0 +1,74 @@
+{
+  "case_id": "2026-12-25_breakout-3d",
+  "title": "@琉年教剪辑 人物如何冲出画面（裸眼3D教程）",
+  "source": "<WORKSPACE>/douyin_7706152993150980722.mp4",
+  "status": "完整拆解+全量看图10/10",
+  "archived_from": "<WORKSPACE>/out_breakout-3d",
+  "source_meta": {
+    "filename": "douyin_7706152993150980722.mp4",
+    "sha256_head": "18632c34140bf0ce5e1759e9ec164b46b0e8b5416c7231b83b24490a9b6a610d",
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "duration": 46.9,
+    "aspect_ratio": "9:16",
+    "has_audio": true
+  },
+  "verdict": "混合制作：屏幕录制/截图 67% + 代码/模板渲染 25% + 实拍 8%；叠加层：文字标注（代码/剪辑软件合成）；用到真实素材：界面截图（31.6s）、实拍视频素材（3.6s）；声音：人声 + 可能的音效 19 处（信号候选，待确认）；剪辑包装：字幕 25 句、可能有 7 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.56,
+  "reviewed_by_human": "研数(全量看图10/10：storyboard+原尺寸多帧拼图；apply-review已并入)",
+  "shots": {
+    "count": 10,
+    "avg_duration_s": 4.69,
+    "median_duration_s": 3.284,
+    "min_duration_s": 0.133,
+    "max_duration_s": 16.367,
+    "transitions": {
+      "start": 1,
+      "cut": 4,
+      "jump": 5
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -15.8,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.062,
+    "cuts_on_onset_ratio": 0.5,
+    "cuts_on_onset_chance": 0.944,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": 8
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 25 句（中部/顶部，最多 2 行）：黄字、字高 3.8%；入场：直接出现×19；说到关键词时变色",
+      "可能的音效卡点（信号候选，待确认）：字幕出现 7 处"
+    ],
+    "counts": {
+      "text": {
+        "subtitle": 25,
+        "label": 43,
+        "huazi": 3,
+        "scene": 74,
+        "counter": 2
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 25,
+    "subtitle_mean_chars": 12.7,
+    "subtitle_median_chars": 13,
+    "subtitle_max_chars": 33,
+    "sfx_anchored_count": 11,
+    "audio_sfx_event_count": 8
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

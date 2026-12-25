@@ -20,6 +20,7 @@
 | [`2026-12-25_ai-edit-fata`](cases/2026-12-25_ai-edit-fata/notes.md) · @Vikki的无限进化 AI剪辑大法合集 | 97.7s · 1280×720 | 47 | 2.079s | 78 句，均 10.1 字 | 127.6 | False | QwenWork抽样看图(真人出镜+界面演示确认) |
 | [`2026-12-25_bj-autumn-cinematic`](cases/2026-12-25_bj-autumn-cinematic/notes.md) · @西江月 电影感北京秋色 | 51.267s · 1280×720 | 23 | 2.229s | 10 句，均 6.4 字 | 110.0 | False | QwenWork抽样看图(原尺寸帧确认letterbox+实拍) |
 | [`2026-12-25_fastcut-logic`](cases/2026-12-25_fastcut-logic/notes.md) · @自由摄影 超实用【快剪】技巧，一学就会 | 255.76s · 1280×720 | 132 | 1.938s | 20 句，均 5.2 字 | None | False | 研数(抽样看图12/132：storyboard+原尺寸多帧拼图；未全量并入) |
+| [`2026-12-25_breakout-3d`](cases/2026-12-25_breakout-3d/notes.md) · @琉年教剪辑 人物如何冲出画面（裸眼3D教程） | 46.9s · 720×1280 | 10 | 4.69s | 25 句，均 12.7 字 | None | False | 研数(全量看图10/10：storyboard+原尺寸多帧拼图；apply-review已并入) |
 
 ## 未完成 / 待补跑
 
