@@ -13,6 +13,7 @@
 | [`2026-12-25_yichun-ganpai`](cases/2026-12-25_yichun-ganpai/notes.md) · @林千予 宜春赣派建筑文旅片 | 73.883s · 1280×720 | 61 | 1.211s | 23 句，均 6.0 字 | 141.6 | False | QwenWork抽样看图(原尺寸帧+storyboard) |
 | [`2026-12-25_wanzhou-fish`](cases/2026-12-25_wanzhou-fish/notes.md) · @长安范儿 峡江之畔，有鱼相伴！万州烤鱼非遗片 | 163.797s · 1280×720 | 137 | 1.196s | 47 句，均 7.9 字 | 156.6 | False | 研数(抽样看图10/137：storyboard+原尺寸帧；未全量并入) |
 | [`2026-12-25_universal-opening`](cases/2026-12-25_universal-opening/notes.md) · @泪白学剪辑 万能开场来啦（剪映9种开场教程） | 17.8s · 1280×720 | 7 | 2.543s | 0 | 129.2 | False | 研数(全量看图7/7：storyboard+原尺寸帧) |
+| [`2026-12-25_2026-memory-tutorial`](cases/2026-12-25_2026-memory-tutorial/notes.md) · @橙子学剪辑 2026年度回忆碎片教程 | 106.033s · 720×1556 | 51 | 2.079s | 73 句，均 6.4 字 | 129.2 | False | QwenWork抽样看图(原尺寸帧确认屏幕录制) |
 
 ## 未完成 / 待补跑
 
