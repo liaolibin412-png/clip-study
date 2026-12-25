@@ -1,0 +1,88 @@
+{
+  "case_id": "2026-12-25_vlog-kadian-tutorial",
+  "title": "@帧帧爱剪辑 剪映vlog卡点教程",
+  "source": "<WORKSPACE>/douyin_7671854372409658630.mp4",
+  "status": "拆解完成+抽样看图4/58并入(教程类)",
+  "archived_from": "<WORKSPACE>/out_vlog_kadian_tut",
+  "source_meta": {
+    "filename": "douyin_7671854372409658630.mp4",
+    "sha256_head": "61256c125a918b9b19577cec286a55872c614f24ad354a69975692287436acc8",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 278.667,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 97% + 代码/模板渲染 2% + 3D 渲染 0%；叠加层：花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（6.0s）；声音：人声 + BGM 120.2BPM（待确认，倾向现成曲库配乐） + 可能的音效 76 处（信号候选，待确认）；剪辑包装：字幕 79 句、花字 9 处、标题 2 处、文字标注 126 处、可能有 63 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.6,
+  "reviewed_by_human": "QwenWork抽样看图(屏幕录制UI确认)",
+  "shots": {
+    "count": 58,
+    "avg_duration_s": 4.805,
+    "median_duration_s": 2.516,
+    "min_duration_s": 0.333,
+    "max_duration_s": 25.8,
+    "transitions": {
+      "start": 1,
+      "cut": 14,
+      "wipe": 2,
+      "jump": 39,
+      "flash": 1,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 120.2,
+    "tempo_alternatives": [
+      60.1,
+      240.4
+    ],
+    "rms_dbfs": -13.2,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.012,
+    "cuts_on_onset_ratio": 0.789,
+    "cuts_on_onset_chance": 0.915,
+    "cuts_on_beat_ratio": 0.228,
+    "cuts_on_beat_chance": 0.217,
+    "beat_synced_edit": false,
+    "sfx_count": 13
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 79 句（中部/底部，最多 2 行）：灰字、字高 5.4%；入场：直接出现×40、淡入×1、滑入×1、缩放弹出×1；说到关键词时变色",
+      "花字 9 处（青色字、多色/渐变、字号大、倾斜、弹出入场、粗描边、蓝色字）：「定格」、「周生生」、「周生生」、「2.png」、「变速0.6X」、「サングラス」等",
+      "标题 2 处：「0」、「0」",
+      "文字标注 126 处（其中 3 个跟着物体移动）：「3F」、「今天我们要学的是」、「A30公」、「传习院」、「MRAAM」、「抖音」等",
+      "数字计数 14 处：「6」、「0」、「8」、「8」、「8」、「8」等",
+      "另有 3 处疑似贴纸（画面里一块突然变了，可能只是画面内容），需要看图确认",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 51 处、counter_in 7 处、字幕出现 2 处、贴纸出现 1 处、花字出现 1 处、标题出现 1 处",
+      "按台词定位 17 处（换文案时跟着这句话走，不按原秒数放）：文字标注「三次方缓动」 → 「然后右键第二个关键帧，选择三次方缓出」开始后 2.0s，对上「三次方缓」、文字标注「右键前」 → 「右键前一个素材，复制属性」说完后 0.5s，对上「右键前」、数字计数「0」 → 「第二个关键帧同样三次方缓出」开始前 0.3s等",
+      "常驻图层 18 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 5.9–275.3s（3 段）、文字标注「抖音号：7489425014」 5.9–275.3s、文字标注「vlog111」 16.1–275.7s（2 段）、文字标注「再添加一段新的素材，后移一个」 48.8–51.9s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 136,
+        "scene": 3751,
+        "subtitle": 79,
+        "counter": 14,
+        "huazi": 9,
+        "title": 2
+      },
+      "stickers": 3
+    },
+    "subtitle_cues": 79,
+    "subtitle_mean_chars": 9.0,
+    "subtitle_median_chars": 10,
+    "subtitle_max_chars": 24,
+    "sfx_anchored_count": 63,
+    "audio_sfx_event_count": 13
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
