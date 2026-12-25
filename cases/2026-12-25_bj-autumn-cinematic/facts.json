@@ -1,0 +1,81 @@
+{
+  "case_id": "2026-12-25_bj-autumn-cinematic",
+  "title": "@西江月 电影感北京秋色",
+  "source": "<WORKSPACE>/douyin_7712841698662340003.mp4",
+  "status": "拆解完成+抽样看图4/23并入",
+  "archived_from": "<WORKSPACE>/out_bj_autumn",
+  "source_meta": {
+    "filename": "douyin_7712841698662340003.mp4",
+    "sha256_head": "9f13a69fd8b08ba63fc85c909c5d4db8d17a9b575dee600d330823972a17fcc4",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 51.267,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：静态图 + 推拉动效 66% + 实拍 15% + 3D 渲染 7% + 代码/模板渲染 7% + AI 生成视频 5%（其中 54% 时长有影视片段线索（黑边版式），可能是影视解说或混剪，需看图确认）；叠加层：花字、文字标注、图形贴片、字幕（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（7.5s）；声音：BGM 110.0BPM（待确认，倾向现成曲库配乐） + 可能的音效 15 处（信号候选，待确认）；剪辑包装：字幕 10 句、花字 10 处、文字标注 39 处、可能有 13 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.708,
+  "reviewed_by_human": "QwenWork抽样看图(原尺寸帧确认letterbox+实拍)",
+  "shots": {
+    "count": 23,
+    "avg_duration_s": 2.229,
+    "median_duration_s": 2.2,
+    "min_duration_s": 0.567,
+    "max_duration_s": 3.233,
+    "transitions": {
+      "start": 1,
+      "dissolve": 3,
+      "cut": 18,
+      "blur": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 110.0,
+    "tempo_alternatives": [
+      55.0,
+      219.9
+    ],
+    "rms_dbfs": -15.4,
+    "peak_dbfs": -0.1,
+    "silence_ratio": 0.059,
+    "cuts_on_onset_ratio": 0.955,
+    "cuts_on_onset_chance": 1.0,
+    "cuts_on_beat_ratio": 0.227,
+    "cuts_on_beat_chance": 0.237,
+    "beat_synced_edit": false,
+    "sfx_count": 2
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 10 句（底部，最多 1 行）：黑字、白描边、字高 3.4%；入场：直接出现×6、淡入×2",
+      "花字 10 处（字号大、多色/渐变）：「抖音号：7502519312」、「Q西江月」、「Q西江月」、「Q西江月」、「Q西江月」、「Q西江月」等",
+      "文字标注 39 处：「抖音」、「Insta360」、「故宫」、「Ace Pro 3」、「CO-ENGINEERED 」、「摄育」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 7 处、花字出现 4 处、字幕出现 2 处",
+      "按台词定位 9 处（换文案时跟着这句话走，不按原秒数放）：花字「Q西江月」 → 「3」开始前 0.3s、花字「Q西江月」 → 「3」开始后 1.2s、花字「Q西江月」 → 「Ace Pro 3」开始后 0.5s等",
+      "常驻图层 6 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–5.0s、花字「抖音号：7502519312」 0.0–48.1s（3 段）、文字标注「故宫」 1.4–4.6s、文字标注「排童」 12.0–14.8s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 46,
+        "huazi": 11,
+        "scene": 1,
+        "subtitle": 10
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 10,
+    "subtitle_mean_chars": 6.4,
+    "subtitle_median_chars": 7.0,
+    "subtitle_max_chars": 15,
+    "sfx_anchored_count": 13,
+    "audio_sfx_event_count": 2
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
