@@ -1,0 +1,2678 @@
+{
+  "by": "研数(全量看图53/53：storyboard + 原尺寸4列分组首帧拼图 + 疑难镜放大拼图；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-3.30",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍手部摊饼，开场钩子「今天分享关于剪辑的」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "3.30-3.67",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "DaVinci 调色/音频波形参数界面特写（3349.9Hz / -2.05dB），屏录；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "3.67-4.27",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "DaVinci EQ 界面（Band 1 Gain +13.26 dB），屏录；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "4.27-4.77",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "DaVinci 绿色音频电平柱界面，屏录；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "4.77-5.30",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍眼睛特写；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "5.30-5.93",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "DaVinci 蓝色音频轨道界面，屏录；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "5.93-6.60",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "DaVinci 音轨列表（Music 2 / Voice Over / Ambience），屏录；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "6.60-7.33",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍手部/键盘操作特写；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "7.33-7.70",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "播放器控制条界面特写，屏录；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "7.70-8.07",
+      "label_probs": {
+        "screen_capture": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "播放器控制条 + 白字「所有剪辑共用」，屏录+文字叠加；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "8.07-8.30",
+      "label_probs": {
+        "screen_capture": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "虚化播放器控制条 + 白字「所有剪辑共用的底层核心」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "8.30-8.67",
+      "label_probs": {
+        "screen_capture": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "虚化播放器控制条 + 白字「所有剪辑共用的底层」+ 橙字「底层核心」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "8.67-8.97",
+      "label_probs": {
+        "screen_capture": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "虚化播放器控制条 + 白字「所有剪辑共用的底层核心」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "8.97-9.30",
+      "label_probs": {
+        "screen_capture": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "虚化播放器控制条 + 白字「所有剪辑共用的底层核心」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "9.30-9.87",
+      "label_probs": {
+        "code_render": 0.95,
+        "live_action": 0.05
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "虚化底 + 红字「信息密度」逐字弹出；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "9.87-10.27",
+      "label_probs": {
+        "code_render": 0.95,
+        "live_action": 0.05
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "虚化底 + 红字「信息密度」清晰定格；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "10.27-15.17",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍翻书/纸张特写（书籍靠纸张承载信息）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "15.17-19.23",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍雕塑/人像特写（看书主动抓取信息）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "19.23-22.07",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍手持手机拍摄墙上海报（观众被动接收）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "22.07-27.53",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍两人看电视（像一只看不见的手替观众翻页）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "27.53-28.97",
+      "label_probs": {
+        "live_action": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍红调剪辑台人物与屏幕 + 黄字「剪辑 等」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "28.97-30.07",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍碗中肉馅与筷子（信息给得太急举例）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "30.07-30.47",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍黄瓜片（信息给得太急举例）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "30.47-31.00",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍锅中倒油（观众眼花缭乱举例）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "31.00-32.63",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍豆腐入锅；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "32.63-33.10",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍切豆腐块；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "33.10-33.70",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍翻书；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "33.70-36.33",
+      "label_probs": {
+        "code_render": 0.8,
+        "live_action": 0.2
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "虚化红调底 + 白字「直接划走」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "36.33-41.63",
+      "label_probs": {
+        "code_render": 0.8,
+        "live_action": 0.2
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "深灰底 + 音乐卡片缩略图 + 白字「所以别急着找 BGM」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "41.63-43.13",
+      "label_probs": {
+        "screen_capture": 0.95,
+        "code_render": 0.05
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "音乐素材搜索卡片列表（Epidemic/Artlist 风格曲目卡），屏录；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "43.13-43.97",
+      "label_probs": {
+        "screen_capture": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "绿色音频波形界面 + 人物背影合成；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "43.97-52.90",
+      "label_probs": {
+        "screen_capture": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "绿色音频波形界面 + 白字「情绪 & 基调」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_033",
+      "time": "52.90-55.60",
+      "label_probs": {
+        "live_action": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍手部特写 + 白字「情绪 & 基调」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_034",
+      "time": "55.60-56.47",
+      "label_probs": {
+        "live_action": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍显示器剪映界面 + 白字「情绪 & 基调」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "56.47-57.33",
+      "label_probs": {
+        "live_action": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍键盘手部 + 白字「情绪 & 基调」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_036",
+      "time": "57.33-58.73",
+      "label_probs": {
+        "live_action": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍绘图板手部 + 白字「情绪 & 基调」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_037",
+      "time": "58.73-59.70",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍室内书架/桌面俯瞰（全景，信息密度高举例）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_038",
+      "time": "59.70-60.23",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍纸笔手写特写；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_039",
+      "time": "60.23-62.83",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍手写笔记「信息：纸笔」（3秒全景信息密度高）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_040",
+      "time": "62.83-63.83",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍手写笔记「信息密度更低」（同样3秒特写）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_041",
+      "time": "63.83-64.87",
+      "label_probs": {
+        "cg_3d": 0.7,
+        "code_render": 0.3
+      },
+      "image_source": "cg_3d",
+      "evidence": [
+        "ZOOM LENS 相机镜头示意图（特写压缩到1秒），3D/图形素材；离线判 cg_3d 基本正确"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_042",
+      "time": "64.87-65.23",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍玻璃窗与红叶；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_043",
+      "time": "65.23-70.60",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍云海/雾景（全景交代环境）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_044",
+      "time": "70.60-71.30",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍上海天际线晨雾（全景交代环境）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_045",
+      "time": "71.30-73.07",
+      "label_probs": {
+        "code_render": 0.95,
+        "live_action": 0.05
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "黑场字幕卡「为什么成组镜头讲究多短一长」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_046",
+      "time": "73.07-74.97",
+      "label_probs": {
+        "code_render": 0.8,
+        "live_action": 0.2
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "虚化红调素材 + 白字「为什么成组镜头讲究多短一长」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_047",
+      "time": "74.97-75.57",
+      "label_probs": {
+        "code_render": 0.95,
+        "live_action": 0.05
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "黑场字幕卡「为什么特写适合快切转场」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_048",
+      "time": "75.57-76.33",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "虚化桌面画笔 + 白字「为什么特写适合快切转场」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_049",
+      "time": "76.33-76.93",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍桌面画笔工具特写；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_050",
+      "time": "76.93-78.23",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍草地两人（全景交代环境）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_051",
+      "time": "78.23-80.40",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "实拍夜晚两人背影（全景交代环境）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_052",
+      "time": "80.40-85.57",
+      "label_probs": {
+        "code_render": 0.8,
+        "live_action": 0.2
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "虚化素材 + 白字「为什么画面上加字幕文案 / 至少要预留3秒阅读时间」；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_053",
+      "time": "85.57-88.57",
+      "label_probs": {
+        "code_render": 0.95,
+        "live_action": 0.05
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "抖音关注卡（头像 + 搜索框 + 采抖 发现更多创作者）；离线像素判定与人工看图不符，以原尺寸帧为准"
+      ],
+      "description": "",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "",
+      "gear_guess": ""
+    },
+    "lighting": {
+      "lighting_overall": ""
+    },
+    "grade": {
+      "grade_overall": ""
+    },
+    "editing": {
+      "editing": "教程类：以信息密度为核心，全景3秒≈特写1秒；成组镜头多短一长、特写适合快切、全景时长给够、字幕预留≥3秒阅读"
+    },
+    "format": {
+      "format": ""
+    }
+  },
+  "story": {
+    "summary": "@剪辑甜柚酱《剪辑的底层原理：信息密度》：书籍靠纸张、视频靠视听语言；观众被动接收、无法回翻，所以剪辑要控制信息密度——3秒全景≈1秒特写，据此解释多短一长、特写快切、全景给够、字幕≥3秒阅读时间。",
+    "hook": "0–3.3s 摊饼实拍 +「今天分享关于剪辑的…踩坑总结出来的干货」",
+    "highlights": [
+      "3秒全景信息密度高 vs 3秒特写低，特写压到1秒与3秒全景持平",
+      "与上一条《递增式剪辑》同作者互为表里：本条给出「多短一长」的底层原理"
+    ]
+  },
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_007",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_015",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_017",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_021",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_024",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_031",
+        "kind": ""
+      },
+      {
+        "id": "text_032",
+        "kind": ""
+      },
+      {
+        "id": "text_033",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_035",
+        "kind": ""
+      },
+      {
+        "id": "text_036",
+        "kind": ""
+      },
+      {
+        "id": "text_037",
+        "kind": ""
+      },
+      {
+        "id": "text_038",
+        "kind": ""
+      },
+      {
+        "id": "text_039",
+        "kind": ""
+      },
+      {
+        "id": "text_044",
+        "kind": ""
+      },
+      {
+        "id": "text_046",
+        "kind": ""
+      },
+      {
+        "id": "text_052",
+        "kind": ""
+      },
+      {
+        "id": "text_054",
+        "kind": ""
+      },
+      {
+        "id": "text_055",
+        "kind": ""
+      },
+      {
+        "id": "text_056",
+        "kind": ""
+      },
+      {
+        "id": "text_057",
+        "kind": ""
+      },
+      {
+        "id": "text_058",
+        "kind": ""
+      },
+      {
+        "id": "text_059",
+        "kind": ""
+      },
+      {
+        "id": "text_060",
+        "kind": ""
+      },
+      {
+        "id": "text_061",
+        "kind": ""
+      },
+      {
+        "id": "text_062",
+        "kind": ""
+      },
+      {
+        "id": "text_063",
+        "kind": ""
+      },
+      {
+        "id": "text_064",
+        "kind": ""
+      },
+      {
+        "id": "text_068",
+        "kind": ""
+      },
+      {
+        "id": "text_069",
+        "kind": ""
+      },
+      {
+        "id": "text_070",
+        "kind": ""
+      },
+      {
+        "id": "text_071",
+        "kind": ""
+      },
+      {
+        "id": "text_073",
+        "kind": ""
+      },
+      {
+        "id": "text_074",
+        "kind": ""
+      },
+      {
+        "id": "text_075",
+        "kind": ""
+      },
+      {
+        "id": "text_076",
+        "kind": ""
+      },
+      {
+        "id": "text_077",
+        "kind": ""
+      },
+      {
+        "id": "text_078",
+        "kind": ""
+      },
+      {
+        "id": "text_079",
+        "kind": ""
+      },
+      {
+        "id": "text_080",
+        "kind": ""
+      },
+      {
+        "id": "text_081",
+        "kind": ""
+      },
+      {
+        "id": "text_082",
+        "kind": ""
+      },
+      {
+        "id": "text_083",
+        "kind": ""
+      },
+      {
+        "id": "text_084",
+        "kind": ""
+      },
+      {
+        "id": "text_085",
+        "kind": ""
+      },
+      {
+        "id": "text_086",
+        "kind": ""
+      },
+      {
+        "id": "text_087",
+        "kind": ""
+      },
+      {
+        "id": "text_088",
+        "kind": ""
+      },
+      {
+        "id": "text_089",
+        "kind": ""
+      },
+      {
+        "id": "text_090",
+        "kind": ""
+      },
+      {
+        "id": "text_091",
+        "kind": ""
+      },
+      {
+        "id": "text_092",
+        "kind": ""
+      },
+      {
+        "id": "text_093",
+        "kind": ""
+      },
+      {
+        "id": "text_095",
+        "kind": ""
+      },
+      {
+        "id": "text_096",
+        "kind": ""
+      },
+      {
+        "id": "text_097",
+        "kind": ""
+      },
+      {
+        "id": "text_098",
+        "kind": ""
+      },
+      {
+        "id": "text_099",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

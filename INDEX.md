@@ -33,6 +33,7 @@
 | [`2026-12-25_go4x4-slow-pace-analysis`](cases/2026-12-25_go4x4-slow-pace-analysis/notes.md) · @明禄 GO4X4慢节奏为何不拖沓拉片分析 | 408.333s · 1280×720 | 100 | 4.083s | 0 | None | False | QwenWork抽样看图(笔记+原片分类确认) |
 | [`2026-12-25_sfx-mask-vlog-teaser`](cases/2026-12-25_sfx-mask-vlog-teaser/notes.md) · @两个达不溜 音效蒙版旅行Vlog预告 | 24.133s · 1280×720 | 34 | 0.71s | 0 | 123.0 | True | QwenWork抽样看图(遮罩转场帧确认) |
 | [`2026-12-25_progressive-editing`](cases/2026-12-25_progressive-editing/notes.md) · 剪辑甜柚酱《视频节奏总是平？试试递增式剪辑》 | 32.133s · 1280×720 | 16 | 2.008s | 14 句，均 8.6 字 | 172.3 | False | 研数(全量看图16/16：storyboard+原尺寸4x4首帧拼图+讲解段细节拼图) |
+| [`2026-12-25_info-density`](cases/2026-12-25_info-density/notes.md) · 剪辑甜柚酱《今天分享剪辑的底层原理：信息密度》 | 88.567s · 1280×720 | 53 | 1.671s | 59 句，均 8.1 字 | 99.4 | False | 研数(全量看图53/53：storyboard+原尺寸分组拼图+疑难镜放大拼图) |
 
 ## 未完成 / 待补跑
 
