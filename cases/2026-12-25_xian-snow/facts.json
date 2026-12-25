@@ -1,0 +1,80 @@
+{
+  "case_id": "2026-12-25_xian-snow",
+  "title": "@陈住气丨📸《五千年太近，五十年太远》（西安雪景）",
+  "source": "<WORKSPACE>/douyin_7720168294145832122.mp4",
+  "status": "完整拆解+全量看图复核41/41(apply-review已并入)",
+  "archived_from": "<WORKSPACE>/out_xian-snow",
+  "source_meta": {
+    "filename": "douyin_7720168294145832122.mp4",
+    "sha256_head": "81533799c36605ee24ded9c1e8b1810019ed1fb66a66c2eb9a96063dac53723f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 32.867,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 91% + 代码/模板渲染 9%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕（代码/剪辑软件合成）；用到真实素材：实拍视频素材（29.9s）；声音：BGM 117.5BPM（待确认，倾向现成曲库配乐） + 可能的音效 11 处（信号候选，待确认）；剪辑包装：字幕 23 句、花字 3 处、文字标注 14 处、贴纸/动图 6 处、可能有 11 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.782,
+  "reviewed_by_human": "研数：全量41/41(storyboard+原尺寸3列分组拼图1组+原尺寸2列放大拼图4组)",
+  "shots": {
+    "count": 41,
+    "avg_duration_s": 0.802,
+    "median_duration_s": 1.0,
+    "min_duration_s": 0.133,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 40
+    }
+  },
+  "audio": {
+    "tempo_bpm": 117.5,
+    "tempo_alternatives": [
+      58.7,
+      234.9
+    ],
+    "rms_dbfs": -16.6,
+    "peak_dbfs": -1.8,
+    "silence_ratio": 0.082,
+    "cuts_on_onset_ratio": 0.949,
+    "cuts_on_onset_chance": 0.982,
+    "cuts_on_beat_ratio": 0.487,
+    "cuts_on_beat_chance": 0.26,
+    "beat_synced_edit": false,
+    "sfx_count": 0
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 23 句（底部，最多 1 行）：白字、关键词白色高亮、字高 6.7%；入场：淡入×11、直接出现×6、滑入×2、逐字出现×2、缩放弹出×1",
+      "花字 3 处（字号大、多色/渐变、倾斜、橙色字）：「抖音号: ChenZhuQi」、「抖音号: ChenZhuQi」、「国国区」",
+      "文字标注 14 处：「抖音」、「笈雲天洞」、「人生百年把花夏凰自养美等闲地」、「ike: 90 yuan p」、「抖音」、「来東氨案」等",
+      "贴纸/动图 动态贴纸/GIF 6 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 6 处、贴纸出现 5 处",
+      "按台词定位 6 处（换文案时跟着这句话走，不按原秒数放）：动态贴纸/GIF → 「永宁门」开始后 1.9s、动态贴纸/GIF → 「大唐芙蓉园」说完后 0.0s、动态贴纸/GIF → 「南五台」开始后 0.1s等",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–29.6s（2 段）、花字「抖音号: ChenZhuQi」 0.0–29.6s（2 段）、动态贴纸/GIF 15.6–17.6s"
+    ],
+    "counts": {
+      "text": {
+        "label": 19,
+        "huazi": 3,
+        "subtitle": 23,
+        "scene": 1
+      },
+      "stickers": 6
+    },
+    "subtitle_cues": 23,
+    "subtitle_mean_chars": 3.9,
+    "subtitle_median_chars": 3,
+    "subtitle_max_chars": 11,
+    "sfx_anchored_count": 11,
+    "audio_sfx_event_count": 0
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

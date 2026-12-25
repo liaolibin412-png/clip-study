@@ -1,0 +1,2520 @@
+{
+ "by": "研数(全量看图41/41：storyboard+原尺寸3列分组拼图1组+原尺寸2列放大拼图4组；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-0.17",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "黑白大雁塔/慈恩寺俯拍与城市轴线（0.167s 闪切）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "0.17-0.37",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "大雁塔红墙与雪松特写（保留红色点缀，0.200s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "0.37-0.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "雾中雪景大雁塔远景（0.167s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "0.53-0.70",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "「大慈恩寺」红底金字牌匾与雪檐特写（暖色点缀，0.167s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "0.70-0.87",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "雪中钟楼/亭阁与湖面俯拍（0.167s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "0.87-1.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "雪檐与金黄枯叶特写（0.200s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "1.07-1.27",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "中轴线城楼与雪后街巷俯拍（0.200s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "1.27-1.47",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "钟楼雪景与护城河（0.200s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "1.47-1.63",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "钟楼与城墙雪景（0.167s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "1.63-1.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "雪覆山岩与林海（0.167s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "1.80-1.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "云雾中孤峰与雪松（0.133s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "1.93-2.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "暗调门楼与暖色灯笼，匾额「天宫云阙」（0.133s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "2.07-2.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "雾中重檐城楼群（0.133s）",
+   "narrative": {
+    "role": "0–2.20s 黑白雪景地标闪切钩子",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "2.20-3.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "永宁门城楼与雪中阶梯，左下叠「永宁门」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "3.23-4.27",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "永宁门正面与背后现代高楼，叠「永宁门」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "4.27-5.27",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "永宁门城楼飞檐与红灯笼，叠「永宁门」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "5.27-6.30",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "永宁门瓮城与城墙俯拍，叠「永宁门」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "6.30-7.33",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "长乐门城楼与雪景，叠「长乐门」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "7.33-8.33",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "长乐门与城墙中轴俯拍，叠「长乐门」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "8.33-9.33",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "长乐门檐下近景，叠「长乐门」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "9.33-10.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "兴庆宫亭阁与雪湖，叠「长乐」/「兴庆宫」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "10.40-11.43",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "兴庆宫湖心亭与雪林，叠「兴庆宫」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "11.43-12.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "大兴善寺石狮与「大兴善寺」牌匾，叠「大兴善寺」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "12.50-13.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "八仙庵山门雪檐，叠「八仙庵」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "13.53-14.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "大唐芙蓉园雪中亭台湖面航拍，叠「大唐芙蓉园」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "14.53-15.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "翠华山雪覆山岩，叠「翠华山」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "15.50-16.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "南五台云雾孤峰与亭阁，叠「南五台」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "16.57-17.70",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "楼观台中轴殿宇与雪林，叠「楼观台」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "17.70-18.70",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "国家版本馆依山建筑群，叠「国家版本馆」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "18.70-19.70",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "渼陂湖塔影与湖面，叠「渼陂湖」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "19.70-20.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "烟火巷子雪中屋顶俯拍，叠「烟火巷子」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "20.73-21.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "大雁塔与雪林湖面，叠「大雁塔」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "21.80-22.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "玄奘雕像与大雁塔黑白雪景，叠「大雁塔」",
+   "narrative": {
+    "role": "2.20–22.73s 1秒档黑白雪景 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "22.73-23.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "玄奘雕像暖橙调与雪中大雁塔，黑白→暖色转折，叠「大雁塔」",
+   "narrative": {
+    "role": "22.73–29.87s 暖色雪夜灯火 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "23.80-24.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "大唐不夜城雪夜灯火，叠「大唐不夜城」",
+   "narrative": {
+    "role": "22.73–29.87s 暖色雪夜灯火 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_036",
+   "time": "24.80-25.77",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "钟楼雪夜暖光近景，叠「钟鼓楼」",
+   "narrative": {
+    "role": "22.73–29.87s 暖色雪夜灯火 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_037",
+   "time": "25.77-26.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "钟楼环形路口与雪夜车流航拍，叠「钟鼓楼」",
+   "narrative": {
+    "role": "22.73–29.87s 暖色雪夜灯火 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_038",
+   "time": "26.83-27.87",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "钟楼飞檐与雪夜暖灯，叠「钟鼓楼」",
+   "narrative": {
+    "role": "22.73–29.87s 暖色雪夜灯火 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_039",
+   "time": "27.87-28.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "钟鼓楼街巷雪夜行人与亮灯商铺，叠「钟鼓楼」",
+   "narrative": {
+    "role": "22.73–29.87s 暖色雪夜灯火 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_040",
+   "time": "28.93-29.87",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：西安城墙/城楼/大雁塔/钟楼/古寺牌匾/雪松与雪夜街巷的真实建筑透视、斗拱与积雪光影连续，属实拍；左下白色地名标注为后期叠加；离线「待确认 69% + 静帧推拉 12% + 3D 10%」把去饱和黑白调色与 1 秒档快切误判为合成"
+   ],
+   "description": "蓝底金字牌匾（天干闻馨）斜角雪夜特写，叠「钟鼓楼」",
+   "narrative": {
+    "role": "22.73–29.87s 暖色雪夜灯火 + 地名清单",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_041",
+   "time": "29.87-32.87",
+   "label_probs": {
+    "code_render": 1.0
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯图形界面关注卡，无实拍画面；离线判 code_render 正确"
+   ],
+   "description": "抖音关注卡：头像、抖音号 ChenZhuQi1228、搜索按钮与抖音标识",
+   "narrative": {
+    "role": "平台关注卡",
+    "point": "以「永宁门→钟鼓楼」16 个西安地标清单串全片，前 70% 黑白雪景、后 24% 转暖色雪夜灯火"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "",
+  "hook": "",
+  "highlights": [
+   ""
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_03",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_04",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_05",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_06",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
