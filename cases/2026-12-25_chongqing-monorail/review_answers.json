@@ -1,0 +1,1855 @@
+{
+ "by": "研数(全量看图33/33：storyboard+原尺寸3列分组拼图1组+原尺寸2列放大拼图2组；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-12.16",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "暗调楼梯与栏杆钢结构构图，后期叠「暖/冷」对比标注",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "12.16-22.16",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "重庆轻轨高架与城市天际线空镜（等待路人入画的机位）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "22.16-74.68",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "同机位轻轨高架与城市远景，构图线条讲解",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "74.68-85.24",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台建筑框架结构（横平竖直透视）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "85.24-100.76",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "轻轨高架与城市天际线主镜头（山城地貌+轨道同框）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "100.76-113.32",
+   "label_probs": {
+    "live_action": 0.92,
+    "code_render": 0.08
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨高架与城市天际线为真实实拍，手写「LONELY TRAIN」为后期叠加；离线误判为 AI/3D"
+   ],
+   "description": "同机位轻轨实拍叠手写英文标题「LONELY TRAIN」",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "113.32-141.24",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "重庆高楼、桥与轨道同框的都市氛围镜头",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "141.24-144.16",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "列车车身斜切局部实拍（绿色腰线+车窗）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "144.16-148.64",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台列车中景，叠「车身中景」白色标注",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "148.64-154.68",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "列车车身局部特写（绿色标识与红色按钮）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "154.68-160.12",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台列车进站（横平竖直框架构图）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "160.12-161.56",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "固定机位站台列车进站",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "161.56-166.08",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台列车进站，线条简洁有序",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "166.08-173.28",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "同机位列车进站叠「关于越轴」大标题与概念解释",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "173.28-180.08",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "列车即将停稳的中景（进站收束）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "180.08-200.32",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "逆光站台通道，地面石材反光与人物轮廓光",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "200.32-204.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台乘客与指示牌（低机位视平线在胸部以下）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "204.40-208.72",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台换乘指示牌（视平线高过头部）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "208.72-215.68",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台人群穿行与指示牌（高机位）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "215.68-221.44",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台指示牌与人群（高低视平线对比）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "221.44-225.56",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台人群与电子屏（避免构图重复）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "225.56-228.64",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台窗框/门框分割的框架构图",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "228.64-242.60",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "同机位框架构图叠「框架构图」标注",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "242.60-246.88",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站台暖色灯光与上下车乘客",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "246.88-251.04",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站外天桥人物剪影（二分构图）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "251.04-255.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "出站通道顶棚与行人剪影",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "255.40-259.64",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "站外道路与绿树（顺势接站外画面）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "259.64-268.04",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "重庆轻轨、红灯与轨道经典机位（回归主题）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "268.04-272.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "高架轨道俯拍（几何线条）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "272.00-278.88",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "列车进站近景（收束段）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "278.88-289.12",
+   "label_probs": {
+    "code_render": 0.9,
+    "live_action": 0.1
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：整帧接近纯黑，仅底部水印与字幕，属黑场转场；离线误判为 AI/3D"
+   ],
+   "description": "黑场转场",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "289.12-295.48",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆轻轨列车、站台的指示牌/人群/钢结构、城市天际线透视与真实光影连续，底部讲解字幕与「暗/明/疏/密/框架构图」等标注为后期叠加；离线误判为 AI/3D/代码渲染"
+   ],
+   "description": "结尾轻轨与城市天际线（与开篇首尾呼应）",
+   "narrative": {
+    "role": "《山城列车》拉片讲解",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "295.48-298.48",
+   "label_probs": {
+    "code_render": 1.0
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯图形界面关注卡，无实拍画面；离线判 code_render 正确"
+   ],
+   "description": "抖音关注卡：头像、抖音号 neflxin、搜索按钮与抖音标识",
+   "narrative": {
+    "role": "《山城列车》拉片讲解（关注卡）",
+    "point": "以「列车行驶-到站-上下车-出站」逻辑主线串联不同车站实拍"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "",
+  "hook": "",
+  "highlights": [
+   ""
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_03",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_04",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_05",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_06",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_07",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_080",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_088",
+    "kind": ""
+   },
+   {
+    "id": "text_089",
+    "kind": ""
+   },
+   {
+    "id": "text_090",
+    "kind": ""
+   },
+   {
+    "id": "text_091",
+    "kind": ""
+   },
+   {
+    "id": "text_096",
+    "kind": ""
+   },
+   {
+    "id": "text_097",
+    "kind": ""
+   },
+   {
+    "id": "text_099",
+    "kind": ""
+   },
+   {
+    "id": "text_104",
+    "kind": ""
+   },
+   {
+    "id": "text_112",
+    "kind": ""
+   },
+   {
+    "id": "text_113",
+    "kind": ""
+   },
+   {
+    "id": "text_115",
+    "kind": ""
+   },
+   {
+    "id": "text_116",
+    "kind": ""
+   },
+   {
+    "id": "text_117",
+    "kind": ""
+   },
+   {
+    "id": "text_121",
+    "kind": ""
+   },
+   {
+    "id": "text_122",
+    "kind": ""
+   },
+   {
+    "id": "text_126",
+    "kind": ""
+   },
+   {
+    "id": "text_128",
+    "kind": ""
+   },
+   {
+    "id": "text_142",
+    "kind": ""
+   },
+   {
+    "id": "text_143",
+    "kind": ""
+   },
+   {
+    "id": "text_144",
+    "kind": ""
+   },
+   {
+    "id": "text_150",
+    "kind": ""
+   },
+   {
+    "id": "text_151",
+    "kind": ""
+   },
+   {
+    "id": "text_152",
+    "kind": ""
+   },
+   {
+    "id": "text_153",
+    "kind": ""
+   },
+   {
+    "id": "text_154",
+    "kind": ""
+   },
+   {
+    "id": "text_157",
+    "kind": ""
+   },
+   {
+    "id": "text_158",
+    "kind": ""
+   },
+   {
+    "id": "text_159",
+    "kind": ""
+   },
+   {
+    "id": "text_161",
+    "kind": ""
+   },
+   {
+    "id": "text_162",
+    "kind": ""
+   },
+   {
+    "id": "text_163",
+    "kind": ""
+   },
+   {
+    "id": "text_164",
+    "kind": ""
+   },
+   {
+    "id": "text_165",
+    "kind": ""
+   },
+   {
+    "id": "text_160",
+    "kind": ""
+   },
+   {
+    "id": "text_167",
+    "kind": ""
+   },
+   {
+    "id": "text_168",
+    "kind": ""
+   },
+   {
+    "id": "text_169",
+    "kind": ""
+   },
+   {
+    "id": "text_171",
+    "kind": ""
+   },
+   {
+    "id": "text_172",
+    "kind": ""
+   },
+   {
+    "id": "text_170",
+    "kind": ""
+   },
+   {
+    "id": "text_174",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
