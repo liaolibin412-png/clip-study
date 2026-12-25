@@ -1,0 +1,75 @@
+{
+  "case_id": "2026-12-25_xiaolin-ai-edit-system",
+  "title": "@FredTalk 小Lin说风格AI全自动剪辑",
+  "source": "<WORKSPACE>/douyin_7708631326781377792.mp4",
+  "status": "拆解完成(--no-ocr)+抽样看图4/28并入(同行架构验证)",
+  "archived_from": "<WORKSPACE>/out_xiaolin_ai_edit",
+  "source_meta": {
+    "filename": "douyin_7708631326781377792.mp4",
+    "sha256_head": "658d3838ee46f4ccf5dca31935053bec1c6b0ff85a584348e0a7d0d00cd9fc38",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 152.1,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 81% + 3D 渲染 11% + AI 生成视频 4% + 实拍 4%；叠加层：动态贴纸/GIF、图形贴片、静态贴纸（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（5.9s）；声音：人声 + BGM 103.4BPM（待确认，倾向现成曲库配乐） + 可能的音效 24 处（信号候选，待确认）；剪辑包装：贴纸/动图 2 处",
+  "confidence": 0.652,
+  "reviewed_by_human": "QwenWork抽样看图(设计规范面板确认)",
+  "shots": {
+    "count": 28,
+    "avg_duration_s": 5.432,
+    "median_duration_s": 5.084,
+    "min_duration_s": 0.6,
+    "max_duration_s": 15.8,
+    "transitions": {
+      "start": 1,
+      "jump": 4,
+      "flash": 2,
+      "cut": 15,
+      "wipe": 3,
+      "dissolve": 3
+    }
+  },
+  "audio": {
+    "tempo_bpm": 103.4,
+    "tempo_alternatives": [
+      51.7,
+      206.7
+    ],
+    "rms_dbfs": -19.3,
+    "peak_dbfs": -5.7,
+    "silence_ratio": 0.017,
+    "cuts_on_onset_ratio": 0.778,
+    "cuts_on_onset_chance": 0.913,
+    "cuts_on_beat_ratio": 0.222,
+    "cuts_on_beat_chance": 0.186,
+    "beat_synced_edit": false,
+    "sfx_count": 19
+  },
+  "packaging": {
+    "summary_zh": [
+      "另有 1 处疑似贴纸（画面里一块突然变了，可能只是画面内容），需要看图确认",
+      "贴纸/动图 静态贴纸/图片 1 处、动态贴纸/GIF 1 处",
+      "可能的音效卡点（信号候选，待确认）：切镜 1 处",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：静态贴纸/图片 35.8–42.2s、动态贴纸/GIF 35.8–42.2s"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 10
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 5,
+    "audio_sfx_event_count": 19
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
