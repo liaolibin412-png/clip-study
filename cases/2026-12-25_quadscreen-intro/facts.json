@@ -1,0 +1,73 @@
+{
+  "case_id": "2026-12-25_quadscreen-intro",
+  "title": "@剪辑师晓 四分屏vlog开场教程",
+  "source": "<WORKSPACE>/douyin_7700606295727967538.mp4",
+  "status": "拆解完成(--no-ocr)+抽样看图3/49并入(教程类)",
+  "archived_from": "<WORKSPACE>/out_quadscreen_tut",
+  "source_meta": {
+    "filename": "douyin_7700606295727967538.mp4",
+    "sha256_head": "136b67f2d4c5a17da51915298522f50a8a65a392d8c1fc2fd059d286c2f63297",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 256.133,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 58% + 代码/模板渲染 42%（其中 41% 时长有影视片段线索（黑边版式），可能是影视解说或混剪，需看图确认）；叠加层：动态贴纸/GIF、图形贴片（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（12.6s）；声音：人声 + BGM 184.6BPM（待确认，倾向现成曲库配乐） + 可能的音效 13 处（信号候选，待确认）；剪辑包装：贴纸/动图 1 处、可能有 3 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.54,
+  "reviewed_by_human": "QwenWork抽样看图(四分屏成片+界面确认)",
+  "shots": {
+    "count": 49,
+    "avg_duration_s": 5.227,
+    "median_duration_s": 2.633,
+    "min_duration_s": 0.333,
+    "max_duration_s": 29.967,
+    "transitions": {
+      "start": 1,
+      "jump": 41,
+      "blur": 3,
+      "cut": 4
+    }
+  },
+  "audio": {
+    "tempo_bpm": 184.6,
+    "tempo_alternatives": [
+      92.3,
+      369.1
+    ],
+    "rms_dbfs": -19.8,
+    "peak_dbfs": -0.4,
+    "silence_ratio": 0.01,
+    "cuts_on_onset_ratio": 0.792,
+    "cuts_on_onset_chance": 0.928,
+    "cuts_on_beat_ratio": 0.438,
+    "cuts_on_beat_chance": 0.391,
+    "beat_synced_edit": false,
+    "sfx_count": 7
+  },
+  "packaging": {
+    "summary_zh": [
+      "另有 6 处疑似贴纸（画面里一块突然变了，可能只是画面内容），需要看图确认",
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "可能的音效卡点（信号候选，待确认）：贴纸出现 3 处、切镜 1 处",
+      "常驻图层 1 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：动态贴纸/GIF 250.6–256.1s"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 12
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 6,
+    "audio_sfx_event_count": 7
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}

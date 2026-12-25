@@ -1,0 +1,85 @@
+{
+  "case_id": "2026-12-25_wiper-mask",
+  "title": "@叶子剪辑 超火的！蒙版雨刷转场 教程来啦",
+  "source": "<WORKSPACE>/douyin_7617063445413858610.mp4",
+  "status": "完整拆解+抽样看图13/94",
+  "archived_from": "<WORKSPACE>/out_wiper-mask",
+  "source_meta": {
+    "filename": "douyin_7617063445413858610.mp4",
+    "sha256_head": "18107afc8acb3985ff1b3257b31b00e5c9422b2f66fa388dcb158f3ed4dcdaef",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.967,
+    "duration": 269.0,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 84% + 代码/模板渲染 9% + 屏幕录制/截图 4% + 实拍 2% + 3D 渲染 1%；叠加层：花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：界面截图（10.9s）、实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（5.7s）、实拍视频素材（4.9s）；声音：人声 + 可能的音效 72 处（信号候选，待确认）；剪辑包装：字幕 50 句、花字 5 处、文字标注 156 处、贴纸/动图 2 处、可能有 43 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.618,
+  "reviewed_by_human": "研数(抽样看图13/94：storyboard+原尺寸多帧拼图；未全量并入)",
+  "shots": {
+    "count": 94,
+    "avg_duration_s": 2.862,
+    "median_duration_s": 1.203,
+    "min_duration_s": 0.133,
+    "max_duration_s": 47.544,
+    "transitions": {
+      "start": 1,
+      "wipe": 8,
+      "fade": 2,
+      "dissolve": 3,
+      "jump": 25,
+      "zoom": 3,
+      "cut": 48,
+      "blur": 3,
+      "spin": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -14.3,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.26,
+    "cuts_on_onset_ratio": 0.602,
+    "cuts_on_onset_chance": 0.803,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": 25
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 50 句（中部/底部，最多 2 行）：灰字、字高 1.6%；入场：直接出现×17、淡入×3、滑入×2、逐字出现×2、缩放弹出×2；说到关键词时变色",
+      "花字 5 处（青色字、多色/渐变、字号大、棕色字）：「特效」、「ROMANTIC」、「FASHION」、「F」、「ROMANTIC」",
+      "文字标注 156 处（其中 9 个跟着物体移动）：「抖音」、「FASHION」、「The Universe I」、「ROMANTIC」、「抖音」、「抖音号：2732015771」等",
+      "另有 8 处疑似贴纸（画面里一块突然变了，可能只是画面内容），需要看图确认",
+      "贴纸/动图 静态贴纸/图片 2 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 33 处、贴纸出现 6 处、切镜 4 处、字幕出现 2 处、花字出现 2 处",
+      "按台词定位 2 处（换文案时跟着这句话走，不按原秒数放）：花字「特效」 → 「封面」开始前 0.5s、花字「ROMANTIC」 → 「00:001002」开始后 2.2s",
+      "常驻图层 19 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「FASHION」 0.0–262.4s（3 段）、文字标注「The Universe I」 0.0–262.6s（2 段）、文字标注「抖音」 5.1–102.2s（7 段）、文字标注「抖音号：2732015771」 5.1–265.9s（3 段）等"
+    ],
+    "counts": {
+      "text": {
+        "label": 188,
+        "scene": 1653,
+        "subtitle": 50,
+        "huazi": 5
+      },
+      "stickers": 10
+    },
+    "subtitle_cues": 50,
+    "subtitle_mean_chars": 5.6,
+    "subtitle_median_chars": 5.0,
+    "subtitle_max_chars": 23,
+    "sfx_anchored_count": 47,
+    "audio_sfx_event_count": 25
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
