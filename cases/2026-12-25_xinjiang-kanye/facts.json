@@ -1,0 +1,79 @@
+{
+  "case_id": "2026-12-25_xinjiang-kanye",
+  "title": "@Ace.《当神的孩子时隔一年 再踏入新疆》",
+  "source": "<WORKSPACE>/douyin_7720926533019307302.mp4",
+  "status": "完整拆解+全量看图24/24并入(改判0，含7张单帧原尺寸放大)",
+  "archived_from": "<WORKSPACE>/out_xinjiang-kanye",
+  "source_meta": {
+    "filename": "douyin_7720926533019307302.mp4",
+    "sha256_head": "a8308e9a7bbf34906b461bf5b9d026e1e220b13df0ee42c13e076ff9ee2e0d56",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 23.375,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 66% + 实拍 31% + 静态图 + 推拉动效 3%；叠加层：动态贴纸/GIF、文字标注、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（7.2s）；声音：BGM 80.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 14 处（信号候选，待确认）；剪辑包装：文字标注 13 处、贴纸/动图 1 处、可能有 6 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.768,
+  "reviewed_by_human": "研数(全量看图24/24：storyboard+原尺寸3列分组拼图2组+7张单帧放大)",
+  "shots": {
+    "count": 24,
+    "avg_duration_s": 0.974,
+    "median_duration_s": 0.708,
+    "min_duration_s": 0.167,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 18,
+      "blur": 1,
+      "jump": 2,
+      "flash": 1,
+      "wipe": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 80.7,
+    "tempo_alternatives": [
+      40.4,
+      161.5
+    ],
+    "rms_dbfs": -15.2,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.108,
+    "cuts_on_onset_ratio": 0.913,
+    "cuts_on_onset_chance": 0.923,
+    "cuts_on_beat_ratio": 0.13,
+    "cuts_on_beat_chance": 0.138,
+    "beat_synced_edit": false,
+    "sfx_count": 6
+  },
+  "packaging": {
+    "summary_zh": [
+      "文字标注 13 处：「抖音」、「抖音号: Ace._07 A」、「Q Ace.」、「Some day, some」、「Kanye West/PAR」、「抖音号： Ace._07 Q」等",
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 6 处、切镜 5 处",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–5.0s、文字标注「抖音号: Ace._07 A」 0.0–20.1s（2 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 37,
+        "huazi": 1
+      },
+      "stickers": 2
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 8,
+    "audio_sfx_event_count": 6
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

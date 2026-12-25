@@ -1,0 +1,1230 @@
+{
+  "by": "研数(全量看图24/24：storyboard+原尺寸3列分组拼图2组+7张单帧原尺寸放大；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-0.67",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "红底+横幅实拍雪山湖水照片+绿色手写「some day some day」，与 shot_023 红底竖幅框首尾呼应；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "红底+横幅实拍雪山湖水照片+绿色手写「some day some day」，与 shot_023 红底竖幅框首尾呼应",
+      "narrative": {
+        "role": "首尾呼应",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "0.67-2.67",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "雪山云海实拍满屏，青蓝调色+绿色手写歌词；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "雪山云海实拍满屏，青蓝调色+绿色手写歌词",
+      "narrative": {
+        "role": "新疆雪景实拍",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "2.67-3.08",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "羽绒服毛线帽人物雪山实拍，手部扶帽，真实布料与雪地透视；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "羽绒服毛线帽人物雪山实拍，手部扶帽，真实布料与雪地透视",
+      "narrative": {
+        "role": "新疆雪景实拍",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "3.08-3.46",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "雪原中单人远景实拍，对称雪山与雾气；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "雪原中单人远景实拍，对称雪山与雾气",
+      "narrative": {
+        "role": "新疆雪景实拍",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "3.46-4.83",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "异形人像/圆顶轮廓遮罩内嵌套马群实拍照片，外底为雪山雾景，绿色手绘箭头；图形拼贴主导；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "异形人像/圆顶轮廓遮罩内嵌套马群实拍照片，外底为雪山雾景，绿色手绘箭头；图形拼贴主导",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "4.83-5.04",
+      "label_probs": {
+        "code_render": 0.98,
+        "live_action": 0.02
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "纯黑底+蓝色人物抠图小块，0.2s 极短排版转场；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "纯黑底+蓝色人物抠图小块，0.2s 极短排版转场",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "5.04-7.29",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "红底+「a staryy crown」大字镂空填充雪山实拍，下方黑/雪地分割+人物抠图，致敬 Kanye《Runaway》封面美学；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "红底+「a staryy crown」大字镂空填充雪山实拍，下方黑/雪地分割+人物抠图，致敬 Kanye《Runaway》封面美学",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "7.29-7.79",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "连绵雪山群与前景黑色岩石实拍，绿色手写歌词；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "连绵雪山群与前景黑色岩石实拍，绿色手写歌词",
+      "narrative": {
+        "role": "新疆雪景实拍",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "7.79-8.50",
+      "label_probs": {
+        "still_motion": 0.9,
+        "code_render": 0.1
+      },
+      "image_source": "still_motion",
+      "evidence": [
+        "雪山峰岩壁特写静态照片推拉，绿色手写歌词；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "雪山峰岩壁特写静态照片推拉，绿色手写歌词",
+      "narrative": {
+        "role": "新疆雪景实拍",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "8.50-9.25",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "上下红条+横幅雪原公路实拍，绿色手写歌词；红白版式主导；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "上下红条+横幅雪原公路实拍，绿色手写歌词；红白版式主导",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "9.25-9.92",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "枯黄草甸与背影人物实拍，雪地与远山自然层次；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "枯黄草甸与背影人物实拍，雪地与远山自然层次",
+      "narrative": {
+        "role": "新疆雪景实拍",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "9.92-10.62",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "红框矩形画中画嵌入雪石堆实拍，背景虚化雪地，绿色手写歌词；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "红框矩形画中画嵌入雪石堆实拍，背景虚化雪地，绿色手写歌词",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "10.62-12.17",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "雪地碎石与圆形篮筐/铁环实拍，绿色手写歌词；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "雪地碎石与圆形篮筐/铁环实拍，绿色手写歌词",
+      "narrative": {
+        "role": "新疆雪景实拍",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "12.17-13.25",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "举手遮面人物特写实拍，真实手套、护目镜与雪粒；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "举手遮面人物特写实拍，真实手套、护目镜与雪粒",
+      "narrative": {
+        "role": "新疆雪景实拍",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "13.25-13.71",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "红框内嵌两匹黑马雪中实拍照片，外围雪地虚化底；红框画中画排版主导；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "红框内嵌两匹黑马雪中实拍照片，外围雪地虚化底；红框画中画排版主导",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "13.71-14.42",
+      "label_probs": {
+        "code_render": 0.98,
+        "live_action": 0.02
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "红框白底+绿色手写「lay down」纯排版卡；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "红框白底+绿色手写「lay down」纯排版卡",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "14.42-14.79",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "红框白底+绿色手写「lay down」+底部人物剪影与红色地平线渐入；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "红框白底+绿色手写「lay down」+底部人物剪影与红色地平线渐入",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "14.79-14.96",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "红框白底+青红渐变色块+人物剪影+绿色手写「lay down」；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "红框白底+青红渐变色块+人物剪影+绿色手写「lay down」",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "14.96-15.92",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "上下红条+雪原横幅实拍+绿色手写「like God did」，红白版式主导；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "上下红条+雪原横幅实拍+绿色手写「like God did」，红白版式主导",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "15.92-17.79",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "人形异形遮罩内嵌套湖水波纹实拍，背景雪地公路与远山，与 shot_005 同一套异形遮罩手法；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "人形异形遮罩内嵌套湖水波纹实拍，背景雪地公路与远山，与 shot_005 同一套异形遮罩手法",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "17.79-19.17",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "真实雪石海景底+纯红色人物剪影（抠图填色），红蓝对比设计；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "真实雪石海景底+纯红色人物剪影（抠图填色），红蓝对比设计",
+      "narrative": {
+        "role": "红白版式/图形拼贴",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "19.17-19.79",
+      "label_probs": {
+        "live_action": 1.0
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "雪雾路牌与人物正面实拍，绿色手写「Some day」；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "雪雾路牌与人物正面实拍，绿色手写「Some day」",
+      "narrative": {
+        "role": "新疆雪景实拍",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "19.79-20.38",
+      "label_probs": {
+        "code_render": 0.9,
+        "live_action": 0.1
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "红底竖幅雪山湖水实拍照片框+绿色手写「Some day」，与 shot_001 首尾闭环；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "红底竖幅雪山湖水实拍照片框+绿色手写「Some day」，与 shot_001 首尾闭环",
+      "narrative": {
+        "role": "首尾呼应",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "20.38-23.38",
+      "label_probs": {
+        "code_render": 0.98,
+        "live_action": 0.02
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "抖音关注卡（头像+搜索框+来抖音发现更多创作者）；全量原尺寸看图：雪山/人物/马群/湖水/雪石均为真实摄影，红底红框、文字镂空、异形遮罩与绿色手写歌词为后期排版合成；离线 24fps 平台转码 + 平面拼贴版式误判为 AI/3D"
+      ],
+      "description": "抖音关注卡（头像+搜索框+来抖音发现更多创作者）",
+      "narrative": {
+        "role": "结尾关注卡",
+        "point": "Kanye《Runaway》红白歌词美学 + 新疆雪景摄影排版"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "雪原/湖岸/公路多机位实拍照片与短片混合；人物远景、特写与雪山航拍交替",
+      "gear_guess": ""
+    },
+    "lighting": {
+      "lighting_overall": ""
+    },
+    "grade": {
+      "grade_overall": "统一青蓝冷调 + 米白雾面 + 高饱和正红版式色，低对比柔光，Kanye《Runaway》式胶片褪色感"
+    },
+    "editing": {
+      "editing": "平面排版式剪辑：红底/红框/异形遮罩/大字镂空与绿色手写英文歌词交替，纯音乐 80.7BPM 不卡点，靠版式节奏而非节拍推进"
+    },
+    "format": {
+      "format": ""
+    }
+  },
+  "story": {
+    "summary": "@Ace.《当神的孩子时隔一年 再踏入新疆》：23.375s/24镜新疆雪景摄影美学片，用 Kanye《Runaway》的歌词与红白封面配色，把雪山、马群、湖面、人物实拍装进红底画框、大字镂空与异形遮罩里，首尾红底照片框闭环。",
+    "hook": "0–0.67s 正红底色+横幅雪山湖水照片+绿色手写「some day some day」，一帧立住全片视觉规则",
+    "highlights": [
+      "红+青蓝+米白三色封锁与绿色手写歌词贯穿 23 镜，靠版式而非转场特效统一",
+      "shot_005 异形人形/圆顶遮罩套马群、shot_007「a staryy crown」文字镂空填雪山、shot_020 人形遮罩套湖水，三处同族拼贴手法"
+    ]
+  },
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_007",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_015",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_017",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_019",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_021",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_024",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_031",
+        "kind": ""
+      },
+      {
+        "id": "text_032",
+        "kind": ""
+      },
+      {
+        "id": "text_033",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_035",
+        "kind": ""
+      },
+      {
+        "id": "text_036",
+        "kind": ""
+      },
+      {
+        "id": "text_037",
+        "kind": ""
+      },
+      {
+        "id": "text_038",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}
