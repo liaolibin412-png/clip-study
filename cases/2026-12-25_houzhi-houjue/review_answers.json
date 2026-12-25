@@ -1,0 +1,2326 @@
+{
+ "by": "研数(全量看图41/41：storyboard+原尺寸3列分组拼图1组+原尺寸2列放大拼图2组；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-0.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "城市高架桥与车流实拍（0.40s），标题情绪镜头",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "0.40-0.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "车窗/林荫动态掠影实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "0.57-0.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "夜空烟花绽放实拍极速闪切",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "0.73-0.87",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；三角形几何遮罩为后期叠加，内嵌烟花火光为实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "三角形几何遮罩内嵌火光/烟花实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "0.87-1.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "夜空烟花与树影实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "1.00-1.13",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "双人对坐剪影与烟花实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "1.13-2.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "人物剪影与烟花火花实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "2.00-2.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "草地与远处栏杆空镜实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "2.40-3.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "夜色灯光与人群剪影实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "3.00-3.47",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "城市天际线与烟囱/交通干线实拍（含屏幕代码字为OCR误读的栏杆/建筑纹理）",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "3.47-3.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "黄昏城市高楼与街道实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "3.73-4.03",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "车窗边道路与树影流光实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "4.03-4.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "蓝色夜色玻璃幕墙与单点光源实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "4.83-5.53",
+   "label_probs": {
+    "code_render": 0.8,
+    "live_action": 0.2
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：红/黄/黑底色与矩形小窗的平面排版合成，窗内素材仍为烟花/火光/建筑实拍；离线误判为 AI/3D/待确认"
+   ],
+   "description": "红底左右双窗分屏：人物剪影与烟花实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "5.53-5.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "暖黄光柱与灯下街景实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "5.93-6.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "黄光建筑立面与光源实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "6.50-7.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "暗夜火星/光点实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "7.00-7.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "车灯与夜间道路实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "7.40-7.60",
+   "label_probs": {
+    "code_render": 0.8,
+    "live_action": 0.2
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：红/黄/黑底色与矩形小窗的平面排版合成，窗内素材仍为烟花/火光/建筑实拍；离线误判为 AI/3D/待确认"
+   ],
+   "description": "黑底橙红矩形小窗+燃火人物实拍（排版逐层展开）",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "7.60-8.03",
+   "label_probs": {
+    "code_render": 0.8,
+    "live_action": 0.2
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：红/黄/黑底色与矩形小窗的平面排版合成，窗内素材仍为烟花/火光/建筑实拍；离线误判为 AI/3D/待确认"
+   ],
+   "description": "红白竖线+双矩形小窗（燃火人物/建筑实拍）平面排版",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "8.03-8.20",
+   "label_probs": {
+    "code_render": 0.8,
+    "live_action": 0.2
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：红/黄/黑底色与矩形小窗的平面排版合成，窗内素材仍为烟花/火光/建筑实拍；离线误判为 AI/3D/待确认"
+   ],
+   "description": "红底三矩形小窗（燃火人物/建筑/烟花实拍）平面排版",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "8.20-8.73",
+   "label_probs": {
+    "code_render": 0.8,
+    "live_action": 0.2
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：红/黄/黑底色与矩形小窗的平面排版合成，窗内素材仍为烟花/火光/建筑实拍；离线误判为 AI/3D/待确认"
+   ],
+   "description": "黄底四矩形小窗（燃火人物/建筑/烟花/街道实拍）平面排版",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "8.73-9.17",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "雾中栅栏与行人剪影实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "9.17-9.43",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "海边栈桥与远处人群剪影实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "9.43-10.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "深色玻璃幕墙建筑仰拍实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "10.07-10.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；蓝色故障色散为后期叠加，底层建筑为实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "蓝色故障色散效果叠建筑与光斑实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "10.40-10.87",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "黑衣人物剪影与烟花实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "10.87-11.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "手持火花棒燃烧特写实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "11.00-11.37",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "手持火花棒与夜色人物实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "11.37-12.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "火光与暖黄斜射光束实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "12.00-12.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "车内后视镜与绿树倒影实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "12.67-13.17",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "蓝天水面与飞鸟群实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "13.17-13.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "海边栈桥与海面实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "13.40-13.97",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "深蓝墙面与窗内剪影实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "13.97-14.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "浅色地面上的白色海鸥实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_036",
+   "time": "14.93-15.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "逆光火把与强光实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_037",
+   "time": "15.53-16.03",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "绿色打光水面与漂浮黑色物体实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_038",
+   "time": "16.03-16.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "海面波纹与白色浪花实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_039",
+   "time": "16.23-16.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "海浪拍岸与黑色礁石实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_040",
+   "time": "16.50-16.87",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：烟花/火光/城市天际线/车窗/海浪/海鸥/人物剪影透视与光影连续，属实拍；离线 30fps 低照度+调色把实拍误判为 AI/3D/待确认"
+   ],
+   "description": "车内窗框与倒影/绿色树影实拍",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_041",
+   "time": "16.87-19.87",
+   "label_probs": {
+    "code_render": 1.0,
+    "live_action": 0.0
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯图形界面关注卡，无实拍画面；离线误判为 AI/3D/待确认"
+   ],
+   "description": "抖音关注卡：头像、抖音号 And1992zhc、搜索按钮与抖音标识",
+   "narrative": {
+    "role": "0–16.87s「人生是一场巨大的后知后觉」情绪蒙太奇（无对白字幕）+ 16.87–19.87s 关注卡",
+    "point": "以「回望/顿悟」的主观情绪线串接烟花、归途车窗、火光与海浪，19–22 镜四步展开多窗排版形成中段小高潮"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "",
+  "hook": "",
+  "highlights": [
+   ""
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
