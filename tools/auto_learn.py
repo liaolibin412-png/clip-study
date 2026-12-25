@@ -63,7 +63,8 @@ def update_index(case_id: str):
               check=True, capture=True).stdout.strip()
     idx = ROOT / "INDEX.md"
     txt = idx.read_text(encoding="utf-8")
-    if case_id in txt:
+    # 精确匹配案例链接键，避免 '2026-12-25_mask-reverse' 被 '2026-12-25_mask-reverse-intro' 子串误命中
+    if f"[{case_id}](" in txt:
         return "INDEX 已含该案例，跳过"
     lines = txt.splitlines()
     # 找「## 已归档案例」后的表格最后一行，局部插入
