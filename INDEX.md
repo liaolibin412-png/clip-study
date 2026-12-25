@@ -27,6 +27,7 @@
 | [`2026-12-25_breathing-room`](cases/2026-12-25_breathing-room/notes.md) · @小柒教剪辑 什么是剪辑中的呼吸感？ | 35.133s · 1280×720 | 25 | 1.405s | 14 句，均 8.7 字 | 97.5 | False | 研数(全量看图25/25：storyboard+原尺寸多帧拼图；apply-review已并入但改判0个) |
 | [`2026-12-25_wiper-mask`](cases/2026-12-25_wiper-mask/notes.md) · @叶子剪辑 超火的！蒙版雨刷转场 教程来啦 | 269.0s · 1280×720 | 94 | 2.862s | 50 句，均 5.6 字 | None | False | 研数(抽样看图13/94：storyboard+原尺寸多帧拼图；未全量并入) |
 | [`2026-12-25_quadscreen-intro`](cases/2026-12-25_quadscreen-intro/notes.md) · @剪辑师晓 四分屏vlog开场教程 | 256.133s · 1280×720 | 49 | 5.227s | 0 | 184.6 | False | QwenWork抽样看图(四分屏成片+界面确认) |
+| [`2026-12-25_occlusion-cut-tutorial`](cases/2026-12-25_occlusion-cut-tutorial/notes.md) · @想拍电影的跑车 万能旅拍快切转场教程 | 100.901s · 1280×720 | 53 | 1.904s | 0 | 117.5 | False | QwenWork抽样看图(成片演示+界面确认) |
 
 ## 未完成 / 待补跑
 

@@ -1,0 +1,70 @@
+{
+  "case_id": "2026-12-25_occlusion-cut-tutorial",
+  "title": "@想拍电影的跑车 万能旅拍快切转场教程",
+  "source": "<WORKSPACE>/douyin_7647223026865523974.mp4",
+  "status": "拆解完成(--no-ocr)+抽样看图3/53并入(教程类)",
+  "archived_from": "<WORKSPACE>/out_kuaiqie_tut",
+  "source_meta": {
+    "filename": "douyin_7647223026865523974.mp4",
+    "sha256_head": "ba2c4c65a2c8c92b861b1d38461067f81c2f17824710c88731b794df4c82e41d",
+    "width": 1280,
+    "height": 720,
+    "fps": 59.078,
+    "duration": 100.901,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 59% + AI 生成视频 41%（其中 39% 时长实拍还是 AI 待确认：平台转码抹掉了噪声证据，需开 VLM 或让 agent 看图复核）；叠加层：图形贴片（代码/剪辑软件合成）；声音：人声 + BGM 117.5BPM（待确认，倾向现成曲库配乐） + 可能的音效 16 处（信号候选，待确认）；剪辑包装：可能有 1 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.519,
+  "reviewed_by_human": "QwenWork抽样看图(成片演示+界面确认)",
+  "shots": {
+    "count": 53,
+    "avg_duration_s": 1.904,
+    "median_duration_s": 1.051,
+    "min_duration_s": 0.117,
+    "max_duration_s": 13.78,
+    "transitions": {
+      "start": 1,
+      "cut": 13,
+      "jump": 39
+    }
+  },
+  "audio": {
+    "tempo_bpm": 117.5,
+    "tempo_alternatives": [
+      58.7,
+      234.9
+    ],
+    "rms_dbfs": -19.6,
+    "peak_dbfs": -0.1,
+    "silence_ratio": 0.026,
+    "cuts_on_onset_ratio": 0.75,
+    "cuts_on_onset_chance": 0.952,
+    "cuts_on_beat_ratio": 0.173,
+    "cuts_on_beat_chance": 0.132,
+    "beat_synced_edit": false,
+    "sfx_count": 9
+  },
+  "packaging": {
+    "summary_zh": [
+      "另有 2 处疑似贴纸（画面里一块突然变了，可能只是画面内容），需要看图确认",
+      "可能的音效卡点（信号候选，待确认）：切镜 1 处、贴纸出现 1 处"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 8
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 7,
+    "audio_sfx_event_count": 9
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
