@@ -1,0 +1,2586 @@
+{
+ "by": "研数(全量看图43/43：storyboard+原尺寸3列分组拼图3组；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-1.27",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "手持相机取景特写，左下叠双语字幕「我太喜欢这种感觉了 / I really like this feeling.」",
+   "narrative": {
+    "role": "主张句 1：我太喜欢这种感觉了 / 像重新变回小孩子",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "1.27-2.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "行驶车窗外的街景与栏杆动态掠影",
+   "narrative": {
+    "role": "主张句 1：我太喜欢这种感觉了 / 像重新变回小孩子",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "2.93-3.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "红衣旅人探身车窗外伸手（0.30s 快切）",
+   "narrative": {
+    "role": "主张句 1：我太喜欢这种感觉了 / 像重新变回小孩子",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "3.23-3.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "车窗框内当地孩童探脸张望（0.30s）",
+   "narrative": {
+    "role": "主张句 1：我太喜欢这种感觉了 / 像重新变回小孩子",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "3.53-3.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "手举刚捕获的小鱼特写，背后是当地男孩（0.30s）",
+   "narrative": {
+    "role": "主张句 1：我太喜欢这种感觉了 / 像重新变回小孩子",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "3.83-4.17",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "采茶妇女戴头巾笑脸采摘（0.33s）",
+   "narrative": {
+    "role": "主张句 1：我太喜欢这种感觉了 / 像重新变回小孩子",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "4.17-5.90",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "高原湖畔红帐篷与旅人，叠「就像重新变回了小孩子 / like I am a child again.」",
+   "narrative": {
+    "role": "主张句 1：我太喜欢这种感觉了 / 像重新变回小孩子",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "5.90-6.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "洞穴岩石与人物背影暗调镜头（模糊转场）",
+   "narrative": {
+    "role": "主张句 2：对什么都感到好奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "6.57-6.90",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "夜色篝火旁头灯光束（0.33s）",
+   "narrative": {
+    "role": "主张句 2：对什么都感到好奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "6.90-7.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "夜行火把/头灯与橙色火星（0.33s）",
+   "narrative": {
+    "role": "主张句 2：对什么都感到好奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "7.23-8.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "雪山下红帐篷与旅人，叠「对什么都感到好奇 / I am curious about everything.」",
+   "narrative": {
+    "role": "主张句 2：对什么都感到好奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "8.93-9.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "戴眼镜老人近景微笑（0.30s）",
+   "narrative": {
+    "role": "主张句 3：看什么都让人兴奋 / 这便是新鲜感",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "9.23-9.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "户外炉火旁男子添柴（0.30s）",
+   "narrative": {
+    "role": "主张句 3：看什么都让人兴奋 / 这便是新鲜感",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "9.53-9.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "橘猫趴在花纹毯上打盹（0.30s）",
+   "narrative": {
+    "role": "主张句 3：看什么都让人兴奋 / 这便是新鲜感",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "9.83-10.13",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "背包客背面特写，挂满玩偶挂件（0.30s）",
+   "narrative": {
+    "role": "主张句 3：看什么都让人兴奋 / 这便是新鲜感",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "10.13-12.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "中亚风格拱门前旅人张开双臂，叠「看什么都让人兴奋 / and everything is exciting.」",
+   "narrative": {
+    "role": "主张句 3：看什么都让人兴奋 / 这便是新鲜感",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "12.20-12.47",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "当地幼儿笑脸近景（0.27s）",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "12.47-12.77",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "车窗边两名女孩探头大笑（0.30s）",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "12.77-13.03",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "背包客与当地人群同行（0.27s）",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "13.03-15.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "手抚石刻/织物肌理特写，叠「这便是 / Here it is.」",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "15.20-15.63",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "戴宽檐帽旅人回望（模糊转场）",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "15.63-16.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "暮色中伸出的手臂与人群剪影",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "16.20-16.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "室内桌边当地母子与旅人互动",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "16.73-17.27",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "女孩大笑做鬼脸（船/水边）",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "17.27-17.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "帐篷拉链与光斑特写",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "17.83-18.47",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "孩子们举手欢呼合影",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "18.47-19.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "橙色潜水装备与脚蹼特写",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "19.07-19.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "戴泳镜者调整面镜特写",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "19.80-20.30",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "水下气泡与潜水员背影",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "20.30-20.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "水下潜水员与礁石",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "20.80-21.40",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "海龟在浪花中游动（水下/水面）",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "21.40-22.10",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "红衣旅人车内伸手（呼应 shot_003）",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "22.10-22.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "热带椰林与公路远景",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "22.73-23.27",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "树枝下攀爬/悬挂的旅人",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "23.27-23.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "雪山前走扁带（slackline）的人与围观者",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_036",
+   "time": "23.83-24.37",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "崖边多人跳跃剪影",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_037",
+   "time": "24.37-24.60",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "古城巷道背包客背影",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_038",
+   "time": "24.60-24.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "青衣旅人穿行老街巷（运动模糊）",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_039",
+   "time": "24.83-25.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "草地上红衣背包客背影",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_040",
+   "time": "25.20-25.63",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "帐篷里拥抱的旅人",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_041",
+   "time": "25.63-26.10",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "石墙前与当地人握手",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_042",
+   "time": "26.10-26.77",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：真实人物五官/手部/衣着、动物（鱼/猫/海龟）、雪山/洞穴/水下/古城透视与光影连续，属实拍；双语字幕为后期叠加；离线 60% 待确认 + 23% 3D 为像素统计误判"
+   ],
+   "description": "帐篷内红色睡袋中的旅人（收束）",
+   "narrative": {
+    "role": "无字幕纯感官快切蒙太奇",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_043",
+   "time": "26.77-29.72",
+   "label_probs": {
+    "code_render": 1.0
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯图形界面关注卡，无实拍画面；离线判 code_render 正确"
+   ],
+   "description": "抖音关注卡：头像、抖音号 ahua613、搜索按钮与抖音标识",
+   "narrative": {
+    "role": "平台关注卡",
+    "point": "以「感官被打开」的主观体验为线索，用不同地域/场景的感官瞬间（触、视、听、动）串全片"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "",
+  "hook": "",
+  "highlights": [
+   ""
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_03",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_04",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_05",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_06",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

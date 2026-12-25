@@ -1,0 +1,81 @@
+{
+  "case_id": "2026-12-25_ahua-senses",
+  "title": "@ahua《“这种感觉，是其他任何东西都给不了的。感官被打开的瞬间，就是我的旅行之最”》",
+  "source": "<WORKSPACE>/douyin_7717290265899207976.mp4",
+  "status": "完整拆解+全量看图复核43/43(apply-review已并入)",
+  "archived_from": "<WORKSPACE>/out_ahua-senses",
+  "source_meta": {
+    "filename": "douyin_7717290265899207976.mp4",
+    "sha256_head": "c2c4698bc3b2dd38bff2099d18a95fdd40b1dd2a2ea14830f5f049aace69051e",
+    "width": 720,
+    "height": 720,
+    "fps": 57.072,
+    "duration": 29.717,
+    "aspect_ratio": "1:1",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 83% + 代码/模板渲染 10% + AI 生成视频 7%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（24.6s）；声音：BGM 161.5BPM（待确认，倾向现成曲库配乐） + 可能的音效 17 处（信号候选，待确认）；剪辑包装：字幕 23 句、花字 2 处、文字标注 11 处、贴纸/动图 6 处、可能有 13 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.794,
+  "reviewed_by_human": "研数：全量43/43(storyboard+原尺寸3列分组拼图3组)",
+  "shots": {
+    "count": 43,
+    "avg_duration_s": 0.691,
+    "median_duration_s": 0.533,
+    "min_duration_s": 0.233,
+    "max_duration_s": 2.95,
+    "transitions": {
+      "start": 1,
+      "cut": 40,
+      "blur": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 161.5,
+    "tempo_alternatives": [
+      80.7,
+      323.0
+    ],
+    "rms_dbfs": -12.3,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.089,
+    "cuts_on_onset_ratio": 0.833,
+    "cuts_on_onset_chance": 0.924,
+    "cuts_on_beat_ratio": 0.262,
+    "cuts_on_beat_chance": 0.198,
+    "beat_synced_edit": false,
+    "sfx_count": 11
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 23 句（底部/顶部，最多 2 行）：黑字、字高 4.2%；入场：直接出现×17、缩放弹出×1",
+      "花字 2 处（字号大、多色/渐变）：「抖音」、「抖音」",
+      "文字标注 11 处：「Q ahua」、「抖音」、「Q ahua」、「Q ahua」、「Q ahua」、「H11111」等",
+      "贴纸/动图 动态贴纸/GIF 6 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 8 处、字幕出现 3 处、切镜 2 处、贴纸出现 2 处",
+      "按台词定位 1 处（换文案时跟着这句话走，不按原秒数放）：花字「抖音」 → 「我太喜欢这种感觉了」开始后 0.5s",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：花字「抖音」 0.5–26.8s（3 段）、文字标注「抖音号: ahua513 Q」 12.0–24.1s"
+    ],
+    "counts": {
+      "text": {
+        "subtitle": 23,
+        "huazi": 3,
+        "label": 15,
+        "scene": 1
+      },
+      "stickers": 6
+    },
+    "subtitle_cues": 23,
+    "subtitle_mean_chars": 13.7,
+    "subtitle_median_chars": 11,
+    "subtitle_max_chars": 36,
+    "sfx_anchored_count": 6,
+    "audio_sfx_event_count": 11
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
