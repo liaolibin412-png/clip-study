@@ -1,0 +1,83 @@
+{
+  "case_id": "2026-12-25_shanhe-hike",
+  "title": "@索以出发《山河｜信号越少，世界越广》（HUAWEI WATCH Ultimate 2 品牌广告）",
+  "source": "<WORKSPACE>/douyin_7701298895925693730.mp4",
+  "status": "完整拆解+全量看图复核57/57(apply-review已并入)",
+  "archived_from": "<WORKSPACE>/out_shanhe-hike",
+  "source_meta": {
+    "filename": "douyin_7701298895925693730.mp4",
+    "sha256_head": "b0d1c348b946ace46ec50015219c13c91c6c642f630684d3fd4a510a41fe2fc6",
+    "width": 1558,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 151.433,
+    "aspect_ratio": "1558:720",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 86% + 代码/模板渲染 8% + AI 生成视频 3% + 3D 渲染 3%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（129.8s）；声音：BGM 114.8BPM（待确认，倾向现成曲库配乐） + 可能的音效 28 处（信号候选，待确认）；剪辑包装：字幕 24 句、花字 6 处、文字标注 105 处、贴纸/动图 2 处、可能有 22 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.747,
+  "reviewed_by_human": "研数：全量57/57(storyboard+原尺寸3列分组拼图1组+原尺寸2列放大拼图3组)",
+  "shots": {
+    "count": 57,
+    "avg_duration_s": 2.657,
+    "median_duration_s": 1.8,
+    "min_duration_s": 0.133,
+    "max_duration_s": 18.9,
+    "transitions": {
+      "start": 1,
+      "cut": 52,
+      "dissolve": 1,
+      "jump": 2,
+      "flash": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 114.8,
+    "tempo_alternatives": [
+      57.4,
+      229.7
+    ],
+    "rms_dbfs": -18.9,
+    "peak_dbfs": -1.4,
+    "silence_ratio": 0.017,
+    "cuts_on_onset_ratio": 0.964,
+    "cuts_on_onset_chance": 1.0,
+    "cuts_on_beat_ratio": 0.286,
+    "cuts_on_beat_chance": 0.256,
+    "beat_synced_edit": false,
+    "sfx_count": 2
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 24 句（中部/底部/顶部，最多 3 行）：灰字、字高 4.0%；入场：直接出现×17、滑入×2、缩放弹出×1、逐字出现×1",
+      "花字 6 处（字号大、倾斜、多色/渐变、蓝色字、弹出入场）：「AM」、「120」、「Q索以出发」、「Q索以出发」、「Q索以出发」、「Q 索以出发」",
+      "文字标注 105 处（其中 16 个跟着物体移动）：「抖音号: suovision」、「Q索以出发」、「你是否也曾发现」、「抖音号: suovision」、「Q索以出发」、「信号越少世界越广」等",
+      "贴纸/动图 静态贴纸/图片 1 处、动态贴纸/GIF 1 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 20 处、贴纸出现 1 处、花字出现 1 处、切镜 1 处",
+      "按台词定位 4 处（换文案时跟着这句话走，不按原秒数放）：文字标注「消息」 → 「无网环境下支持发送最长10秒语音消息」开始后 0.9s，对上「消息」、文字标注「新建消息」 → 「无网环境下支持发送最长10秒语音消息」开始后 2.0s，对上「消息」、花字「AM」 → 「*具体情况以医生诊断结果为准」开始后 1.8s等",
+      "常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音号: suovision」 5.0–55.6s、文字标注「Q索以出发」 5.0–148.4s（9 段）、静态贴纸/图片 34.3–40.6s、动态贴纸/GIF 137.1–141.2s"
+    ],
+    "counts": {
+      "text": {
+        "subtitle": 24,
+        "label": 117,
+        "scene": 17,
+        "huazi": 6
+      },
+      "stickers": 2
+    },
+    "subtitle_cues": 24,
+    "subtitle_mean_chars": 12.0,
+    "subtitle_median_chars": 12.5,
+    "subtitle_max_chars": 42,
+    "sfx_anchored_count": 26,
+    "audio_sfx_event_count": 2
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
