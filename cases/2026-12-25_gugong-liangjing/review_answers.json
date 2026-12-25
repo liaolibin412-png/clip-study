@@ -1,0 +1,2372 @@
+{
+ "by": "研数(全量看图43/43：storyboard+原尺寸3列分组拼图1组+原尺寸2列放大拼图3组；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-1.18",
+   "label_probs": {
+    "code_render": 0.9,
+    "live_action": 0.1
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：黑底竖缝与英文小字的图形开场，无实拍画面；离线误判为 AI/3D/待确认"
+   ],
+   "description": "黑底竖缝+英文「Welcome to the...」图形开场",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "1.18-1.58",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "浅色故宫角楼剪影淡入",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "1.58-2.22",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "故宫屋檐与竖排彩绘琉璃构件实拍特写",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "2.22-3.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "红底藻井圆形龙纹实拍特写",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "3.00-4.44",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；红色「故宫」大字与「上下五千年/紫禁城/太和门/北京中轴线/明清两朝」信息标注为后期叠加；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "太和殿正面全景实拍，叠红色「故宫」大字与「上下五千年/紫禁城/太和门/北京中轴线/明清两朝」信息标注",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "4.44-4.60",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；红色「故宫」大字与「上下五千年/紫禁城/太和门/北京中轴线/明清两朝」信息标注为后期叠加；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "树影光斑投在暗墙上的实拍，叠红色「故宫」大字",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "4.60-4.78",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；红色「故宫」大字与「上下五千年/紫禁城/太和门/北京中轴线/明清两朝」信息标注为后期叠加；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "故宫屋脊逆光实拍，叠红色「故宫」大字",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "4.78-4.94",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；红色「故宫」大字与「上下五千年/紫禁城/太和门/北京中轴线/明清两朝」信息标注为后期叠加；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "太和门/屋檐与游客实拍，叠红色「故宫」大字",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "4.94-5.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "金黄琉璃瓦顶与银杏树实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "5.80-6.78",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "雾中广场与行人剪影极简实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "6.78-6.94",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "长春宫牌匾实拍（蓝底金字+满文）",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "6.94-7.10",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "景仁宫牌匾实拍（蓝底金字+满文）",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "7.10-7.28",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "贞度门牌匾实拍（红底金字）",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "7.28-7.44",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "太和殿牌匾实拍（蓝底金字+满文）",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "7.44-7.60",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "顺贞门牌匾实拍（粉底金字+满文）",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "7.60-7.74",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "养心殿牌匾实拍（褐底金字+满文）",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "7.74-7.88",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "储秀宫/延禧宫牌匾实拍（蓝底金字+满文）",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "7.88-9.90",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "中轴日落暖光长镜",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "9.90-10.38",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "汉服情侣在宫墙前合影实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "10.38-10.88",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "汉服情侣与游客在银杏下合影实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "10.88-11.38",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "屋檐逆光星芒实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "11.38-12.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "树影光斑暗调实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "12.00-12.88",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "红墙与宫檐一角实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "12.88-13.38",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "宫门与石狮实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "13.38-13.74",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "石雕护栏与红墙实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "13.74-13.98",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "红墙夹道光影实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "13.98-15.22",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "藻井圆形金龙实拍特写",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "15.22-15.70",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "故宫角楼屋檐与游客实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "15.70-17.26",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "宫墙夹道横向滑移实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "17.26-19.44",
+   "label_probs": {
+    "code_render": 0.9,
+    "live_action": 0.1
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：红底大字「西角楼/北楼」内嵌圆形角楼实拍照片，呈现形态为平面排版合成、内嵌素材仍是真实摄影；离线误判为 AI/3D/待确认"
+   ],
+   "description": "红底「西角楼/北楼」大字+圆形角楼照片平面排版卡（上下五千年/故宫角楼）",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "19.44-19.84",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "白亭与行人实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "19.84-20.80",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "灰瓦广场与独行者剪影实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "20.80-21.54",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "故宫屋脊群与飞鸟实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "21.54-21.78",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "金黄琉璃瓦与蓝天实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "21.78-21.98",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "红墙琉璃门钉实拍特写",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_036",
+   "time": "21.98-22.18",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "黄墙嵌彩绘琉璃花饰实拍特写",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_037",
+   "time": "22.18-22.38",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "藻井金龙俯拍实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_038",
+   "time": "22.38-22.84",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "藻井金龙推近实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_039",
+   "time": "22.84-23.08",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "宫门内游客举手机拍摄实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_040",
+   "time": "23.08-23.58",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "太和殿正面与人群剪影实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_041",
+   "time": "23.58-23.94",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "红墙运动模糊横向甩镜实拍",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_042",
+   "time": "23.94-25.48",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：故宫琉璃瓦、牌匾满汉文字、藻井金龙、宫门门钉与游客汉服人物光影透视连续，属实拍；离线高饱和红墙/琉璃纹样与 50fps 转码把实拍误判为 AI/3D"
+   ],
+   "description": "太和殿全景与游客实拍（结尾情绪镜）",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_043",
+   "time": "25.48-28.44",
+   "label_probs": {
+    "code_render": 1.0,
+    "live_action": 0.0
+   },
+   "image_source": "code_render",
+   "evidence": [
+    "全量原尺寸看图：纯图形界面关注卡，无实拍画面；离线误判为 AI/3D/待确认"
+   ],
+   "description": "抖音关注卡：头像、抖音号 72912768061、搜索按钮与抖音标识",
+   "narrative": {
+    "role": "《两京十五日》式故宫章回体开场→牌匾快切→人文实拍→藻井收束",
+    "point": "以「上下五千年/紫禁城」的历史纵深文字线索串联 0.14–0.18s 连续 7 块宫匾快切与建筑特写"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "",
+  "hook": "",
+  "highlights": [
+   ""
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   },
+   {
+    "id": "sticker_02",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
