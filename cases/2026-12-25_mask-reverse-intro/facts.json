@@ -1,0 +1,75 @@
+{
+  "case_id": "2026-12-25_mask-reverse-intro",
+  "title": "@阿松剪辑 蒙版倒放做Vlog片头教程",
+  "source": "<WORKSPACE>/douyin_7704996922104286464.mp4",
+  "status": "拆解完成(--no-ocr)+抽样看图并入(教程类)",
+  "archived_from": "<WORKSPACE>/out_mask_reverse_tut",
+  "source_meta": {
+    "filename": "douyin_7704996922104286464.mp4",
+    "sha256_head": "74ad4392a4f074d4d029104c6404242d2e8ac042830d123bca3cd12a85ad1b5e",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 274.0,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 57% + AI 生成视频 38% + 3D 渲染 4% + 实拍 1%（其中 35% 时长实拍还是 AI 待确认：平台转码抹掉了噪声证据，需开 VLM 或让 agent 看图复核）；叠加层：动态贴纸/GIF、图形贴片（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（4.0s）；声音：人声 + BGM 107.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 35 处（信号候选，待确认）；剪辑包装：贴纸/动图 2 处",
+  "confidence": 0.521,
+  "reviewed_by_human": "QwenWork抽样看图(屏幕录制界面确认)",
+  "shots": {
+    "count": 70,
+    "avg_duration_s": 3.914,
+    "median_duration_s": 2.083,
+    "min_duration_s": 0.267,
+    "max_duration_s": 25.133,
+    "transitions": {
+      "start": 1,
+      "cut": 19,
+      "glitch": 1,
+      "blur": 1,
+      "flash": 4,
+      "jump": 44
+    }
+  },
+  "audio": {
+    "tempo_bpm": 107.7,
+    "tempo_alternatives": [
+      53.8,
+      215.3
+    ],
+    "rms_dbfs": -16.0,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.01,
+    "cuts_on_onset_ratio": 0.899,
+    "cuts_on_onset_chance": 0.93,
+    "cuts_on_beat_ratio": 0.159,
+    "cuts_on_beat_chance": 0.11,
+    "beat_synced_edit": false,
+    "sfx_count": 30
+  },
+  "packaging": {
+    "summary_zh": [
+      "另有 1 处疑似贴纸（画面里一块突然变了，可能只是画面内容），需要看图确认",
+      "贴纸/动图 动态贴纸/GIF 2 处",
+      "可能的音效卡点（信号候选，待确认）：切镜 4 处",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：动态贴纸/GIF 12.2–15.4s、动态贴纸/GIF 12.2–15.4s"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 11
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 5,
+    "audio_sfx_event_count": 30
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}

@@ -29,6 +29,7 @@
 | [`2026-12-25_quadscreen-intro`](cases/2026-12-25_quadscreen-intro/notes.md) · @剪辑师晓 四分屏vlog开场教程 | 256.133s · 1280×720 | 49 | 5.227s | 0 | 184.6 | False | QwenWork抽样看图(四分屏成片+界面确认) |
 | [`2026-12-25_occlusion-cut-tutorial`](cases/2026-12-25_occlusion-cut-tutorial/notes.md) · @想拍电影的跑车 万能旅拍快切转场教程 | 100.901s · 1280×720 | 53 | 1.904s | 0 | 117.5 | False | QwenWork抽样看图(成片演示+界面确认) |
 | [`2026-12-25_xiaolin-ai-edit-system`](cases/2026-12-25_xiaolin-ai-edit-system/notes.md) · @FredTalk 小Lin说风格AI全自动剪辑 | 152.1s · 1280×720 | 28 | 5.432s | 0 | 103.4 | False | QwenWork抽样看图(设计规范面板确认) |
+| [`2026-12-25_mask-reverse-intro`](cases/2026-12-25_mask-reverse-intro/notes.md) · @阿松剪辑 蒙版倒放做Vlog片头教程 | 274.0s · 1280×720 | 70 | 3.914s | 0 | 107.7 | False | QwenWork抽样看图(屏幕录制界面确认) |
 
 ## 未完成 / 待补跑
 
