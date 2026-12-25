@@ -49,7 +49,7 @@ def git(*args, check=True):
 
 
 def token():
-    p = subprocess.run(["git", "credential", "fill"],
+    p = subprocess.run([_git_exe(), "credential", "fill"],
                        input="protocol=https\nhost=github.com\n\n",
                        text=True, capture_output=True)
     d = dict(l.split("=", 1) for l in p.stdout.splitlines() if "=" in l)
@@ -69,7 +69,7 @@ def api(method, path, body, tok):
 
 
 def has_object(sha):
-    return subprocess.run(["git", "cat-file", "-e", sha + "^{commit}"],
+    return subprocess.run([_git_exe(), "cat-file", "-e", sha + "^{commit}"],
                           cwd=ROOT, capture_output=True).returncode == 0
 
 
