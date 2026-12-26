@@ -1,0 +1,83 @@
+{
+  "case_id": "2026-12-26_lizhi-xuanchuan",
+  "title": "杜导来啦《励志宣传片》(金句排比年终总结开场示范)",
+  "source": "<WORKSPACE>/douyin_7719866802738729913.mp4",
+  "status": "抽样看图复核10/62，未全量并入",
+  "archived_from": "<WORKSPACE>/out_lizhi-xuanchuan",
+  "source_meta": {
+    "filename": "douyin_7719866802738729913.mp4",
+    "sha256_head": "35cf633c5d9ef5f90ed38909064c02c483abbb626c95cddd17c9f9429cf96ca1",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 90.44,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：AI 生成视频 34% + 实拍 22% + 3D 渲染 20% + 代码/模板渲染 19% + 静态图 + 推拉动效 5%（其中 42% 时长实拍还是 AI 证据不足，待确认）；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（12.6s）、实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（6.9s）；声音：BGM 139.7BPM（待确认，倾向现成曲库配乐） + 音效 3 处；剪辑包装：字幕 18 句、花字 13 处、文字标注 62 处、贴纸/动图 5 处、1 个音效卡在文字/贴纸出现上",
+  "confidence": 0.571,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 62,
+    "avg_duration_s": 1.459,
+    "median_duration_s": 1.16,
+    "min_duration_s": 0.12,
+    "max_duration_s": 4.16,
+    "transitions": {
+      "start": 1,
+      "cut": 51,
+      "flash": 1,
+      "blur": 2,
+      "jump": 6,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 139.7,
+    "tempo_alternatives": [
+      69.8,
+      279.3
+    ],
+    "rms_dbfs": -17.9,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.057,
+    "cuts_on_onset_ratio": 0.869,
+    "cuts_on_onset_chance": 1.0,
+    "cuts_on_beat_ratio": 0.295,
+    "cuts_on_beat_chance": 0.258,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 18 句（中部，最多 1 行）：灰字、关键词灰色高亮、字高 4.4%；入场：直接出现×6、缩放弹出×4、滑入×3、淡入×2、逐字出现×2",
+      "花字 13 处（字号大、蓝色字、多色/渐变、弹出入场、粗描边、红色字、倾斜、棕色字、橙色字）：「Q杜导来啦」、「GeekDirector」、「Staff」、「away when the 」、「915.2」、「Q杜导来啦」等",
+      "文字标注 62 处（其中 2 个跟着物体移动）：「A FILM BY Geek」、「GeekDirector」、「光」、「Q杜导来啦」、「Neon lights fl」、「哪束光照亮前行方向」等",
+      "贴纸/动图 动态贴纸/GIF 4 处、静态贴纸/图片 1 处",
+      "音效卡点：切镜 1 处、字幕出现 1 处",
+      "按台词定位 6 处（换文案时跟着这句话走，不按原秒数放）：花字「Staff」 → 「The crowd is hurry」开始后 1.3s、花字「away when the 」 → 「The crowd is hurry」开始后 1.7s、动态贴纸/GIF → 「The city's pulse n」开始后 0.4s等",
+      "常驻图层 9 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「A FILM BY Geek」 0.5–83.6s（6 段）、文字标注「Q杜导来啦」 5.0–83.1s（6 段）、动态贴纸/GIF 12.6–14.9s、动态贴纸/GIF 12.6–14.9s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 79,
+        "huazi": 13,
+        "subtitle": 18,
+        "scene": 5
+      },
+      "stickers": 5
+    },
+    "subtitle_cues": 18,
+    "subtitle_mean_chars": 17.7,
+    "subtitle_median_chars": 7.5,
+    "subtitle_max_chars": 75,
+    "sfx_anchored_count": 24,
+    "audio_sfx_event_count": 6
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
