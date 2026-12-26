@@ -1,0 +1,78 @@
+{
+  "case_id": "2026-12-26_dianyinggan-vlog",
+  "title": "无忧岛里《旅行如何拍出电影感VLOG》(预告片式开场教学)",
+  "source": "<WORKSPACE>/douyin_7711176076277687781.mp4",
+  "status": "抽样看图复核10/52，未全量并入",
+  "archived_from": "<WORKSPACE>/out_dianyinggan-vlog",
+  "source_meta": {
+    "filename": "douyin_7711176076277687781.mp4",
+    "sha256_head": "91e0dd7d622f4b23580fdfe88046ebd8590109503100fea8fd364a687d1cba68",
+    "width": 1280,
+    "height": 720,
+    "fps": 48.108,
+    "duration": 30.66,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 56% + 实拍 18% + 代码/模板渲染 13% + 3D 渲染 7% + 静态图 + 推拉动效 5% + 静帧停留 1%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（13.8s）、实拍视频素材（5.6s）；剪辑卡在音乐节拍上；声音：人声 + BGM 110.0BPM（待确认，倾向现成曲库配乐）；剪辑包装：字幕 7 句、花字 1 处、文字标注 35 处、贴纸/动图 6 处",
+  "confidence": 0.636,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 52,
+    "avg_duration_s": 0.59,
+    "median_duration_s": 0.54,
+    "min_duration_s": 0.16,
+    "max_duration_s": 3.2,
+    "transitions": {
+      "start": 1,
+      "cut": 51
+    }
+  },
+  "audio": {
+    "tempo_bpm": 110.0,
+    "tempo_alternatives": [
+      55.0,
+      219.9
+    ],
+    "rms_dbfs": -15.8,
+    "peak_dbfs": -0.4,
+    "silence_ratio": 0.083,
+    "cuts_on_onset_ratio": 0.922,
+    "cuts_on_onset_chance": 0.995,
+    "cuts_on_beat_ratio": 0.569,
+    "cuts_on_beat_chance": 0.214,
+    "beat_synced_edit": true,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 7 句（顶部，最多 3 行）：黄字、字高 5.0%；入场：直接出现×3、逐字出现×1",
+      "花字 1 处（字号大、橙色字、多色/渐变）：「电影」",
+      "文字标注 35 处（其中 2 个跟着物体移动）：「旅行如何拍出」、「电影感VL」、「电影感VLOG」、「Tips1:」、「Tips2:」、「Tips3:」等",
+      "贴纸/动图 动态贴纸/GIF 6 处",
+      "按台词定位 6 处（换文案时跟着这句话走，不按原秒数放）：文字标注「抖音号：785769339」 → 「抖音号：785769339 Q 无忧」说完后 0.4s，对上「抖音号785769339」、文字标注「Q 无忧岛里Carefree」 → 「抖音号：785769339 Q 无忧」说完后 0.4s，对上「q无忧岛里carefreeisland」、文字标注「(行走、奔跑、玩耍、眺望、感」 → 「拍摄人物所处自然环境里的状态 (行走」开始后 0.0s，对上「行走奔跑玩耍眺望感受等」等",
+      "常驻图层 10 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「拍摄和自然相关的动态空镜头 」 4.7–8.7s、文字标注「(光影、水波、火焰、风吹动草」 4.7–8.7s、文字标注「Tips1:」 5.0–16.7s（3 段）、文字标注「抖音」 5.0–27.6s等"
+    ],
+    "counts": {
+      "text": {
+        "subtitle": 7,
+        "label": 43,
+        "huazi": 1,
+        "scene": 1
+      },
+      "stickers": 6
+    },
+    "subtitle_cues": 7,
+    "subtitle_mean_chars": 22.6,
+    "subtitle_median_chars": 28,
+    "subtitle_max_chars": 35,
+    "sfx_anchored_count": 11,
+    "audio_sfx_event_count": 3
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
