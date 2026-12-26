@@ -79,6 +79,7 @@
 | [`2026-12-26_huiqie-jiqiao`](cases/2026-12-26_huiqie-jiqiao/notes.md) �� ��ӳ�������������ػ��м��ɡ�(������΢��ѧ) | 27.2s �� 1280��720 | 15 | 1.813s | 16 �䣬�� 8.8 �� | 136.0 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_jingmaishan-dianyinggan`](cases/2026-12-26_jingmaishan-dianyinggan/notes.md) �� ɽ���Ρ��´����´� ���������ڡ�(����ɽ+��鰵��) | 125.726s �� 960��720 | 88 | 1.429s | 3 �䣬�� 8 �� | 129.2 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_shijian-shiyongyi`](cases/2026-12-26_shijian-shiyongyi/notes.md) �� ʧ�ص�������ʱ���Ǹ�ӹҽ��(�վ���������Ƭ) | 23.767s �� 1280��720 | 56 | 0.424s | 3 �䣬�� 16.7 �� | 139.7 | False | QwenWork(������ͼ����) |
+| [`2026-12-26_xingfu-wenti`](cases/2026-12-26_xingfu-wenti/notes.md) �� �|��ThonTs������ʲô���Ҹ�����(˫��������) | 38.333s �� 1280��720 | 17 | 2.255s | 9 �䣬�� 7.9 �� | 103.4 | False | QwenWork(������ͼ����) |
 
 ## 未完成 / 待补跑
 

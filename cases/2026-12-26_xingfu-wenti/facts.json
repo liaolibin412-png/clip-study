@@ -1,0 +1,81 @@
+{
+  "case_id": "2026-12-26_xingfu-wenti",
+  "title": "東治ThonTs《到底什么是幸福？》(双语金句旅拍)",
+  "source": "<WORKSPACE>/douyin_7710929960411712783.mp4",
+  "status": "抽样看图复核7/17，未全量并入",
+  "archived_from": "<WORKSPACE>/out_xingfu-wenti",
+  "source_meta": {
+    "filename": "douyin_7710929960411712783.mp4",
+    "sha256_head": "a731e9159f6464314d171777e16966df12e35fcc891a1702d80677a73c97826d",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 38.333,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 56% + 实拍 36% + 代码/模板渲染 9%；叠加层：动态贴纸/GIF、花字、文字标注、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（15.3s）、实拍视频素材（13.7s）；声音：人声 + BGM 103.4BPM（AI 生成音乐） + 音效 3 处；剪辑包装：字幕 9 句、花字 6 处、文字标注 22 处、贴纸/动图 2 处、2 个音效卡在文字/贴纸出现上",
+  "confidence": 0.619,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 17,
+    "avg_duration_s": 2.255,
+    "median_duration_s": 2.1,
+    "min_duration_s": 0.467,
+    "max_duration_s": 4.067,
+    "transitions": {
+      "start": 1,
+      "cut": 13,
+      "jump": 2,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 103.4,
+    "tempo_alternatives": [
+      51.7,
+      206.7
+    ],
+    "rms_dbfs": -21.1,
+    "peak_dbfs": -2.0,
+    "silence_ratio": 0.072,
+    "cuts_on_onset_ratio": 0.812,
+    "cuts_on_onset_chance": 0.893,
+    "cuts_on_beat_ratio": 0.188,
+    "cuts_on_beat_chance": 0.204,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 9 句（底部，最多 1 行）：白字、白描边、字高 5.8%；入场：淡入×3、直接出现×2、滑入×1、缩放弹出×1；说到关键词时变色",
+      "花字 6 处（字号大、青色字、多色/渐变、红色字、蓝色字、弹出入场、橙色字）：「抖音号: gyebdzcr1」、「Q 東治ThonTs」、「TONA」、「Q 東治ThonTs」、「Q東治ThonTs」、「Q東治ThonTs」",
+      "文字标注 22 处（其中 1 个跟着物体移动）：「抖音」、「DAY'S DIARY」、「你知道嘛，人生是一场旅行」、「you kno life i」、「抖音」、「抖音号: gyebdzcr1」等",
+      "贴纸/动图 动态贴纸/GIF 2 处",
+      "音效卡点：文字标注出现 2 处、切镜 1 处",
+      "按台词定位 5 处（换文案时跟着这句话走，不按原秒数放）：动态贴纸/GIF → 「专注你自己的人生」说完后 0.4s、动态贴纸/GIF → 「专注你自己的人生」说完后 0.4s、花字「Q 東治ThonTs」 → 「而不是过多关注別人」开始后 0.0s等",
+      "常驻图层 6 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–35.4s（2 段）、花字「抖音号: gyebdzcr1」 0.0–35.1s（2 段）、文字标注「你知道嘛，人生是一场旅行」 1.5–4.6s、文字标注「Q 東治ThonTs」 13.0–33.6s（3 段）等"
+    ],
+    "counts": {
+      "text": {
+        "label": 28,
+        "huazi": 6,
+        "subtitle": 9,
+        "scene": 1
+      },
+      "stickers": 2
+    },
+    "subtitle_cues": 9,
+    "subtitle_mean_chars": 7.9,
+    "subtitle_median_chars": 9,
+    "subtitle_max_chars": 10,
+    "sfx_anchored_count": 17,
+    "audio_sfx_event_count": 3
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
