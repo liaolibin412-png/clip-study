@@ -1,0 +1,82 @@
+{
+  "case_id": "2026-12-26_shijianxian-fenxiang",
+  "title": "杜导来啦《剪辑之道时间线分享》(工程时间线教学)",
+  "source": "<WORKSPACE>/douyin_7723175437408631481.mp4",
+  "status": "抽样看图复核9/103，未全量并入；降内存拆解，音轨降级",
+  "archived_from": "<WORKSPACE>/out_shijianxian-fenxiang",
+  "source_meta": {
+    "filename": "douyin_7723175437408631481.mp4",
+    "sha256_head": "81a8c6bca1502ad4c067d7dc9cca79bcb3299979b5a242b2a95c7320177449e8",
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "duration": 107.0,
+    "aspect_ratio": "9:16",
+    "has_audio": true
+  },
+  "verdict": "混合制作：屏幕录制/截图 54% + AI 生成视频 26% + 代码/模板渲染 8% + 实拍 7% + 3D 渲染 5%；叠加层：文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：界面截图（49.6s）、录屏素材（29.6s）、实拍视频素材（8.0s）；声音：BGM 178.2BPM（待确认，倾向现成曲库配乐） + 可能的音效 61 处（信号候选，待确认）；剪辑包装：字幕 55 句、花字 1 处、文字标注 75 处、可能有 32 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.418,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 103,
+    "avg_duration_s": 1.039,
+    "median_duration_s": 0.833,
+    "min_duration_s": 0.133,
+    "max_duration_s": 3.9,
+    "transitions": {
+      "start": 1,
+      "cut": 55,
+      "jump": 46,
+      "glitch": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 178.2,
+    "tempo_alternatives": [
+      89.1,
+      356.4
+    ],
+    "rms_dbfs": -20.8,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.027,
+    "cuts_on_onset_ratio": 0.802,
+    "cuts_on_onset_chance": 0.975,
+    "cuts_on_beat_ratio": 0.287,
+    "cuts_on_beat_chance": 0.307,
+    "beat_synced_edit": false,
+    "sfx_count": 12
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 55 句（中部/底部/顶部，最多 2 行）：白字、字高 1.3%；入场：直接出现×27、淡入×8、逐字出现×7、滑入×5、缩放弹出×1",
+      "花字 1 处（绿色字、粗描边）：「S...」",
+      "文字标注 75 处（其中 14 个跟着物体移动）：「抖音」、「抖音号: GeekDirec」、「K」、「2」、「剪辑之道」、「_.」等",
+      "数字计数 22 处：「00:00:00」、「01:00:32:00」、「01:00:16:00」、「0:00」、「00:32:00」、「01:01:04:00」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 16 处、切镜 12 处、字幕出现 8 处、counter_in 7 处、花字出现 1 处",
+      "按台词定位 7 处（换文案时跟着这句话走，不按原秒数放）：数字计数「00:32:00」 → 「GBPEEO」说完后 0.9s、数字计数「01:00:48:00」 → 「A FILM BY」说完后 0.9s、数字计数「8:00」 → 「A FILM BY GeekDire」开始后 1.0s等",
+      "常驻图层 8 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–4.8s、文字标注「抖音号: GeekDirec」 0.0–4.6s、文字标注「K」 0.0–92.1s（5 段）、数字计数「01:00:32:00」 0.0–100.1s（11 段）等"
+    ],
+    "counts": {
+      "text": {
+        "label": 179,
+        "subtitle": 55,
+        "counter": 51,
+        "scene": 298,
+        "huazi": 5
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 55,
+    "subtitle_mean_chars": 9.3,
+    "subtitle_median_chars": 9,
+    "subtitle_max_chars": 23,
+    "sfx_anchored_count": 49,
+    "audio_sfx_event_count": 12
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
