@@ -1,0 +1,2982 @@
+{
+ "by": "研数(全量看图46/46：storyboard+原尺寸4:3分组拼图5组；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-1.03",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "草原花丛前景 + 红衣人物张开双臂跳跃，中英字幕「我太喜欢这种感觉了 / I really love this feeling」",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "1.03-2.98",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "同场景草原红衣人物张开双臂，字幕「这种感觉 / This feeling」",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "2.98-3.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "枯树旁蓝衣人物抬腿跳跃（0.217s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "3.20-3.38",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "草地当地老人与戴宽檐帽背包者互动（0.183s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "3.38-3.58",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "灰雾山间戴帽背包者行走（0.200s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "3.58-3.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "夜晚湖边金色灯光建筑前张臂剪影（0.150s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "3.73-3.95",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "蓝湖雪山前站立者（0.217s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "3.95-4.12",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "草坡背包客持登山杖跃起（0.167s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "4.12-6.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "夜空孔明灯 + 金色双塔 + 放灯人，字幕「就像重新变回了小孩子」",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "6.00-6.55",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "红色帐篷旁露宿者",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "6.55-6.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "深蓝羽绒服手部特写（0.183s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "6.73-6.92",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "伸手指向雪山（0.183s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "6.92-7.12",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "彩色民族服饰袖口与手部（0.200s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "7.12-9.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "火把节人群与火焰，字幕「对什么都感到好奇 / Curious about everything again」",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "9.00-9.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "戴手套的手捧白色物体（0.200s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "9.20-9.38",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "雾中徒步者背影（0.183s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "9.38-9.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "雪山雾气中低头行走的蓝衣背包者（0.183s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "9.57-9.75",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "雪山经幡与碎石堆（0.183s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "9.75-9.92",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "经幡旁站立者（0.167s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "9.92-10.10",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "雪原中独行者与远处脚印（0.183s 闪切）",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "10.10-11.97",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "冰川岩壁旁红衣徒步者，字幕「看什么都让人兴奋 / Everything lights me up」",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "11.97-14.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "机票/登机牌与行程单特写 + 花字「目的地」",
+   "narrative": {
+    "role": "0–14.00s 中英双语主观短句 + 闪切/主镜脉冲立「旅行之最」主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "14.00-15.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "当地孩童持相机拍摄与另一孩童比手势，字幕「这便是 / This is it」",
+   "narrative": {
+    "role": "14.00–17.35s 机票/人文互动 + 末组「新鲜感」短句收主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "15.07-15.45",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "手抚摸小猫",
+   "narrative": {
+    "role": "14.00–17.35s 机票/人文互动 + 末组「新鲜感」短句收主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "15.45-16.22",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "红衣者伸手抚摸小马",
+   "narrative": {
+    "role": "14.00–17.35s 机票/人文互动 + 末组「新鲜感」短句收主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "16.22-16.42",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "雾中背包肩带特写（0.200s 闪切）",
+   "narrative": {
+    "role": "14.00–17.35s 机票/人文互动 + 末组「新鲜感」短句收主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "16.42-16.58",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "逆光中背紫色背包戴帽者，字幕「新鲜感 / That newness」（0.167s 闪切）",
+   "narrative": {
+    "role": "14.00–17.35s 机票/人文互动 + 末组「新鲜感」短句收主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "16.58-16.77",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "山脊上攀爬的背包者背影（0.183s 闪切）",
+   "narrative": {
+    "role": "14.00–17.35s 机票/人文互动 + 末组「新鲜感」短句收主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "16.77-16.97",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "土路上红色背包与徒步者（0.200s 闪切）",
+   "narrative": {
+    "role": "14.00–17.35s 机票/人文互动 + 末组「新鲜感」短句收主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "16.97-17.15",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "草坡上背橙色背包行走的灰帽者（0.183s 闪切）",
+   "narrative": {
+    "role": "14.00–17.35s 机票/人文互动 + 末组「新鲜感」短句收主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "17.15-17.35",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "岩石坡上红衣者攀登（0.200s 闪切）",
+   "narrative": {
+    "role": "14.00–17.35s 机票/人文互动 + 末组「新鲜感」短句收主张",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "17.35-17.92",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "雪山脚下湖边倒影与人群",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "17.92-18.58",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "车内举手拍摄",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "18.58-19.15",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "秋色落叶松林与雪山红衣徒步者",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "19.15-19.75",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "逆光草坡上张臂人群",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_036",
+   "time": "19.75-20.35",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "高原草甸上放风筝/奔跑的人群",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_037",
+   "time": "20.35-20.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "草地上奔跑跳跃的徒步队伍",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_038",
+   "time": "20.93-21.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "徒步大合影",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_039",
+   "time": "21.50-22.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "逆光湖边甩臂行走者",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_040",
+   "time": "22.23-23.35",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "山顶举双臂欢呼的红帽者",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_041",
+   "time": "23.35-23.92",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "林间溪石上蹲行的灰帽背包者",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_042",
+   "time": "23.92-24.47",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "夜间火把节火光与人群",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_043",
+   "time": "24.47-25.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "岩壁前背大型登山包者",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_044",
+   "time": "25.20-25.78",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "山脊上奔跑的红衣者",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_045",
+   "time": "25.78-26.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：草原跳跃、雪山湖泊、经幡、火把节、机票、当地孩童与猫马、徒步队伍与山顶孤树的透视、光影、动作连续且符合真实物理；60fps 源经平台转码为 57.079fps，离线把高饱和雪山/湖面、运动模糊、雾气剪影与 0.15–0.22s 极短闪切误判为 AI 视频/3D 渲染/静帧推拉"
+   ],
+   "description": "山顶孤树下张臂远眺者",
+   "narrative": {
+    "role": "17.35–26.833s 撤字幕纯感官爆发（0.55–1.12s 稳定档位，徒步/合影/欢呼/山顶孤树）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_046",
+   "time": "26.83-29.78",
+   "label_probs": {
+    "code_render": 0.97
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "全量原尺寸看图：26.833–29.783s = 2.950s 抖音平台关注卡（圆形头像+「抖音号：TJ21616877」+「抖音搜索 阿燚不是焱」+「来抖音 发现更多创作者」+抖音 logo），属代码/模板渲染"
+   ],
+   "description": "抖音平台关注卡（26.833–29.783s = 2.950s，统计剔除）",
+   "narrative": {
+    "role": "26.833–29.783s 抖音平台关注卡（统计剔除）",
+    "point": "复用 @ahua「旅行之最」模板：前 16.6s 逐句中英双语主观感受句 + 6–7 连 0.15–0.22s 闪切↔1.9s 主镜脉冲，16.6s 后彻底撤字幕进入 0.55–1.12s 感官快切，以「脚下走过的每一步」点题"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "移动机位（稳定器/手持平移）97.7%、固定 1.1%、手持 1.1%；常见运镜 拉",
+   "gear_guess": "60fps 运动相机/手机稳定器高原旅拍素材，平台转码 57.079fps"
+  },
+  "lighting": {
+   "lighting_overall": "高原自然日光为主，含逆光、雾气、夜景火把与孔明灯；离线统计光比约 1.4:1、中性 5000K、浅景深虚化"
+  },
+  "grade": {
+   "grade_overall": "自然接近原色 + 高饱和雪山/蓝天/秋色，青蓝冷基底与火把暖橙点光交叉；常驻右下抖音账号水印"
+  },
+  "editing": {
+   "editing": "内容 0–26.833s / 45 镜，均 0.596s、中位 0.550s、最短 0.150s、最长 2.033s、100.63 刀/分；硬切 43 + glitch 2 + 起始 1；36/45 镜 <1s、21/45 镜 <0.3s；字幕主张段 0–16.6s 28 镜均 0.599s/中位 0.200s → 撤字幕爆发段 16.6–26.833s 17 镜均 0.592s/中位 0.583s；7 组中英双语主观短句；零解说"
+  },
+  "format": {
+   "format": "960×720 4:3，57.079fps 平台转码（60fps 源，native30_share 0.62），29.783s（含 2.950s 平台关注卡）"
+  }
+ },
+ "story": {
+  "summary": "@阿燚不是焱 29.783s 高原徒步旅拍快剪，复用 @ahua「旅行之最」模板（同 161.5 BPM F major BGM、同逐字中英双语主观短句）。0–14.00s 以「我太喜欢这种感觉了 / 这种感觉 / 就像重新变回了小孩子 / 对什么都感到好奇 / 看什么都让人兴奋」5 组短句配「6–7 连 0.15–0.22s 闪切 + 1.88–1.95s 主镜」脉冲；14.00–17.35s 机票、当地孩童、猫马与「这便是 / 新鲜感」收主张；17.35–26.833s 撤掉全部内容字幕，17 镜 0.55–1.12s 稳定档位呈现徒步、合影、欢呼与山顶孤树；26.833–29.783s 为 2.950s 抖音关注卡。",
+  "hook": "0–2.98s 草原红衣人物张臂跳跃 + 「我太喜欢这种感觉了 / I really love this feeling」直接给出情绪命名",
+  "highlights": [
+   "2.983–6.00s 6 连 0.150–0.217s 闪切 + 1.883s 孔明灯主镜",
+   "11.967–14.00s 机票/登机牌「目的地」花字 + 当地孩童持相机",
+   "17.35–26.833s 撤字幕纯感官爆发段（0.55–1.12s 档位，101.32 刀/分）"
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": null,
+    "what": ""
+   }
+  ],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_062",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_080",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_089",
+    "kind": ""
+   },
+   {
+    "id": "text_090",
+    "kind": ""
+   },
+   {
+    "id": "text_091",
+    "kind": ""
+   },
+   {
+    "id": "text_093",
+    "kind": ""
+   },
+   {
+    "id": "text_094",
+    "kind": ""
+   },
+   {
+    "id": "text_095",
+    "kind": ""
+   },
+   {
+    "id": "text_096",
+    "kind": ""
+   },
+   {
+    "id": "text_097",
+    "kind": ""
+   },
+   {
+    "id": "text_098",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

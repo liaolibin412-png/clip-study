@@ -82,6 +82,7 @@
 | [`2026-12-26_xingfu-wenti`](cases/2026-12-26_xingfu-wenti/notes.md) �� �|��ThonTs������ʲô���Ҹ�����(˫��������) | 38.333s �� 1280��720 | 17 | 2.255s | 9 �䣬�� 7.9 �� | 103.4 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_yangguang-tongkong`](cases/2026-12-26_yangguang-tongkong/notes.md) �� ʧ�ص�������������ͬ�Ҹ������ҵ�ͫ�ס�(���֭Ʒ��ֲ���) | 22.567s �� 1280��720 | 30 | 0.752s | 0 | 149.8 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_chongqing-night`](cases/2026-12-26_chongqing-night/notes.md) · @摄影师张坤琨《夜幕下的重庆，本来就是一座巨型露天片场》 | 49.533s · 1280×720 | 43 | 1.152s | 12 句，均 7.4 字 | 99.4 | False | 研数(全量看图43/43：storyboard+原尺寸2列分组拼图5组+取景器菜单/第22镜暗场/第42镜过曝/末镜平台卡放大；apply-review 已并入) |
+| [`2026-12-26_footsteps-journey`](cases/2026-12-26_footsteps-journey/notes.md) · @阿燚不是焱《"脚下走过的每一步，便是我的旅途之最。"》 | 29.783s · 960×720 | 46 | 0.647s | 19 句，均 10.9 字 | 161.5 | False | 研数(全量看图46/46：storyboard+原尺寸4:3分组拼图5组；apply-review 已并入) |
 
 ## 未完成 / 待补跑
 

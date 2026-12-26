@@ -1,0 +1,81 @@
+{
+  "case_id": "2026-12-26_footsteps-journey",
+  "title": "@阿燚不是焱《\"脚下走过的每一步，便是我的旅途之最。\"》",
+  "source": "<WORKSPACE>/douyin_7717672929387786597.mp4",
+  "status": "完整拆解+全量看图复核46/46已apply-review",
+  "archived_from": "<WORKSPACE>/out_footsteps-journey",
+  "source_meta": {
+    "filename": "douyin_7717672929387786597.mp4",
+    "sha256_head": "b7918126d40dc86156ef48006411080e96908235c4107228278664206b72c0eb",
+    "width": 960,
+    "height": 720,
+    "fps": 57.079,
+    "duration": 29.783,
+    "aspect_ratio": "4:3",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 90% + 代码/模板渲染 10%；叠加层：花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（26.8s）；声音：BGM 161.5BPM（待确认，倾向现成曲库配乐） + 可能的音效 18 处（信号候选，待确认）；剪辑包装：字幕 19 句、花字 2 处、文字标注 69 处、贴纸/动图 1 处、可能有 12 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.806,
+  "reviewed_by_human": "研数(全量看图46/46：storyboard+原尺寸4:3分组拼图5组；apply-review 已并入)",
+  "shots": {
+    "count": 46,
+    "avg_duration_s": 0.647,
+    "median_duration_s": 0.55,
+    "min_duration_s": 0.15,
+    "max_duration_s": 2.95,
+    "transitions": {
+      "start": 1,
+      "glitch": 2,
+      "cut": 43
+    }
+  },
+  "audio": {
+    "tempo_bpm": 161.5,
+    "tempo_alternatives": [
+      80.7,
+      323.0
+    ],
+    "rms_dbfs": -12.7,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.088,
+    "cuts_on_onset_ratio": 0.933,
+    "cuts_on_onset_chance": 0.927,
+    "cuts_on_beat_ratio": 0.289,
+    "cuts_on_beat_chance": 0.192,
+    "beat_synced_edit": false,
+    "sfx_count": 8
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 19 句（底部，最多 3 行）：灰字、字高 5.0%；入场：直接出现×11、淡入×5、逐字出现×1、缩放弹出×1",
+      "花字 2 处（字号大、倾斜）：「目的地」、「Suprem」",
+      "文字标注 69 处（其中 2 个跟着物体移动）：「抖音」、「抖音号:TJ21616877」、「Q阿燚不是焱」、「Supr」、「Like being a k」、「抖音号：TJ21616877」等",
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 8 处、字幕出现 3 处、切镜 2 处、花字出现 1 处",
+      "按台词定位 6 处（换文案时跟着这句话走，不按原秒数放）：文字标注「FLIGHT NO」 → 「FLIGHT NAME」开始前 0.4s，对上「flightn」、文字标注「NAME」 → 「FLIGHT NAME」开始后 0.1s，对上「name」、文字标注「NAME HEYI」 → 「FLIGHT NAME」开始后 0.6s，对上「name」等",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–5.0s、文字标注「抖音号:TJ21616877」 0.0–26.6s（2 段）、文字标注「Q阿燚不是焱」 0.0–14.1s（3 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 74,
+        "subtitle": 19,
+        "scene": 9,
+        "huazi": 2
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 19,
+    "subtitle_mean_chars": 10.9,
+    "subtitle_median_chars": 9,
+    "subtitle_max_chars": 32,
+    "sfx_anchored_count": 10,
+    "audio_sfx_event_count": 8
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
