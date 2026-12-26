@@ -1,0 +1,80 @@
+{
+  "case_id": "2026-12-26_shijian-shiyongyi",
+  "title": "失控的土豆《时间是个庸医》(空镜快切情绪片)",
+  "source": "<WORKSPACE>/douyin_7707965092537396879.mp4",
+  "status": "抽样看图复核10/56，未全量并入",
+  "archived_from": "<WORKSPACE>/out_shijian-shiyongyi",
+  "source_meta": {
+    "filename": "douyin_7707965092537396879.mp4",
+    "sha256_head": "785dbe5c08a022dad474be781fae35a82becf5c756df4e13419bfead5b9cf951",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 23.767,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 64% + 3D 渲染 19% + 代码/模板渲染 15% + 静态图 + 推拉动效 2%（其中 48% 时长实拍还是 AI 证据不足，待确认）；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（11.4s）、实拍视频素材（3.8s）；声音：BGM 139.7BPM（待确认，倾向现成曲库配乐）；剪辑包装：字幕 3 句、花字 2 处、文字标注 20 处、贴纸/动图 1 处",
+  "confidence": 0.56,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 56,
+    "avg_duration_s": 0.424,
+    "median_duration_s": 0.35,
+    "min_duration_s": 0.133,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 49,
+      "blur": 3,
+      "whip": 2,
+      "flash": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 139.7,
+    "tempo_alternatives": [
+      69.8,
+      279.3
+    ],
+    "rms_dbfs": -11.5,
+    "peak_dbfs": -1.6,
+    "silence_ratio": 0.115,
+    "cuts_on_onset_ratio": 0.8,
+    "cuts_on_onset_chance": 0.961,
+    "cuts_on_beat_ratio": 0.2,
+    "cuts_on_beat_chance": 0.276,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 3 句（顶部，最多 2 行）：黑字、白描边、字高 5.0%；入场：直接出现×2",
+      "花字 2 处（字号大、蓝色字）：「Q 失控的土豆」、「Q 失控的土豆」",
+      "文字标注 20 处：「失控的土豆」、「97」、「抖音」、「YW..679848」、「抖音」、「抖音号: And1992zh」等",
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "按台词定位 4 处（换文案时跟着这句话走，不按原秒数放）：文字标注「失控的土豆」 → 「抖音号: And1992zhc Q 」开始后 0.0s，对上「失控的土豆」、文字标注「抖音」 → 「抖音号：And1992zhc 失控的」开始后 0.0s，对上「抖音」、花字「Q 失控的土豆」 → 「抖音号：And1992zhc 失控的」说完后 1.0s，对上「失控的土豆」等",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 5.0–20.8s、文字标注「抖音号: And1992zh」 5.0–20.6s、文字标注「Q 失控的土豆」 15.0–19.1s"
+    ],
+    "counts": {
+      "text": {
+        "label": 27,
+        "subtitle": 3,
+        "huazi": 2
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 3,
+    "subtitle_mean_chars": 16.7,
+    "subtitle_median_chars": 20,
+    "subtitle_max_chars": 23,
+    "sfx_anchored_count": 13,
+    "audio_sfx_event_count": 0
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
