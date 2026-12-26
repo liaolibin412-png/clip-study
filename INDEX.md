@@ -92,6 +92,7 @@
 | [`2026-12-26_john-vortex-depth`](cases/2026-12-26_john-vortex-depth/notes.md) · John.《漩涡吸入和纵深重建特效搭配》 | —s · — | 6 | —s | 0 | — | — | 全量看图 6/6 |
 | [`2026-12-26_niandu-huigu-moban`](cases/2026-12-26_niandu-huigu-moban/notes.md) �� ��ѩ/����������2026��Ȼع��á�(��ӳģ������) | 21.317s �� 1280��720 | 22 | 0.969s | 0 | 184.6 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_ai-yunjing-5`](cases/2026-12-26_ai-yunjing-5/notes.md) �� �賿�����᰸��5���ر�AI�˾��ַ���(AI��ʾ������) | 44.367s �� 720��1280 | 11 | 4.033s | 27 �䣬�� 23.4 �� | 84.7 | False | QwenWork(ȫƬ��ͼ����) |
+| [`2026-12-26_sankebanli-montage`](cases/2026-12-26_sankebanli-montage/notes.md) · 三颗板笠《生活才是最好的蒙太奇》 | 33.12s · 1280×720 | 24 | 1.38s | 9 句，均 8.7 字 | 105.5 | False | 抽样看图(QwenWork) |
 
 ## 未完成 / 待补跑
 

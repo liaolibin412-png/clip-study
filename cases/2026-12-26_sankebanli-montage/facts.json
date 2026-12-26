@@ -1,0 +1,82 @@
+{
+  "case_id": "2026-12-26_sankebanli-montage",
+  "title": "三颗板笠《生活才是最好的蒙太奇》",
+  "source": "<WORKSPACE>/douyin_7722071909231283490.mp4",
+  "status": "拆镜24/33.12s；总览每秒一帧+storyboard+关键镜原图看图；落地T60六原语排版层",
+  "archived_from": "<WORKSPACE>/out_sankebanli-montage",
+  "source_meta": {
+    "filename": "douyin_7722071909231283490.mp4",
+    "sha256_head": "5c7375c490ad681e021be444f33b189c46e3013c76d94cab9dfbc41fb89c9f21",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 33.12,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 64% + 代码/模板渲染 33% + 3D 渲染 2% + 静态图 + 推拉动效 2%；叠加层：花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（9.0s）；声音：人声 + BGM 105.5BPM（待确认，倾向现成曲库配乐） + 可能的音效 29 处（信号候选，待确认）；剪辑包装：字幕 9 句、花字 5 处、文字标注 302 处、可能有 23 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.569,
+  "reviewed_by_human": "抽样看图(QwenWork)",
+  "shots": {
+    "count": 24,
+    "avg_duration_s": 1.38,
+    "median_duration_s": 0.56,
+    "min_duration_s": 0.16,
+    "max_duration_s": 7.6,
+    "transitions": {
+      "start": 1,
+      "cut": 19,
+      "blur": 1,
+      "wipe": 3
+    }
+  },
+  "audio": {
+    "tempo_bpm": 105.5,
+    "tempo_alternatives": [
+      52.7,
+      210.9
+    ],
+    "rms_dbfs": -16.8,
+    "peak_dbfs": -4.5,
+    "silence_ratio": 0.105,
+    "cuts_on_onset_ratio": 0.957,
+    "cuts_on_onset_chance": 0.946,
+    "cuts_on_beat_ratio": 0.304,
+    "cuts_on_beat_chance": 0.182,
+    "beat_synced_edit": false,
+    "sfx_count": 2
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 9 句（底部，最多 2 行）：白字、字高 5.6%；入场：直接出现×4、淡入×2、逐字出现×2、滑入×1；说到关键词时变色；句中有弹跳/变色动效",
+      "花字 5 处（字号大、倾斜、多色/渐变、黄色字、蓝色字）：「MOTYON」、「KowloonTong」、「晶塘」、「全民」、「ON THE」",
+      "文字标注 302 处（其中 11 个跟着物体移动）：「抖音」、「Q三颗板笠」、「Travel Journal」、「Mikasa」、「2026」、「TRAVEL」等",
+      "数字计数 20 处：「00:00:00:00」、「00:00:03:09」、「00:00:03:21」、「00:00:04:08」、「00:00:04:20」、「00:00:05:07」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 22 处、切镜 1 处、花字出现 1 处",
+      "按台词定位 31 处（换文案时跟着这句话走，不按原秒数放）：文字标注「小抖音」 → 「抖音」说完后 0.3s，对上「抖音」、文字标注「向海」 → 「向海」说完后 0.4s，对上「向海」、文字标注「向海」 → 「向海」说完后 0.9s，对上「向海」等",
+      "常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–2.0s、文字标注「Q三颗板笠」 0.0–22.1s（3 段）、文字标注「山海行笺」 2.0–6.6s、文字标注「抖音号：2161108437」 5.0–12.1s"
+    ],
+    "counts": {
+      "text": {
+        "label": 328,
+        "scene": 24,
+        "huazi": 7,
+        "subtitle": 9,
+        "counter": 20
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 9,
+    "subtitle_mean_chars": 8.7,
+    "subtitle_median_chars": 4,
+    "subtitle_max_chars": 21,
+    "sfx_anchored_count": 27,
+    "audio_sfx_event_count": 2
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
