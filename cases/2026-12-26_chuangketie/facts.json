@@ -1,0 +1,76 @@
+{
+  "case_id": "2026-12-26_chuangketie",
+  "title": "失控的土豆《时间是巨大的创可贴》(帧级快切金句片)",
+  "source": "<WORKSPACE>/douyin_7699803728904211045.mp4",
+  "status": "抽样看图复核9/53，未全量并入",
+  "archived_from": "<WORKSPACE>/out_chuangketie",
+  "source_meta": {
+    "filename": "douyin_7699803728904211045.mp4",
+    "sha256_head": "7fa994b04be6bbb225b076d7465029575a1d36c21233da5b9a68c5fe654edf3b",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 18.167,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 58% + 代码/模板渲染 20% + 3D 渲染 16% + 静态图 + 推拉动效 6%（其中 43% 时长实拍还是 AI 证据不足，待确认）；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（7.9s）、实拍视频素材（2.6s）；声音：人声 + BGM 132.5BPM（待确认，倾向现成曲库配乐）；剪辑包装：花字 2 处、文字标注 8 处、贴纸/动图 1 处",
+  "confidence": 0.537,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 53,
+    "avg_duration_s": 0.343,
+    "median_duration_s": 0.167,
+    "min_duration_s": 0.133,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 45,
+      "jump": 6,
+      "blur": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 132.5,
+    "tempo_alternatives": [
+      66.3,
+      265.0
+    ],
+    "rms_dbfs": -16.7,
+    "peak_dbfs": -0.7,
+    "silence_ratio": 0.168,
+    "cuts_on_onset_ratio": 0.981,
+    "cuts_on_onset_chance": 0.88,
+    "cuts_on_beat_ratio": 0.346,
+    "cuts_on_beat_chance": 0.239,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 2 处（字号大、粗描边、青色字）：「Q失控的土豆」、「Q失控的土豆」",
+      "文字标注 8 处：「抖音」、「抖音号: And1992zh」、「爱」、「抖音」、「抖音号: And1992zh」、「Q 失控的土豆」等",
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–15.2s（2 段）、文字标注「抖音号: And1992zh」 0.0–15.1s（2 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 16,
+        "huazi": 2
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 4,
+    "audio_sfx_event_count": 0
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}

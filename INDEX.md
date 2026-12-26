@@ -84,6 +84,7 @@
 | [`2026-12-26_chongqing-night`](cases/2026-12-26_chongqing-night/notes.md) · @摄影师张坤琨《夜幕下的重庆，本来就是一座巨型露天片场》 | 49.533s · 1280×720 | 43 | 1.152s | 12 句，均 7.4 字 | 99.4 | False | 研数(全量看图43/43：storyboard+原尺寸2列分组拼图5组+取景器菜单/第22镜暗场/第42镜过曝/末镜平台卡放大；apply-review 已并入) |
 | [`2026-12-26_footsteps-journey`](cases/2026-12-26_footsteps-journey/notes.md) · @阿燚不是焱《"脚下走过的每一步，便是我的旅途之最。"》 | 29.783s · 960×720 | 46 | 0.647s | 19 句，均 10.9 字 | 161.5 | False | 研数(全量看图46/46：storyboard+原尺寸4:3分组拼图5组；apply-review 已并入) |
 | [`2026-12-26_shenghuo-lvdong`](cases/2026-12-26_shenghuo-lvdong/notes.md) · 失控的土豆《生活是一种律动》(自建节拍器空镜片) | 18.667s · 1280×720 | 39 | 0.479s | 0 | 82.0 | False | QwenWork(抽样看图复核) |
+| [`2026-12-26_chuangketie`](cases/2026-12-26_chuangketie/notes.md) �� ʧ�ص�������ʱ���Ǿ޴�Ĵ�������(֡�����н��Ƭ) | 18.167s �� 1280��720 | 53 | 0.343s | 0 | 132.5 | False | QwenWork(������ͼ����) |
 
 ## 未完成 / 待补跑
 
