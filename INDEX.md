@@ -80,6 +80,8 @@
 | [`2026-12-26_jingmaishan-dianyinggan`](cases/2026-12-26_jingmaishan-dianyinggan/notes.md) �� ɽ���Ρ��´����´� ���������ڡ�(����ɽ+��鰵��) | 125.726s �� 960��720 | 88 | 1.429s | 3 �䣬�� 8 �� | 129.2 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_shijian-shiyongyi`](cases/2026-12-26_shijian-shiyongyi/notes.md) �� ʧ�ص�������ʱ���Ǹ�ӹҽ��(�վ���������Ƭ) | 23.767s �� 1280��720 | 56 | 0.424s | 3 �䣬�� 16.7 �� | 139.7 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_xingfu-wenti`](cases/2026-12-26_xingfu-wenti/notes.md) �� �|��ThonTs������ʲô���Ҹ�����(˫��������) | 38.333s �� 1280��720 | 17 | 2.255s | 9 �䣬�� 7.9 �� | 103.4 | False | QwenWork(������ͼ����) |
+| [`2026-12-26_yangguang-tongkong`](cases/2026-12-26_yangguang-tongkong/notes.md) �� ʧ�ص�������������ͬ�Ҹ������ҵ�ͫ�ס�(���֭Ʒ��ֲ���) | 22.567s �� 1280��720 | 30 | 0.752s | 0 | 149.8 | False | QwenWork(������ͼ����) |
+| [`2026-12-26_chongqing-night`](cases/2026-12-26_chongqing-night/notes.md) · @摄影师张坤琨《夜幕下的重庆，本来就是一座巨型露天片场》 | 49.533s · 1280×720 | 43 | 1.152s | 12 句，均 7.4 字 | 99.4 | False | 研数(全量看图43/43：storyboard+原尺寸2列分组拼图5组+取景器菜单/第22镜暗场/第42镜过曝/末镜平台卡放大；apply-review 已并入) |
 
 ## 未完成 / 待补跑
 

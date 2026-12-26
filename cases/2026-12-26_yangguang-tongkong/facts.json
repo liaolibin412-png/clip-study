@@ -1,0 +1,75 @@
+{
+  "case_id": "2026-12-26_yangguang-tongkong",
+  "title": "失控的土豆《阳光连同幸福穿过我的瞳孔》(混果汁品牌植入版)",
+  "source": "<WORKSPACE>/douyin_7711646754144399720.mp4",
+  "status": "抽样看图复核8/30，未全量并入",
+  "archived_from": "<WORKSPACE>/out_yangguang-tongkong",
+  "source_meta": {
+    "filename": "douyin_7711646754144399720.mp4",
+    "sha256_head": "60824487d43787c3320595f93b29627353158ee08e71beed6920f2592e919974",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 22.567,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 58% + 代码/模板渲染 17% + 3D 渲染 9% + 静态图 + 推拉动效 9% + AI 生成视频 7%（其中 31% 时长实拍还是 AI 证据不足，待确认）；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（7.7s）、实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（5.4s）；声音：BGM 149.8BPM（待确认，倾向现成曲库配乐）；剪辑包装：花字 3 处、文字标注 15 处、贴纸/动图 1 处",
+  "confidence": 0.537,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 30,
+    "avg_duration_s": 0.752,
+    "median_duration_s": 0.4,
+    "min_duration_s": 0.167,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 22,
+      "blur": 7
+    }
+  },
+  "audio": {
+    "tempo_bpm": 149.8,
+    "tempo_alternatives": [
+      74.9,
+      299.6
+    ],
+    "rms_dbfs": -16.0,
+    "peak_dbfs": -1.3,
+    "silence_ratio": 0.115,
+    "cuts_on_onset_ratio": 0.75,
+    "cuts_on_onset_chance": 0.921,
+    "cuts_on_beat_ratio": 0.143,
+    "cuts_on_beat_chance": 0.285,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 3 处（字号大、蓝色字、倾斜、黄色字、多色/渐变、弹出入场）：「失控的土豆」、「温果升30%。」、「11」",
+      "文字标注 15 处：「抖音号: And1992zh」、「抖音」、「ccc」、「抖音」、「抖音号: And1992zh」、「ccc」等",
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音号: And1992zh」 0.0–19.6s（2 段）、文字标注「抖音」 0.4–19.6s（2 段）、花字「失控的土豆」 1.0–4.2s"
+    ],
+    "counts": {
+      "text": {
+        "label": 21,
+        "huazi": 3
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 4,
+    "audio_sfx_event_count": 0
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}

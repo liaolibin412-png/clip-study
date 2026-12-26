@@ -1,0 +1,2735 @@
+{
+ "by": "研数(全量看图43/43：storyboard+原尺寸2列分组拼图5组+取景器菜单/第22镜暗场/第42镜过曝/末镜平台卡放大；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-0.33",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "红色钢架桥夜景实拍 + 红色「CHONGOING」大字叠印",
+   "narrative": {
+    "role": "0–2.20s 红色钢桥/交通灯/手握 vivo 手机实拍立题",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "0.33-0.77",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "暗色交通灯特写实拍（黑场过渡）",
+   "narrative": {
+    "role": "0–2.20s 红色钢桥/交通灯/手握 vivo 手机实拍立题",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "0.77-1.47",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "手握青绿色 vivo 手机对准窗外重庆夜景，手机大圆摄像头入镜（实拍）",
+   "narrative": {
+    "role": "0–2.20s 红色钢桥/交通灯/手握 vivo 手机实拍立题",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "1.47-2.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "手持手机点按屏幕取景/录制（实拍，屏幕内为重庆夜景）",
+   "narrative": {
+    "role": "0–2.20s 红色钢桥/交通灯/手握 vivo 手机实拍立题",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "2.20-3.20",
+   "label_probs": {
+    "screen_capture": 0.95
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "全量原尺寸看图：2.20–6.80s 为手机相机取景器界面录屏（右侧「色彩风格」菜单鲜明/清冷银盐/日光胶片/ZEISS 与红色快门按钮，取景器内重庆喜来登双塔真实夜景随所选风格实时变色），属手机 UI 录屏而非剪辑软件录屏"
+   ],
+   "description": "手机相机取景器界面录屏：色彩风格「鲜明」选中，喜来登国际中心双塔蓝调夜景",
+   "narrative": {
+    "role": "2.20–6.80s 手机相机取景器「色彩风格」菜单切换演示（鲜明/清冷银盐）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "3.20-3.67",
+   "label_probs": {
+    "screen_capture": 0.95
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "全量原尺寸看图：2.20–6.80s 为手机相机取景器界面录屏（右侧「色彩风格」菜单鲜明/清冷银盐/日光胶片/ZEISS 与红色快门按钮，取景器内重庆喜来登双塔真实夜景随所选风格实时变色），属手机 UI 录屏而非剪辑软件录屏"
+   ],
+   "description": "取景器界面切「清冷银盐」，红色「CHONGOING」大字叠印取景画面",
+   "narrative": {
+    "role": "2.20–6.80s 手机相机取景器「色彩风格」菜单切换演示（鲜明/清冷银盐）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "3.67-3.87",
+   "label_probs": {
+    "screen_capture": 0.95
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "全量原尺寸看图：2.20–6.80s 为手机相机取景器界面录屏（右侧「色彩风格」菜单鲜明/清冷银盐/日光胶片/ZEISS 与红色快门按钮，取景器内重庆喜来登双塔真实夜景随所选风格实时变色），属手机 UI 录屏而非剪辑软件录屏"
+   ],
+   "description": "取景器界面「清冷银盐」选中，双塔夜景偏冷",
+   "narrative": {
+    "role": "2.20–6.80s 手机相机取景器「色彩风格」菜单切换演示（鲜明/清冷银盐）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "3.87-4.80",
+   "label_probs": {
+    "screen_capture": 0.95
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "全量原尺寸看图：2.20–6.80s 为手机相机取景器界面录屏（右侧「色彩风格」菜单鲜明/清冷银盐/日光胶片/ZEISS 与红色快门按钮，取景器内重庆喜来登双塔真实夜景随所选风格实时变色），属手机 UI 录屏而非剪辑软件录屏"
+   ],
+   "description": "取景器界面切回「鲜明」，双塔与江岸霓虹转暖亮",
+   "narrative": {
+    "role": "2.20–6.80s 手机相机取景器「色彩风格」菜单切换演示（鲜明/清冷银盐）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "4.80-6.80",
+   "label_probs": {
+    "screen_capture": 0.95
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "全量原尺寸看图：2.20–6.80s 为手机相机取景器界面录屏（右侧「色彩风格」菜单鲜明/清冷银盐/日光胶片/ZEISS 与红色快门按钮，取景器内重庆喜来登双塔真实夜景随所选风格实时变色），属手机 UI 录屏而非剪辑软件录屏"
+   ],
+   "description": "取景器界面「清冷银盐」停留 2.0s，取景画面呈青绿冷调",
+   "narrative": {
+    "role": "2.20–6.80s 手机相机取景器「色彩风格」菜单切换演示（鲜明/清冷银盐）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "6.80-8.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "轻轨高架与绿色路牌、红色跨江桥夜景实拍",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "8.73-9.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "街口白色建筑与「得意美食城」等店招、黑色车辆夜景实拍",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "9.50-9.90",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "建筑立面橙光运动模糊掠过（实拍）",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "9.90-10.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "霓虹商业街竖排彩色灯箱实拍",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "10.67-12.07",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "霓虹楼体「33/轻旅酒」等竖排字灯箱实拍",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "12.07-13.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "红色门框与建筑立柱夜景实拍",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "13.20-13.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "交通信号灯红绿双灯与背后高楼夜景实拍",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "13.93-14.67",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "红色圆形交通灯特写与高楼（实拍）",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "14.67-15.50",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "跨江大桥红色钢桁架与桥下道路夜景实拍",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "15.50-16.97",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "跨江大桥红色钢桁架斜向仰拍（实拍）",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "16.97-18.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "仰拍高楼塔尖与斜向玻璃幕墙（实拍）",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "18.20-19.23",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "轻轨车厢内部座椅与通道实拍",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "19.23-21.57",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "重庆轨道交通 2 号线列车经高架站驶过（首帧暗场淡入，实拍）",
+   "narrative": {
+    "role": "6.80–21.57s 夜景城市地标与霓虹街景实拍（轻轨/交通灯/跨江桥/双塔/列车）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "21.57-25.77",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "商场斜向自动扶梯与青色玻璃栏板 4.2s 长镜 + 红字「本片由vivo X500 Pro拍摄」",
+   "narrative": {
+    "role": "21.57–32.47s 红字「本片由vivo X500 Pro拍摄」产品锚点 + 霓虹/车流慢门段落",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "25.77-26.37",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "喜来登双塔夜景 + 红字「本片由vivo X500 Pro拍摄」",
+   "narrative": {
+    "role": "21.57–32.47s 红字「本片由vivo X500 Pro拍摄」产品锚点 + 霓虹/车流慢门段落",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "26.37-27.60",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "青红霓虹几何灯带 + 红字「本片由vivo X500 Pro拍摄」",
+   "narrative": {
+    "role": "21.57–32.47s 红字「本片由vivo X500 Pro拍摄」产品锚点 + 霓虹/车流慢门段落",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "27.60-28.93",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "红色霓虹斜线特写实拍",
+   "narrative": {
+    "role": "21.57–32.47s 红字「本片由vivo X500 Pro拍摄」产品锚点 + 霓虹/车流慢门段落",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "28.93-30.13",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "深色背景粉紫霓虹竖条实拍",
+   "narrative": {
+    "role": "21.57–32.47s 红字「本片由vivo X500 Pro拍摄」产品锚点 + 霓虹/车流慢门段落",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "30.13-30.47",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "黄色出租车疾驰运动模糊实拍",
+   "narrative": {
+    "role": "21.57–32.47s 红字「本片由vivo X500 Pro拍摄」产品锚点 + 霓虹/车流慢门段落",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "30.47-31.37",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "车流灯光长曝/慢门拖影实拍",
+   "narrative": {
+    "role": "21.57–32.47s 红字「本片由vivo X500 Pro拍摄」产品锚点 + 霓虹/车流慢门段落",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "31.37-32.47",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "仰拍晶体状塔楼夜景实拍",
+   "narrative": {
+    "role": "21.57–32.47s 红字「本片由vivo X500 Pro拍摄」产品锚点 + 霓虹/车流慢门段落",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "32.47-33.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "楼体竖向灯带与青色三角形玻璃幕墙实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_032",
+   "time": "33.73-34.73",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "仰拍八边形几何中庭穹顶实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "34.73-35.97",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "Intercity Hotel 酒店门口与白色轿车实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_034",
+   "time": "35.97-37.30",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "红色钢桁架桥仰拍与桥墩（实拍）",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "37.30-38.33",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "青绿霓虹玻璃立面与红色阶梯灯带实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_036",
+   "time": "38.33-39.00",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "红色观光巴士/双层车夜景实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_037",
+   "time": "39.00-39.70",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "圆形穹顶内巨幅曲面屏幕实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_038",
+   "time": "39.70-40.87",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "红色高楼群与骑行者剪影实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_039",
+   "time": "40.87-42.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "两人背影看江景与红橙高楼实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_040",
+   "time": "42.20-43.20",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "两江夜游船与江面倒影实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_041",
+   "time": "43.20-45.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "红色钢桥与江上游船夜景全景实拍",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_042",
+   "time": "45.83-46.53",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：重庆跨江红钢桁架桥、轻轨 2 号线列车与站台、喜来登双塔、霓虹商业街、出租车运动模糊与两江游船的透视、灯光反射与动作连续且符合真实物理；底部「vivo X500 Pro | 4K 30fps」为相机水印，离线把手机电影模式夜景弱光、高饱和霓虹、运动模糊与过曝眩光误判为 AI/3D/静帧推拉/代码渲染"
+   ],
+   "description": "夜景强光源过曝眩光实拍 + 淡入黑场（首帧带 vivo 相机水印）",
+   "narrative": {
+    "role": "32.47–46.53s 建筑几何/酒店/穹顶/江上游船夜景收束 + 过曝眩光转黑场",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_043",
+   "time": "46.53-49.53",
+   "label_probs": {
+    "code_render": 0.97
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "全量原尺寸看图：46.533–49.533s 恰 3.000s 抖音平台关注卡（圆形头像+「抖音号：zhangkunkun」+「抖音搜索 摄影师张坤琨」+「来抖音 发现更多创作者」+抖音 logo），属代码/模板渲染"
+   ],
+   "description": "抖音平台关注卡（46.533–49.533s 恰 3.000s，统计剔除）",
+   "narrative": {
+    "role": "46.533–49.533s 抖音平台关注卡（统计剔除）",
+    "point": "以「夜幕下的重庆=巨型露天片场」为题，先给 2.2–6.8s 手机相机色彩风格菜单实机演示，再以 33 镜 vivo X500 Pro 电影模式夜景实拍成片展示赛博朋克都市感，底部常驻「vivo X500 Pro | 4K 30fps」相机水印与 23.4–26.6s 红字产品锚点"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "移动机位（稳定器/手持平移）96%、固定 4%；含手机相机取景器 UI 演示段 5 镜",
+   "gear_guess": "vivo X500 Pro 手机电影模式 4K 30fps 夜景实拍 + 手机屏幕录制（非无人机/电影机）"
+  },
+  "lighting": {
+   "lighting_overall": "重庆夜景/弱光环境光为主，霓虹 RGB 氛围光、红色钢桥灯与江岸照明；离线统计光比约 1.6:1、偏冷、浅景深虚化"
+  },
+  "grade": {
+   "grade_overall": "手机「电影人像·清冷银盐/日光胶片」色彩风格调色，青蓝冷调 + 高饱和红/紫霓虹；统一底部「vivo X500 Pro | 4K 30fps」相机水印与右下抖音账号水印"
+  },
+  "editing": {
+   "editing": "内容 0–46.533s / 42 镜，均 1.108s、中位 1.000s、最短 0.200s、最长 4.200s、54.16 刀/分；硬切 35 + 模糊转场 2 + 跳切 2 +  dissolving 1 + 闪白 1 + 甩镜 1；UI 段 9 镜均 0.755s(79.42 刀/分) → 成片段 33 镜均 1.204s(49.84 刀/分)；字幕 12 句、文字标注 45 处、花字 6 处（多为 UI/店招 OCR）；零解说"
+  },
+  "format": {
+   "format": "1280×720 16:9，30.0fps 原生（native30_share 0.871），49.533s（含末段 3.000s 平台关注卡）"
+  }
+ },
+ "story": {
+  "summary": "@摄影师张坤琨 49.533s vivo X500 Pro 手机电影模式弱光挑战展示片。0–2.20s 红色钢桥/交通灯/手握手机立题 → 2.20–6.80s 手机相机取景器「色彩风格」菜单实机切换（鲜明/清冷银盐/日光胶片/ZEISS，取景重庆喜来登双塔）→ 6.80–46.533s 33 镜重庆赛博朋克夜景成片（轻轨 2 号线、霓虹商业街、红色跨江钢桥、交通灯、室内扶梯、车流慢门、穹顶巨幕、两江游船），23.4–26.6s 红字「本片由vivo X500 Pro拍摄」，末段强过曝眩光转黑场 → 46.533–49.533s 3.000s 抖音关注卡。",
+  "hook": "0–2.20s 红色钢架桥 + 手握 vivo 手机实拍，2.20s 起直接展示手机相机取景器「色彩风格」菜单，用实机参数建立「弱光挑战」可信度",
+  "highlights": [
+   "2.20–6.80s 手机相机色彩风格菜单切换（鲜明↔清冷银盐）实机演示",
+   "21.567–25.767s 4.200s 全片最长镜（商场扶梯）+ 红字「本片由vivo X500 Pro拍摄」",
+   "30.133–31.367s 黄色出租车运动模糊与车流慢门拖影",
+   "45.833–46.533s 强过曝眩光实拍转黑场"
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_022",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_087",
+    "kind": ""
+   },
+   {
+    "id": "text_088",
+    "kind": ""
+   },
+   {
+    "id": "text_089",
+    "kind": ""
+   },
+   {
+    "id": "text_090",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

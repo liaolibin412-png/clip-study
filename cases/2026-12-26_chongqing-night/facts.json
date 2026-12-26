@@ -1,0 +1,84 @@
+{
+  "case_id": "2026-12-26_chongqing-night",
+  "title": "@摄影师张坤琨《夜幕下的重庆，本来就是一座巨型露天片场》",
+  "source": "<WORKSPACE>/douyin_7696509678435809610.mp4",
+  "status": "完整拆解+全量看图复核43/43已apply-review",
+  "archived_from": "<WORKSPACE>/out_chongqing-night",
+  "source_meta": {
+    "filename": "douyin_7696509678435809610.mp4",
+    "sha256_head": "fb64b769299f4984bdea415adbc9e86481701988493bf672be57d6ed62248bf9",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 49.533,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 77% + 代码/模板渲染 13% + 屏幕录制/截图 9%；叠加层：文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（38.3s）、界面截图（4.6s）；声音：BGM 99.4BPM（待确认，倾向现成曲库配乐） + 可能的音效 21 处（信号候选，待确认）；剪辑包装：字幕 12 句、花字 5 处、文字标注 36 处、可能有 12 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.724,
+  "reviewed_by_human": "研数(全量看图43/43：storyboard+原尺寸2列分组拼图5组+取景器菜单/第22镜暗场/第42镜过曝/末镜平台卡放大；apply-review 已并入)",
+  "shots": {
+    "count": 43,
+    "avg_duration_s": 1.152,
+    "median_duration_s": 1.0,
+    "min_duration_s": 0.2,
+    "max_duration_s": 4.2,
+    "transitions": {
+      "start": 1,
+      "blur": 2,
+      "cut": 35,
+      "jump": 2,
+      "dissolve": 1,
+      "flash": 1,
+      "whip": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 99.4,
+    "tempo_alternatives": [
+      49.7,
+      198.8
+    ],
+    "rms_dbfs": -11.8,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.052,
+    "cuts_on_onset_ratio": 0.952,
+    "cuts_on_onset_chance": 1.0,
+    "cuts_on_beat_ratio": 0.095,
+    "cuts_on_beat_chance": 0.085,
+    "beat_synced_edit": false,
+    "sfx_count": 8
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 12 句（中部/底部，最多 1 行）：白字、字高 4.1%；入场：直接出现×8、淡入×3、缩放弹出×1",
+      "花字 5 处（字号大、倾斜、多色/渐变、红色字、粗描边、橙色字）：「Dw>」、「轻 旅 酒」、「33」、「烧」、「店」",
+      "文字标注 36 处（其中 1 个跟着物体移动）：「CHONGOING」、「vivo X500 Pro」、「UYaC」、「0.6」、「拍照」、「抖音」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 9 处、切镜 4 处、字幕出现 2 处、花字出现 1 处",
+      "按台词定位 5 处（换文案时跟着这句话走，不按原秒数放）：花字「Dw>」 → 「Pro」开始后 0.0s、花字「轻 旅 酒」 → 「Pro」开始后 0.0s、花字「33」 → 「Pro」开始后 0.5s等",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 5.0–43.2s（2 段）、文字标注「摄影师张坤琨」 7.0–18.1s"
+    ],
+    "counts": {
+      "text": {
+        "label": 58,
+        "scene": 27,
+        "huazi": 7,
+        "subtitle": 12
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 12,
+    "subtitle_mean_chars": 7.4,
+    "subtitle_median_chars": 4.0,
+    "subtitle_max_chars": 24,
+    "sfx_anchored_count": 13,
+    "audio_sfx_event_count": 8
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
