@@ -1,0 +1,80 @@
+{
+  "case_id": "2026-12-26_dianyinggan-yinxiao",
+  "title": "杜导来啦《电影感音效分享》(年终总结混剪开场示范)",
+  "source": "<WORKSPACE>/douyin_7721759324687942649.mp4",
+  "status": "抽样看图复核13/25，未全量并入",
+  "archived_from": "<WORKSPACE>/out_dianyinggan-yinxiao",
+  "source_meta": {
+    "filename": "douyin_7721759324687942649.mp4",
+    "sha256_head": "604d63b7202e97d4f9d8faacf1e0b7e76ab80388a80c0c372209e8ae5d042fad",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 28.84,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 44% + 3D 渲染 23% + 代码/模板渲染 17% + AI 生成视频 16%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（11.9s）、实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（0.8s）；声音：BGM 120.2BPM（待确认，倾向现成曲库配乐） + 音效 4 处；剪辑包装：字幕 4 句、花字 3 处、文字标注 17 处、贴纸/动图 2 处、3 个音效卡在文字/贴纸出现上",
+  "confidence": 0.617,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 25,
+    "avg_duration_s": 1.154,
+    "median_duration_s": 0.96,
+    "min_duration_s": 0.2,
+    "max_duration_s": 3.28,
+    "transitions": {
+      "start": 1,
+      "cut": 22,
+      "flash": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 120.2,
+    "tempo_alternatives": [
+      60.1,
+      240.4
+    ],
+    "rms_dbfs": -15.2,
+    "peak_dbfs": -0.7,
+    "silence_ratio": 0.093,
+    "cuts_on_onset_ratio": 0.875,
+    "cuts_on_onset_chance": 1.0,
+    "cuts_on_beat_ratio": 0.167,
+    "cuts_on_beat_chance": 0.247,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 4 句（底部，最多 2 行）：灰字、字高 3.1%；入场：直接出现×2、淡入×1",
+      "花字 3 处（字号大、橙色字、弹出入场、倾斜、红色字）：「Q杜导来啦」、「Q杜导来啦」、「萬美酒」",
+      "文字标注 17 处：「抖音号: GeekDirec」、「GeekDirector」、「GeekDirector」、「Q杜导来啦」、「抖音」、「抖音号: GeekDirec」等",
+      "贴纸/动图 动态贴纸/GIF 2 处",
+      "音效卡点：文字标注出现 2 处、字幕出现 1 处",
+      "按台词定位 8 处（换文案时跟着这句话走，不按原秒数放）：文字标注「抖音号: GeekDirec」 → 「A FILM BY GeekDire」开始前 0.3s，对上「geekdirector」、文字标注「GeekDirector」 → 「A FILM BY GeekDire」开始后 0.7s，对上「geekdirector」、文字标注「GeekDirector」 → 「A FILM BY GeekDire」说完后 0.0s，对上「geekdirector」等",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音号: GeekDirec」 0.0–25.6s（4 段）、文字标注「抖音」 5.0–25.6s、文字标注「Q杜导来啦」 5.0–16.1s（2 段）"
+    ],
+    "counts": {
+      "text": {
+        "scene": 1,
+        "label": 24,
+        "subtitle": 4,
+        "huazi": 3
+      },
+      "stickers": 2
+    },
+    "subtitle_cues": 4,
+    "subtitle_mean_chars": 13,
+    "subtitle_median_chars": 10.5,
+    "subtitle_max_chars": 22,
+    "sfx_anchored_count": 13,
+    "audio_sfx_event_count": 4
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
