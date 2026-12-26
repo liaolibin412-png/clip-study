@@ -67,6 +67,7 @@
 | [`2026-12-26_jingtou-zujie-gongshi`](cases/2026-12-26_jingtou-zujie-gongshi/notes.md) �� С��̼�������ͷ��ӹ�ʽ�� | 66.667s �� 1280��720 | 42 | 1.587s | 12 �䣬�� 8.1 �� | 134.2 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_lvpai-kongjiezhou`](cases/2026-12-26_lvpai-kongjiezhou/notes.md) �� �ŵ��������͹ܴ������ļ������������� | 133.36s �� 1280��720 | 115 | 1.16s | 37 �䣬�� 9.3 �� | 178.2 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_yinyue-xianjie`](cases/2026-12-26_yinyue-xianjie/notes.md) �� ��Ů�������νӼ��ɡ�(��ӳPC��Ч��ѧ) | 167.233s �� 1280��720 | 56 | 2.986s | 27 �䣬�� 5.2 �� | None | False | QwenWork(������ͼ����) |
+| [`2026-12-26_lvpai-yinxiao`](cases/2026-12-26_lvpai-yinxiao/notes.md) �� �ŵ��������͹ܷ����Ľ���ж�Ƭ��(����+��Ч��ѧ) | 188.633s �� 1280��720 | 118 | 1.599s | 35 �䣬�� 5 �� | 178.2 | False | QwenWork(������ͼ����) |
 
 ## 未完成 / 待补跑
 

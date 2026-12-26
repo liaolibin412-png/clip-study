@@ -1,0 +1,85 @@
+{
+  "case_id": "2026-12-26_lvpai-yinxiao",
+  "title": "杜导来啦《油管风旅拍节奏感短片》(节奏+音效教学)",
+  "source": "<WORKSPACE>/douyin_7646606026414467761.mp4",
+  "status": "抽样看图复核13/118，未全量并入",
+  "archived_from": "<WORKSPACE>/out_lvpai-yinxiao",
+  "source_meta": {
+    "filename": "douyin_7646606026414467761.mp4",
+    "sha256_head": "aca23f85a2fb13e166b956bee1afad3e0b146a349ebbb8d9b8b7db984cc7fc46",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 188.633,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 78% + 3D 渲染 10% + 实拍 7% + 代码/模板渲染 3% + 静态图 + 推拉动效 2%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（121.6s）、实拍视频素材（13.1s）；声音：BGM 178.2BPM（待确认，倾向现成曲库配乐） + 音效 21 处；剪辑包装：字幕 35 句、花字 6 处、文字标注 208 处、贴纸/动图 4 处、4 个音效卡在文字/贴纸出现上",
+  "confidence": 0.557,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 118,
+    "avg_duration_s": 1.599,
+    "median_duration_s": 1.367,
+    "min_duration_s": 0.133,
+    "max_duration_s": 8.833,
+    "transitions": {
+      "start": 1,
+      "zoom": 2,
+      "cut": 100,
+      "dissolve": 1,
+      "blur": 4,
+      "flash": 5,
+      "wipe": 3,
+      "whip": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 178.2,
+    "tempo_alternatives": [
+      89.1,
+      356.4
+    ],
+    "rms_dbfs": -32.8,
+    "peak_dbfs": -9.3,
+    "silence_ratio": 0.028,
+    "cuts_on_onset_ratio": 0.846,
+    "cuts_on_onset_chance": 0.943,
+    "cuts_on_beat_ratio": 0.333,
+    "cuts_on_beat_chance": 0.361,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 35 句（底部，最多 2 行）：黑字、白描边、字高 5.0%；入场：直接出现×22、缩放弹出×5、滑入×4、淡入×3",
+      "花字 6 处（字号大、倾斜、棕色字、多色/渐变、橙色字、黄色字）：「WFC」、「大桔」、「重庆老火」、「洪崖洞」、「豆羊」、「营老」",
+      "文字标注 208 处（其中 9 个跟着物体移动）：「抖音」、「我重」、「Wo Zai Chong Q」、「西藏」、「Xizang」、「G4221」等",
+      "贴纸/动图 动态贴纸/GIF 4 处",
+      "音效卡点：文字标注出现 4 处、切镜 4 处",
+      "按台词定位 6 处（换文案时跟着这句话走，不按原秒数放）：文字标注「路远心远！」 → 「路远北运人」开始后 0.0s，对上「路远」、文字标注「NIAO」 → 「JINOONIAO FASH」开始后 0.0s，对上「niao」、文字标注「路远心远！」 → 「路远北运人」开始后 0.0s，对上「路远」等",
+      "常驻图层 7 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–185.6s（3 段）、文字标注「DIRECTOR DU」 4.7–185.6s（2 段）、文字标注「Q杜导来啦」 52.6–126.8s（2 段）、动态贴纸/GIF 71.4–74.7s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 216,
+        "scene": 11,
+        "subtitle": 35,
+        "huazi": 6
+      },
+      "stickers": 4
+    },
+    "subtitle_cues": 35,
+    "subtitle_mean_chars": 5,
+    "subtitle_median_chars": 5,
+    "subtitle_max_chars": 14,
+    "sfx_anchored_count": 43,
+    "audio_sfx_event_count": 44
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
