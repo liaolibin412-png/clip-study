@@ -64,6 +64,7 @@
 | [`2026-12-25_shenghuo-dongci`](cases/2026-12-25_shenghuo-dongci/notes.md) �� ʧ�ص������������Ǹ����ʡ� | 18.333s �� 1280��720 | 37 | 0.496s | 0 | 149.8 | False | QwenWork(������ͼ����) |
 | [`2026-12-25_bgm-shangtou`](cases/2026-12-25_bgm-shangtou/notes.md) �� ���Ű��ҡ�����BGMҲ̫��ͷ�˰ɡ� | 21.4s �� 1280��720 | 27 | 0.793s | 0 | 166.7 | False | QwenWork(������ͼ����) |
 | [`2026-12-25_mudanting-fantasy`](cases/2026-12-25_mudanting-fantasy/notes.md) �� tao.��Ϊ��»Ϊ���� һ���������ξ��� | 17.15s �� 720��960 | 17 | 1.009s | 0 | 147.7 | True | QwenWork(������ͼ����) |
+| [`2026-12-26_jingtou-zujie-gongshi`](cases/2026-12-26_jingtou-zujie-gongshi/notes.md) �� С��̼�������ͷ��ӹ�ʽ�� | 66.667s �� 1280��720 | 42 | 1.587s | 12 �䣬�� 8.1 �� | 134.2 | False | QwenWork(������ͼ����) |
 
 ## 未完成 / 待补跑
 
