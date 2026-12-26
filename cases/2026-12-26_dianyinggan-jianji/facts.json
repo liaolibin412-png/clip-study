@@ -1,0 +1,80 @@
+{
+  "case_id": "2026-12-26_dianyinggan-jianji",
+  "title": "杜导来啦《电影感剪辑，每一帧都有他独特的意义》",
+  "source": "<WORKSPACE>/douyin_7644556433376042170.mp4",
+  "status": "抽样看图复核9/52，未全量并入",
+  "archived_from": "<WORKSPACE>/out_dianyinggan-jianji",
+  "source_meta": {
+    "filename": "douyin_7644556433376042170.mp4",
+    "sha256_head": "cc0e7b7d0cdec9cae01e52f981a2b6482e01818b286b70efc3305828e9bfa2b9",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 59.24,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 56% + 实拍 13% + 3D 渲染 12% + 代码/模板渲染 12% + 静态图 + 推拉动效 7%；叠加层：花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（7.9s）；声音：BGM 152.0BPM（待确认，倾向现成曲库配乐） + 音效 9 处；剪辑包装：花字 2 处、文字标注 22 处、贴纸/动图 1 处、2 个音效卡在文字/贴纸出现上",
+  "confidence": 0.543,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 52,
+    "avg_duration_s": 1.139,
+    "median_duration_s": 0.88,
+    "min_duration_s": 0.12,
+    "max_duration_s": 3.08,
+    "transitions": {
+      "start": 1,
+      "cut": 43,
+      "flash": 2,
+      "blur": 3,
+      "dissolve": 2,
+      "glitch": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 152.0,
+    "tempo_alternatives": [
+      76.0,
+      304.0
+    ],
+    "rms_dbfs": -33.1,
+    "peak_dbfs": -8.6,
+    "silence_ratio": 0.047,
+    "cuts_on_onset_ratio": 0.863,
+    "cuts_on_onset_chance": 1.0,
+    "cuts_on_beat_ratio": 0.216,
+    "cuts_on_beat_chance": 0.283,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 2 处（字号大、多色/渐变、青色字、粗描边）：「平饭店」、「安贵产」",
+      "文字标注 22 处（其中 2 个跟着物体移动）：「抖音」、「抖音号: DirectorD」、「Q 杜导来啦」、「Q杜导来啦」、「TORDU」、「BY」等",
+      "贴纸/动图 静态贴纸/图片 1 处",
+      "音效卡点：切镜 4 处、文字标注出现 2 处",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–56.3s（2 段）、文字标注「抖音号: DirectorD」 0.0–56.1s（2 段）、文字标注「Q杜导来啦」 42.0–45.1s"
+    ],
+    "counts": {
+      "text": {
+        "label": 30,
+        "scene": 1,
+        "huazi": 2
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 10,
+    "audio_sfx_event_count": 12
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
