@@ -1,0 +1,84 @@
+{
+  "case_id": "2026-12-26_yizhen-bgm-qiluo",
+  "title": "一帧《BGM起落点丨一次性学会音乐启停！》",
+  "source": "<WORKSPACE>/douyin_7696494310404967720.mp4",
+  "status": "拆解45镜+抽样看图复核3/45+字幕49句还原",
+  "archived_from": "<WORKSPACE>/out_yizhen-bgm-qiluo",
+  "source_meta": {
+    "filename": "douyin_7696494310404967720.mp4",
+    "sha256_head": "50aa06a4ab9e9f221f0c420d35d0dff50eaa5fc11a2966c8b46213fe2aefc319",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 102.133,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 54% + 实拍 19% + 3D 渲染 15% + AI 生成视频 8% + 静态图 + 推拉动效 3% + 屏幕录制/截图 0%；叠加层：花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（19.6s）、录屏素材（0.3s）；声音：人声 + BGM 84.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 56 处（信号候选，待确认）；剪辑包装：字幕 49 句、花字 4 处、文字标注 111 处、可能有 26 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.545,
+  "reviewed_by_human": "WorkBuddy(抽样看图)",
+  "shots": {
+    "count": 45,
+    "avg_duration_s": 2.27,
+    "median_duration_s": 0.933,
+    "min_duration_s": 0.333,
+    "max_duration_s": 13.967,
+    "transitions": {
+      "start": 1,
+      "cut": 22,
+      "flash": 13,
+      "dissolve": 1,
+      "jump": 8
+    }
+  },
+  "audio": {
+    "tempo_bpm": 84.7,
+    "tempo_alternatives": [
+      42.4,
+      169.4
+    ],
+    "rms_dbfs": -19.2,
+    "peak_dbfs": -0.3,
+    "silence_ratio": 0.133,
+    "cuts_on_onset_ratio": 0.886,
+    "cuts_on_onset_chance": 0.855,
+    "cuts_on_beat_ratio": 0.091,
+    "cuts_on_beat_chance": 0.114,
+    "beat_synced_edit": false,
+    "sfx_count": 33
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 49 句（中部/底部，最多 1 行）：白字、字高 5.8%；入场：直接出现×33、缩放弹出×1；说到关键词时变色",
+      "花字 4 处（字号大、倾斜、多色/渐变、橙色字）：「抖音」、「12」、「12」、「高潮」",
+      "文字标注 111 处（其中 4 个跟着物体移动）：「抖音号: 209312033」、「Q一帧」、「剪辑」、「你真白」、「你真的会剪辑」、「抖音」等",
+      "数字计数 1 处：「00:05:27:05」",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 13 处、字幕出现 11 处、切镜 4 处、花字出现 2 处",
+      "按台词定位 6 处（换文案时跟着这句话走，不按原秒数放）：花字「高潮」 → 「在情绪铺垫与情绪高潮之间」开始后 1.5s，对上「高潮」、文字标注「声音分离」 → 「分离音频」说完后 0.0s，对上「分离」、文字标注「分离音频」 → 「分离音频」说完后 0.0s，对上「分离音频」等",
+      "常驻图层 5 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音号: 209312033」 0.0–4.6s、文字标注「抖音」 1.5–21.1s（2 段）、文字标注「Q一帧」 2.5–4.6s、文字标注「生日」 20.3–28.7s等"
+    ],
+    "counts": {
+      "text": {
+        "huazi": 6,
+        "label": 297,
+        "scene": 160,
+        "subtitle": 49,
+        "counter": 23,
+        "title": 1
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 49,
+    "subtitle_mean_chars": 6.2,
+    "subtitle_median_chars": 5,
+    "subtitle_max_chars": 16,
+    "sfx_anchored_count": 23,
+    "audio_sfx_event_count": 33
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}

@@ -85,6 +85,7 @@
 | [`2026-12-26_footsteps-journey`](cases/2026-12-26_footsteps-journey/notes.md) · @阿燚不是焱《"脚下走过的每一步，便是我的旅途之最。"》 | 29.783s · 960×720 | 46 | 0.647s | 19 句，均 10.9 字 | 161.5 | False | 研数(全量看图46/46：storyboard+原尺寸4:3分组拼图5组；apply-review 已并入) |
 | [`2026-12-26_shenghuo-lvdong`](cases/2026-12-26_shenghuo-lvdong/notes.md) · 失控的土豆《生活是一种律动》(自建节拍器空镜片) | 18.667s · 1280×720 | 39 | 0.479s | 0 | 82.0 | False | QwenWork(抽样看图复核) |
 | [`2026-12-26_chuangketie`](cases/2026-12-26_chuangketie/notes.md) �� ʧ�ص�������ʱ���Ǿ޴�Ĵ�������(֡�����н��Ƭ) | 18.167s �� 1280��720 | 53 | 0.343s | 0 | 132.5 | False | QwenWork(������ͼ����) |
+| [`2026-12-26_yizhen-bgm-qiluo`](cases/2026-12-26_yizhen-bgm-qiluo/notes.md) · 一帧《BGM起落点丨一次性学会音乐启停！》 | 102.133s · 1280×720 | 45 | 2.27s | 49 句，均 6.2 字 | 84.7 | False | WorkBuddy(抽样看图) |
 
 ## 未完成 / 待补跑
 
