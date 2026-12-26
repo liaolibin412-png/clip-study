@@ -1,0 +1,79 @@
+{
+  "case_id": "2026-12-26_yinyue-xianjie",
+  "title": "神女《音乐衔接技巧》(剪映PC音效教学)",
+  "source": "<WORKSPACE>/douyin_7723192088045900969.mp4",
+  "status": "抽样看图复核14/56，未全量并入",
+  "archived_from": "<WORKSPACE>/out_yinyue-xianjie",
+  "source_meta": {
+    "filename": "douyin_7723192088045900969.mp4",
+    "sha256_head": "8cd2e410bca86c387e92a5b2959f82659e735ebad450f8bcb40145516681737b",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 167.233,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 81% + 实拍 9% + 3D 渲染 5% + AI 生成视频 4%；叠加层：文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（10.3s）、实拍视频素材（4.5s）；声音：人声 + 音效 30 处；剪辑包装：字幕 27 句、文字标注 85 处、3 个音效卡在文字/贴纸出现上",
+  "confidence": 0.684,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 56,
+    "avg_duration_s": 2.986,
+    "median_duration_s": 1.617,
+    "min_duration_s": 0.167,
+    "max_duration_s": 11.9,
+    "transitions": {
+      "start": 1,
+      "cut": 43,
+      "blur": 1,
+      "wipe": 3,
+      "jump": 6,
+      "flash": 1,
+      "zoom": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -14.4,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.034,
+    "cuts_on_onset_ratio": 0.782,
+    "cuts_on_onset_chance": 0.927,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 27 句（底部，最多 1 行）：白字、字高 5.4%；入场：直接出现×14、缩放弹出×3、淡入×2、滑入×1；说到关键词时变色",
+      "文字标注 85 处（其中 1 个跟着物体移动）：「抖音」、「抖音号：4334101685」、「Ping Boom Majo」、「Reverse riser 」、「为什么剪辑大神的音效听起来高」、「Q神女」等",
+      "数字计数 2 处：「100:20」、「0025」",
+      "音效卡点：字幕出现 2 处、切镜 1 处、文字标注出现 1 处",
+      "常驻图层 5 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–5.0s、文字标注「抖音号：4334101685」 0.0–5.0s、文字标注「你的音效却总显得平平无奇」 4.3–6.4s、文字标注「Q神女」 6.3–12.9s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 498,
+        "scene": 1383,
+        "subtitle": 27,
+        "counter": 21
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 27,
+    "subtitle_mean_chars": 5.2,
+    "subtitle_median_chars": 3,
+    "subtitle_max_chars": 12,
+    "sfx_anchored_count": 94,
+    "audio_sfx_event_count": 32
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
