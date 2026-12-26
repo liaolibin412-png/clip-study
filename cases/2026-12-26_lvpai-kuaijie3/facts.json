@@ -1,0 +1,77 @@
+{
+  "case_id": "2026-12-26_lvpai-kuaijie3",
+  "title": "杜导来啦《旅拍剪辑技法分享：控节奏》意象链短片v3",
+  "source": "<WORKSPACE>/douyin_7717312400794442085.mp4",
+  "status": "抽样看图复核12/15（末尾4镜全看），未全量并入",
+  "archived_from": "<WORKSPACE>/out_lvpai-kuaijie3",
+  "source_meta": {
+    "filename": "douyin_7717312400794442085.mp4",
+    "sha256_head": "5aae92292108922d05e689e69f486f85b1773689e1f34951ee844c53570eec56",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 18.8,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 47% + 代码/模板渲染 32% + AI 生成视频 14% + 3D 渲染 6%；叠加层：文字标注、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（7.9s）、实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（1.0s）；声音：BGM 103.4BPM（待确认，倾向现成曲库配乐） + 音效 4 处；剪辑包装：文字标注 15 处、2 个音效卡在文字/贴纸出现上",
+  "confidence": 0.718,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 15,
+    "avg_duration_s": 1.253,
+    "median_duration_s": 0.96,
+    "min_duration_s": 0.32,
+    "max_duration_s": 3.08,
+    "transitions": {
+      "start": 1,
+      "flash": 1,
+      "cut": 12,
+      "blur": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 103.4,
+    "tempo_alternatives": [
+      51.7,
+      206.7
+    ],
+    "rms_dbfs": -17.2,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.248,
+    "cuts_on_onset_ratio": 0.786,
+    "cuts_on_onset_chance": 0.823,
+    "cuts_on_beat_ratio": 0.071,
+    "cuts_on_beat_chance": 0.089,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "文字标注 15 处：「抖音」、「抖音号: GeekDirec」、「Q杜导来啦」、「AFILMBY GeekDi」、「GeekDirector」、「杜导来啦」等",
+      "数字计数 2 处：「25」、「46」",
+      "音效卡点：文字标注出现 1 处、counter_in 1 处",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–15.8s（2 段）、文字标注「抖音号: GeekDirec」 0.0–15.6s（5 段）、文字标注「AFILMBY GeekDi」 0.4–9.6s"
+    ],
+    "counts": {
+      "text": {
+        "label": 23,
+        "counter": 2,
+        "scene": 1
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 4,
+    "audio_sfx_event_count": 5
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
