@@ -71,6 +71,7 @@
 | [`2026-12-26_dianyinggan-jianji`](cases/2026-12-26_dianyinggan-jianji/notes.md) �� �ŵ���������Ӱ�м�����ÿһ֡���������ص����塷 | 59.24s �� 1280��720 | 52 | 1.139s | 0 | 152.0 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_shijianxian-fenxiang`](cases/2026-12-26_shijianxian-fenxiang/notes.md) �� �ŵ�����������֮��ʱ���߷�����(����ʱ���߽�ѧ) | 107.0s �� 720��1280 | 103 | 1.039s | 55 �䣬�� 9.3 �� | 178.2 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_dianyinggan-yinxiao`](cases/2026-12-26_dianyinggan-yinxiao/notes.md) �� �ŵ���������Ӱ����Ч������(�����ܽ�������ʾ��) | 28.84s �� 1280��720 | 25 | 1.154s | 4 �䣬�� 13 �� | 120.2 | False | QwenWork(������ͼ����) |
+| [`2026-12-26_wangjiawei-kuaiqie`](cases/2026-12-26_wangjiawei-kuaiqie/notes.md) �� �ŵ���������Ƭ���ؽ��ࣺ������Ȼ�����������硷 | 15.04s �� 1280��720 | 16 | 0.94s | 3 �䣬�� 12.3 �� | 184.6 | False | QwenWork(������ͼ����) |
 
 ## 未完成 / 待补跑
 

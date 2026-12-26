@@ -1,0 +1,80 @@
+{
+  "case_id": "2026-12-26_wangjiawei-kuaiqie",
+  "title": "杜导来啦《大片级控节奏：城市自然快切王家卫风》",
+  "source": "<WORKSPACE>/douyin_7720893837397081275.mp4",
+  "status": "抽样看图复核10/16，未全量并入",
+  "archived_from": "<WORKSPACE>/out_wangjiawei-kuaiqie",
+  "source_meta": {
+    "filename": "douyin_7720893837397081275.mp4",
+    "sha256_head": "016d758d00a2eb360fd81002f7998b918d4a70afc3da6d3354f5f44720eb465d",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 15.04,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 41% + 代码/模板渲染 35% + 3D 渲染 17% + AI 生成视频 6%；叠加层：动态贴纸/GIF、花字、文字标注、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（5.5s）、实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（0.8s）；声音：BGM 184.6BPM（待确认，倾向现成曲库配乐） + 音效 3 处；剪辑包装：字幕 3 句、花字 2 处、文字标注 8 处、贴纸/动图 4 处、2 个音效卡在文字/贴纸出现上",
+  "confidence": 0.708,
+  "reviewed_by_human": "QwenWork(抽样看图复核)",
+  "shots": {
+    "count": 16,
+    "avg_duration_s": 0.94,
+    "median_duration_s": 0.78,
+    "min_duration_s": 0.36,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 12,
+      "blur": 1,
+      "whip": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 184.6,
+    "tempo_alternatives": [
+      92.3,
+      369.1
+    ],
+    "rms_dbfs": -11.7,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.289,
+    "cuts_on_onset_ratio": 0.933,
+    "cuts_on_onset_chance": 0.806,
+    "cuts_on_beat_ratio": 0.4,
+    "cuts_on_beat_chance": 0.288,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 3 句（底部，最多 2 行）：灰字、字高 4.0%；入场：直接出现×1、滑入×1",
+      "花字 2 处（字号大、黄色字、绿色字）：「Q杜导来啦」、「Q杜导来啦」",
+      "文字标注 8 处：「抖音」、「抖音号: GeekDirec」、「GeekDirector」、「Q杜导来啦」、「Q杜导来啦」、「tor」等",
+      "贴纸/动图 动态贴纸/GIF 4 处",
+      "音效卡点：文字标注出现 1 处、切镜 1 处、花字出现 1 处",
+      "按台词定位 7 处（换文案时跟着这句话走，不按原秒数放）：文字标注「抖音号: GeekDirec」 → 「A FILM BY GeekDire」开始前 0.5s，对上「geekdirector」、花字「Q杜导来啦」 → 「A FILM BY」开始后 3.5s、动态贴纸/GIF → 「A FILM BY」开始后 5.7s等",
+      "常驻图层 2 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–12.1s（2 段）、文字标注「抖音号: GeekDirec」 0.0–12.1s（3 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 14,
+        "subtitle": 3,
+        "huazi": 2
+      },
+      "stickers": 4
+    },
+    "subtitle_cues": 3,
+    "subtitle_mean_chars": 12.3,
+    "subtitle_median_chars": 9,
+    "subtitle_max_chars": 22,
+    "sfx_anchored_count": 4,
+    "audio_sfx_event_count": 3
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
