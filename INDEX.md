@@ -91,6 +91,7 @@
 | [`2026-12-26_yejianshanhe-audio`](cases/2026-12-26_yejianshanhe-audio/notes.md) · 烨见山河《音乐衔接与音频衔接技巧》 | 146.233s · 1280×720 | 46 | 3.179s | 21 句，均 8.2 字 | 126.0 | False | 抽样看图+逐字OCR |
 | [`2026-12-26_john-vortex-depth`](cases/2026-12-26_john-vortex-depth/notes.md) · John.《漩涡吸入和纵深重建特效搭配》 | —s · — | 6 | —s | 0 | — | — | 全量看图 6/6 |
 | [`2026-12-26_niandu-huigu-moban`](cases/2026-12-26_niandu-huigu-moban/notes.md) �� ��ѩ/����������2026��Ȼع��á�(��ӳģ������) | 21.317s �� 1280��720 | 22 | 0.969s | 0 | 184.6 | False | QwenWork(������ͼ����) |
+| [`2026-12-26_ai-yunjing-5`](cases/2026-12-26_ai-yunjing-5/notes.md) �� �賿�����᰸��5���ر�AI�˾��ַ���(AI��ʾ������) | 44.367s �� 720��1280 | 11 | 4.033s | 27 �䣬�� 23.4 �� | 84.7 | False | QwenWork(ȫƬ��ͼ����) |
 
 ## 未完成 / 待补跑
 

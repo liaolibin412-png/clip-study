@@ -1,0 +1,79 @@
+{
+  "case_id": "2026-12-26_ai-yunjing-5",
+  "title": "凌晨三点提案《5个必备AI运镜手法》(AI提示词首例)",
+  "source": "<WORKSPACE>/douyin_7716580605269441946.mp4",
+  "status": "全片11/11逐镜看图复核，教学文字逐字OCR，已全量并入",
+  "archived_from": "<WORKSPACE>/out_ai-yunjing-5",
+  "source_meta": {
+    "filename": "douyin_7716580605269441946.mp4",
+    "sha256_head": "95a8aa62a9b94bd02ccecd66f2f4e2d98e59aaca8b70163e50b4cf7fdc7c0e75",
+    "width": 720,
+    "height": 1280,
+    "fps": 58.039,
+    "duration": 44.367,
+    "aspect_ratio": "9:16",
+    "has_audio": true
+  },
+  "verdict": "混合制作：AI 生成视频 77% + 代码/模板渲染 23%（其中 37% 时长有影视片段线索（黑边版式），可能是影视解说或混剪，需看图确认）；叠加层：字幕、标题（代码/剪辑软件合成）；声音：人声 + BGM 84.7BPM（待确认，倾向现成曲库配乐） + 音效 8 处；剪辑包装：字幕 27 句、标题 4 处、文字标注 14 处、4 个音效卡在文字/贴纸出现上",
+  "confidence": 0.803,
+  "reviewed_by_human": "QwenWork(全片看图复核)",
+  "shots": {
+    "count": 11,
+    "avg_duration_s": 4.033,
+    "median_duration_s": 2.95,
+    "min_duration_s": 0.317,
+    "max_duration_s": 7.05,
+    "transitions": {
+      "start": 1,
+      "jump": 8,
+      "cut": 1,
+      "wipe": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 84.7,
+    "tempo_alternatives": [
+      42.4,
+      169.4
+    ],
+    "rms_dbfs": -17.6,
+    "peak_dbfs": -1.5,
+    "silence_ratio": 0.065,
+    "cuts_on_onset_ratio": 0.7,
+    "cuts_on_onset_chance": 0.882,
+    "cuts_on_beat_ratio": 0.2,
+    "cuts_on_beat_chance": 0.085,
+    "beat_synced_edit": false,
+    "sfx_count": null
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 27 句（中部/底部/顶部，最多 1 行）：白字、关键词白色高亮、字高 1.6%；入场：直接出现×18、滑入×5、淡入×3；说到关键词时变色",
+      "标题 4 处：「SHOT LAB CAMER」、「EX.04」、「5 个必备 AI 运镜手法」、「何时用·啥效果·提示词直接拿」",
+      "文字标注 14 处（其中 1 个跟着物体移动）：「01 FPV俯冲」、「02 子弹时间」、「03 希区柯克」、「04 遮挡穿越」、「05 焦点拉移」、「何时用」等",
+      "音效卡点：字幕出现 3 处、标题出现 1 处",
+      "常驻图层 12 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：标题「SHOT LAB CAMER」 0.0–41.5s、标题「5 个必备 AI 运镜手法」 0.0–41.5s、标题「何时用·啥效果·提示词直接拿」 0.0–41.5s、文字标注「01 FPV俯冲」 0.0–41.1s（2 段）等"
+    ],
+    "counts": {
+      "text": {
+        "label": 29,
+        "title": 4,
+        "scene": 54,
+        "subtitle": 27
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 27,
+    "subtitle_mean_chars": 23.4,
+    "subtitle_median_chars": 17,
+    "subtitle_max_chars": 72,
+    "sfx_anchored_count": 5,
+    "audio_sfx_event_count": 12
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
