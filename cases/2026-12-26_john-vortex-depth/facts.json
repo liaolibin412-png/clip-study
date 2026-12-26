@@ -1,0 +1,40 @@
+{
+  "case_id": "2026-12-26_john-vortex-depth",
+  "title": "John.《漩涡吸入和纵深重建特效搭配》",
+  "source": "抖音图文 slides 7721376661409039865",
+  "status": "图文6张全量看图；参数逐条还原并落地 vortex_fx.py",
+  "archived_from": "抖音图文 slides（非视频，无 rea-video breakdown）",
+  "media_type": "slides",
+  "source_meta": {
+    "filename": null,
+    "duration": null,
+    "width": null,
+    "height": null
+  },
+  "shots": {
+    "count": 6,
+    "avg_duration_s": null
+  },
+  "packaging": {
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": 0
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "beat_synced_edit": null
+  },
+  "reviewed_by_human": "全量看图 6/6",
+  "slides_meta": {
+    "author": "John.",
+    "desc": "漩涡吸入和纵深重建特效搭配真的太完美啦！ “偏爱错位的光景，温柔总在回望时”#剪映PC #剪映剪辑 #剪辑教程 #inmyfeelings #剪映特效",
+    "stats": {
+      "aweme_id": "7721376661409039865",
+      "comment_count": 3,
+      "digg_count": 476,
+      "play_count": 0,
+      "share_count": 33,
+      "collect_count": 340
+    },
+    "images": 6
+  }
+}

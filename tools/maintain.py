@@ -26,7 +26,8 @@ def status():
         if not c.is_dir():
             continue
         f = load_facts(c)
-        miss = [x for x in REQUIRED if not (c / x).exists()]
+        req = ["notes.md", "facts.json", "slides"] if (f or {}).get("media_type") == "slides" else REQUIRED
+        miss = [x for x in req if not (c / x).exists()]
         status_txt = (f or {}).get("status") or "无 facts.json"
         reviewed = (f or {}).get("reviewed_by_human")
         flag = "OK" if not miss and f else "PARTIAL"
@@ -36,8 +37,10 @@ def status():
         if miss:
             print(f"          缺失: {', '.join(miss)}")
         if f:
-            print(f"          指标: {f['shots']['count']}镜 / 均{f['shots']['avg_duration_s']}s / "
-                  f"字幕{f['packaging']['subtitle_cues']}句 / BPM {f['audio']['tempo_bpm']}")
+            s, p, a = f.get("shots", {}), f.get("packaging", {}), f.get("audio", {})
+            dur = s.get("avg_duration_s")
+            print(f"          指标: {s.get('count')}镜 / 均{dur if dur is not None else '—'}s / "
+                  f"字幕{p.get('subtitle_cues')}句 / BPM {a.get('tempo_bpm') if a.get('tempo_bpm') is not None else '—'}")
 
     print("\n=== 库外关联路径检查 ===")
     paths = {
@@ -64,14 +67,20 @@ def index_row(case_id: str):
     if not f:
         print(f"未找到 {case_id}/facts.json", file=sys.stderr)
         sys.exit(1)
-    s, a, p = f["shots"], f["audio"], f["packaging"]
+    s, a, p = f.get("shots", {}), f.get("audio", {}), f.get("packaging", {})
     title = f["title"]
-    dur = f["source_meta"]["duration"]
-    wh = f"{f['source_meta']['width']}×{f['source_meta']['height']}"
-    subs = f"{p['subtitle_cues']} 句，均 {p['subtitle_mean_chars']} 字" if p["subtitle_mean_chars"] else "0"
+    sm = f.get("source_meta", {})
+    dur = sm.get("duration")
+    wh = (f"{sm['width']}×{sm['height']}" if sm.get("width") and sm.get("height") else "—")
+    subs = f"{p.get('subtitle_cues')} 句，均 {p['subtitle_mean_chars']} 字" if p.get("subtitle_mean_chars") else "0"
+    avg = s.get("avg_duration_s")
+    bpm = a.get("tempo_bpm")
+    beat = a.get("beat_synced_edit")
     print(f"| [`{case_id}`](cases/{case_id}/notes.md) · {title} | "
-          f"{dur}s · {wh} | {s['count']} | {s['avg_duration_s']}s | {subs} | "
-          f"{a['tempo_bpm']} | {a['beat_synced_edit']} | {f['reviewed_by_human'] or '未复核'} |")
+          f"{dur if dur is not None else '—'}s · {wh} | {s.get('count', '—')} | "
+          f"{avg if avg is not None else '—'}s | {subs} | "
+          f"{bpm if bpm is not None else '—'} | {beat if beat is not None else '—'} | "
+          f"{f.get('reviewed_by_human') or '未复核'} |")
 
 
 if __name__ == "__main__":

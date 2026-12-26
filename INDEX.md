@@ -86,6 +86,10 @@
 | [`2026-12-26_shenghuo-lvdong`](cases/2026-12-26_shenghuo-lvdong/notes.md) · 失控的土豆《生活是一种律动》(自建节拍器空镜片) | 18.667s · 1280×720 | 39 | 0.479s | 0 | 82.0 | False | QwenWork(抽样看图复核) |
 | [`2026-12-26_chuangketie`](cases/2026-12-26_chuangketie/notes.md) �� ʧ�ص�������ʱ���Ǿ޴�Ĵ�������(֡�����н��Ƭ) | 18.167s �� 1280��720 | 53 | 0.343s | 0 | 132.5 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_yizhen-bgm-qiluo`](cases/2026-12-26_yizhen-bgm-qiluo/notes.md) · 一帧《BGM起落点丨一次性学会音乐启停！》 | 102.133s · 1280×720 | 45 | 2.27s | 49 句，均 6.2 字 | 84.7 | False | WorkBuddy(抽样看图) |
+| [`2026-12-26_yizhen-bgm-qiluo`](cases/2026-12-26_yizhen-bgm-qiluo/notes.md) · 一帧《BGM起落点丨一次性学会音乐启停！》 | 102.133s · 1280×720 | 45 | 2.27s | 49 句，均 6.2 字 | 84.7 | False | WorkBuddy(抽样看图) |
+| [`2026-12-26_tiandao-sunflower`](cases/2026-12-26_tiandao-sunflower/notes.md) · 田导《Sunflower | 氛围感电影感》 | 22.88s · 960×720 | 28 | 0.817s | 0 | 178.2 | False | 抽样看图(QwenWork) |
+| [`2026-12-26_yejianshanhe-audio`](cases/2026-12-26_yejianshanhe-audio/notes.md) · 烨见山河《音乐衔接与音频衔接技巧》 | 146.233s · 1280×720 | 46 | 3.179s | 21 句，均 8.2 字 | 126.0 | False | 抽样看图+逐字OCR |
+| [`2026-12-26_john-vortex-depth`](cases/2026-12-26_john-vortex-depth/notes.md) · John.《漩涡吸入和纵深重建特效搭配》 | —s · — | 6 | —s | 0 | — | — | 全量看图 6/6 |
 
 ## 未完成 / 待补跑
 

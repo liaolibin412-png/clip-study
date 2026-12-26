@@ -1,0 +1,77 @@
+{
+  "case_id": "2026-12-26_tiandao-sunflower",
+  "title": "田导《Sunflower | 氛围感电影感》",
+  "source": "<WORKSPACE>/douyin_7690134312708082979.mp4",
+  "status": "拆镜28/内容27；抽样看图4/28；末镜3.00s平台卡第32例",
+  "archived_from": "<WORKSPACE>/out_tiandao-sunflower",
+  "source_meta": {
+    "filename": "douyin_7690134312708082979.mp4",
+    "sha256_head": "d2039a0e32948ad35bb2879ac8cbba9c8a16b461ee6f4ea4151ae55ebc7d43c8",
+    "width": 960,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 22.88,
+    "aspect_ratio": "4:3",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 55% + 3D 渲染 31% + 代码/模板渲染 14%；叠加层：花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（1.9s）；声音：BGM 178.2BPM（待确认，倾向现成曲库配乐） + 可能的音效 22 处（信号候选，待确认）；剪辑包装：花字 4 处、文字标注 33 处、可能有 18 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.475,
+  "reviewed_by_human": "抽样看图(QwenWork)",
+  "shots": {
+    "count": 28,
+    "avg_duration_s": 0.817,
+    "median_duration_s": 0.72,
+    "min_duration_s": 0.28,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "blur": 3,
+      "cut": 22,
+      "wipe": 1,
+      "flash": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 178.2,
+    "tempo_alternatives": [
+      89.1,
+      356.4
+    ],
+    "rms_dbfs": -16.1,
+    "peak_dbfs": -4.8,
+    "silence_ratio": 0.111,
+    "cuts_on_onset_ratio": 0.963,
+    "cuts_on_onset_chance": 0.88,
+    "cuts_on_beat_ratio": 0.296,
+    "cuts_on_beat_chance": 0.196,
+    "beat_synced_edit": false,
+    "sfx_count": 9
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 4 处（字号大、倾斜、橙色字、多色/渐变、棕色字、弹出入场）：「家园利店」、「头屏干内面」、「牙料」、「制载杂置米线15」",
+      "文字标注 33 处（其中 1 个跟着物体移动）：「抖音」、「抖音号: laym1478 」、「Q田导」、「Q田导」、「抖音」、「抖音号: laym1478」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 17 处、切镜 3 处、花字出现 1 处",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–19.6s（2 段）、文字标注「抖音号: laym1478 」 0.0–19.6s（3 段）、文字标注「Q田导」 5.0–12.1s（2 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 38,
+        "huazi": 5
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 13,
+    "audio_sfx_event_count": 9
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}

@@ -112,7 +112,8 @@ def push_github(case_id: str):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out-dir", required=True)
+    ap.add_argument("--out-dir", help="rea-video 拆解输出目录（视频案例用）")
+    ap.add_argument("--slides-dir", help="图文 slides 图片目录（非视频案例用，含 slide_*.webp 与 meta.json）")
     ap.add_argument("--case-id", required=True)
     ap.add_argument("--title", default="")
     ap.add_argument("--source", default="")
@@ -123,20 +124,58 @@ def main():
     ap.add_argument("--no-push", action="store_true")
     args = ap.parse_args()
 
-    out_dir = Path(args.out_dir)
+    if not args.out_dir and not args.slides_dir:
+        ap.error("需提供 --out-dir 或 --slides-dir")
     case_id = args.case_id
+    dest_dir = ROOT / "cases" / case_id
+    dest_dir.mkdir(parents=True, exist_ok=True)
     # 1. 归档事实与证据
-    cmd = [sys.executable, str(TOOLS / "archive_case.py"), str(out_dir), case_id,
-           "--title", args.title or case_id,
-           "--source", sanitize_path(args.source),
-           "--status", args.status,
-           "--reviewed-by", args.reviewed_by or "未标注"]
-    print("[1/4] 归档:", run(cmd, capture=True).stdout.strip())
+    if args.slides_dir:
+        # 图文 slides 无 breakdown.json：写同 schema 的 facts.json，缺失指标一律 None，不编造统计
+        import json
+        import shutil
+        sd = Path(args.slides_dir)
+        slides = sorted(sd.glob("slide_*"))
+        meta = json.loads((sd / "meta.json").read_text(encoding="utf-8")) if (sd / "meta.json").exists() else {}
+        (dest_dir / "slides").mkdir(exist_ok=True)
+        for p in slides:
+            shutil.copy2(p, dest_dir / "slides" / p.name)
+        facts = {
+            "case_id": case_id,
+            "title": args.title or case_id,
+            "source": sanitize_path(args.source or "抖音图文 slides"),
+            "status": args.status,
+            "archived_from": "抖音图文 slides（非视频，无 rea-video breakdown）",
+            "media_type": "slides",
+            "source_meta": {"filename": None, "duration": None, "width": None, "height": None},
+            "shots": {"count": len(slides), "avg_duration_s": None},
+            "packaging": {"subtitle_cues": 0, "subtitle_mean_chars": 0},
+            "audio": {"tempo_bpm": None, "beat_synced_edit": None},
+            "reviewed_by_human": args.reviewed_by or "未标注",
+            "slides_meta": {"author": meta.get("author"), "desc": meta.get("desc"),
+                            "stats": meta.get("stats"), "images": len(slides)},
+        }
+        (dest_dir / "facts.json").write_text(json.dumps(facts, ensure_ascii=False, indent=2), encoding="utf-8")
+        arch_msg = f"OK {case_id} slides={len(slides)} files={len(slides)}"
+    else:
+        out_dir = Path(args.out_dir)
+        cmd = [sys.executable, str(TOOLS / "archive_case.py"), str(out_dir), case_id,
+               "--title", args.title or case_id,
+               "--source", sanitize_path(args.source),
+               "--status", args.status,
+               "--reviewed-by", args.reviewed_by or "未标注"]
+        arch_msg = run(cmd, capture=True).stdout.strip()
+    print("[1/4] 归档:", arch_msg)
 
     # 2. notes 脱敏落库 + 双写运行时知识库
     kb_msg = "SKIP(未提供 notes)"
     if args.notes:
         src = Path(args.notes)
+        # 相对路径按 cwd 找不到时回退到 clip-study 根（INTAKE 示例默认在该目录执行）
+        if not src.exists() and not src.is_absolute():
+            alt = ROOT / args.notes
+            if alt.exists():
+                src = alt
         if src.exists():
             dest = ROOT / "cases" / case_id / "notes.md"
             dest.write_text(sanitize_text(src.read_text(encoding="utf-8")), encoding="utf-8")

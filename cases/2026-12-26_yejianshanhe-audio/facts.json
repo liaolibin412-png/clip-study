@@ -1,0 +1,79 @@
+{
+  "case_id": "2026-12-26_yejianshanhe-audio",
+  "title": "烨见山河《音乐衔接与音频衔接技巧》",
+  "source": "<WORKSPACE>/douyin_7723420767228837861.mp4",
+  "status": "拆镜46/内容45；逐字OCR还原全部教学步骤；末镜3.00s平台卡第33例",
+  "archived_from": "<WORKSPACE>/out_yejianshanhe-audio",
+  "source_meta": {
+    "filename": "douyin_7723420767228837861.mp4",
+    "sha256_head": "d8d73f0135e1984e33e580b8585a0925dc5f3551720b9aa27c3f2229e0a715b4",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 146.233,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：代码/模板渲染 84% + 实拍 9% + 3D 渲染 5% + AI 生成视频 1%；叠加层：文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（13.7s）；声音：人声 + BGM 126.0BPM（待确认，倾向现成曲库配乐） + 可能的音效 82 处（信号候选，待确认）；剪辑包装：字幕 21 句、文字标注 22 处、可能有 14 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.713,
+  "reviewed_by_human": "抽样看图+逐字OCR",
+  "shots": {
+    "count": 46,
+    "avg_duration_s": 3.179,
+    "median_duration_s": 1.417,
+    "min_duration_s": 0.2,
+    "max_duration_s": 19.5,
+    "transitions": {
+      "start": 1,
+      "cut": 38,
+      "blur": 1,
+      "wipe": 2,
+      "jump": 4
+    }
+  },
+  "audio": {
+    "tempo_bpm": 126.0,
+    "tempo_alternatives": [
+      63.0,
+      252.1
+    ],
+    "rms_dbfs": -14.9,
+    "peak_dbfs": -0.0,
+    "silence_ratio": 0.04,
+    "cuts_on_onset_ratio": 0.822,
+    "cuts_on_onset_chance": 0.907,
+    "cuts_on_beat_ratio": 0.0,
+    "cuts_on_beat_chance": 0.078,
+    "beat_synced_edit": false,
+    "sfx_count": 24
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 21 句（中部/底部/顶部，最多 2 行）：白字、字高 4.3%；入场：直接出现×17、逐字出现×1；说到关键词时变色",
+      "文字标注 22 处：「抖音号: GOPP82678」、「Q烨见山河」、「Ping Boom Majo」、「为什么剪辑大神的音效听起来高」、「你的音效却总显得平平无奇」、「抖音」等",
+      "可能的音效卡点（信号候选，待确认）：切镜 14 处、文字标注出现 7 处、字幕出现 7 处",
+      "常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音号: GOPP82678」 0.0–5.0s、文字标注「抖音」 5.0–50.4s、文字标注「绝大多数人从第一步搜音效就搞」 7.0–10.0s、文字标注「riser+故障耳鸣」 42.7–44.8s"
+    ],
+    "counts": {
+      "text": {
+        "subtitle": 21,
+        "label": 275,
+        "scene": 801,
+        "huazi": 5
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 21,
+    "subtitle_mean_chars": 8.2,
+    "subtitle_median_chars": 5,
+    "subtitle_max_chars": 22,
+    "sfx_anchored_count": 58,
+    "audio_sfx_event_count": 24
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
