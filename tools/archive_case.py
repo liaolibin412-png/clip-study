@@ -137,8 +137,9 @@ def main():
             # 只归档真正填写过的复核答案，避免空模板被误当成已复核
             try:
                 ans = json.loads(p.read_text(encoding="utf-8"))
-                first = (ans.get("shots") or [{}])[0]
-                if not ans.get("by") or first.get("image_source") in (None, "unknown"):
+                shots = ans.get("shots") or []
+                filled = any(s.get("label_probs") or s.get("evidence") for s in shots)
+                if not ans.get("by") or not filled:
                     continue
             except Exception:
                 continue

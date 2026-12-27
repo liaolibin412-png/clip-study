@@ -1,0 +1,1711 @@
+{
+ "by": "研数(全量看图31/31：storyboard+原尺寸2列分组拼图4组+shot_002/005/007/021/028/030原尺寸放大；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-0.33",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "荒漠中光头肌肉壮汉大特写（AI生成，\"30秒带你了解/查泽雷急摇镜头\"花字入场）",
+   "narrative": {
+    "role": "0–6.633s 「30秒带你了解 查泽雷急摇镜头」立题 + 荒漠人物/枪械特写",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "0.33-3.50",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "短发女子持枪瞄准大特写（AI生成：枪械结构含糊、手指与枪身交界融毁、细线穿过脸颊）",
+   "narrative": {
+    "role": "0–6.633s 「30秒带你了解 查泽雷急摇镜头」立题 + 荒漠人物/枪械特写",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "3.50-6.63",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "光头壮汉荒漠正面中景（AI生成，\"达米恩·查泽雷\"标注）",
+   "narrative": {
+    "role": "0–6.633s 「30秒带你了解 查泽雷急摇镜头」立题 + 荒漠人物/枪械特写",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "6.63-15.10",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "荒漠公路女子奔跑/胡子男举枪的长镜甩镜示范（AI生成，8.467s）",
+   "narrative": {
+    "role": "0–6.633s 「30秒带你了解 查泽雷急摇镜头」立题 + 荒漠人物/枪械特写",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "15.10-16.20",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "长发胡子男持枪瞄准大特写（AI生成，枪械部件糊化）",
+   "narrative": {
+    "role": "6.633–20.367s 车内仪表盘/方向盘/排挡/扬沙与甩镜示范（三连伪字仪表盘为AI铁证）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "16.20-16.50",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "车内手握方向盘特写（AI生成）",
+   "narrative": {
+    "role": "6.633–20.367s 车内仪表盘/方向盘/排挡/扬沙与甩镜示范（三连伪字仪表盘为AI铁证）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "16.50-16.73",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "汽车仪表盘特写（AI生成决定性证据：表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等伪字，指针与刻度不匹配）",
+   "narrative": {
+    "role": "6.633–20.367s 车内仪表盘/方向盘/排挡/扬沙与甩镜示范（三连伪字仪表盘为AI铁证）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "16.73-17.00",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "手握排挡杆特写（AI生成）",
+   "narrative": {
+    "role": "6.633–20.367s 车内仪表盘/方向盘/排挡/扬沙与甩镜示范（三连伪字仪表盘为AI铁证）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "17.00-17.73",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "越野车车轮扬沙（AI生成）",
+   "narrative": {
+    "role": "6.633–20.367s 车内仪表盘/方向盘/排挡/扬沙与甩镜示范（三连伪字仪表盘为AI铁证）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "17.73-18.80",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "胡子男举枪瞄准（AI生成）",
+   "narrative": {
+    "role": "6.633–20.367s 车内仪表盘/方向盘/排挡/扬沙与甩镜示范（三连伪字仪表盘为AI铁证）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "18.80-19.60",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "仪表盘特写（AI生成，同一伪字表盘、指针位置变）",
+   "narrative": {
+    "role": "6.633–20.367s 车内仪表盘/方向盘/排挡/扬沙与甩镜示范（三连伪字仪表盘为AI铁证）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "19.60-20.37",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "短发女子握方向盘（AI生成）",
+   "narrative": {
+    "role": "6.633–20.367s 车内仪表盘/方向盘/排挡/扬沙与甩镜示范（三连伪字仪表盘为AI铁证）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "20.37-22.00",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "强烈横向运动模糊甩镜过渡（AI生成，\"急摇镜头通过快速横向甩动\"字幕）",
+   "narrative": {
+    "role": "6.633–20.367s 车内仪表盘/方向盘/排挡/扬沙与甩镜示范（三连伪字仪表盘为AI铁证）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "22.00-22.20",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "黄沙横向模糊甩镜（AI生成）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "22.20-23.03",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "短发女子握方向盘（AI生成，\"焦点提前锁死\"）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "23.03-24.20",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "短发女子握方向盘近景（AI生成，\"用运动模糊压缩过渡时间\"）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "24.20-25.27",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "黄沙运动模糊背景（AI生成，\"所以它不只是转场\"）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "25.27-25.77",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "胡子男举枪逆光火光（AI生成，\"也是一种直接而快速的巧妙运镜\"）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "25.77-26.13",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "短发女子握方向盘（AI生成）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "26.13-27.27",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "短发女子握方向盘+挡风玻璃裂痕（AI生成）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_021",
+   "time": "27.27-27.73",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "车内蓝色几何碎片与碎玻璃特写（AI生成：玻璃碎片呈几何贴片状漂浮）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_022",
+   "time": "27.73-28.10",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "仪表盘特写（AI生成，同一伪字表盘）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_023",
+   "time": "28.10-28.60",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "短发女子面部大特写（AI生成，\"如果你厌倦了\"）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "28.60-28.93",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "胡子男面部大特写（AI生成，\"千篇一律的正反打镜头\"）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_025",
+   "time": "28.93-29.40",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "短发女子面部大特写（AI生成，\"不妨试试这个提示词\"）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_026",
+   "time": "29.40-31.07",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "车内后视镜与荒漠公路（AI生成）",
+   "narrative": {
+    "role": "20.367–31.067s 急摇运动模糊、碎玻璃与正反打人物快切（口播拆解「焦点提前锁死/运动模糊压缩时间」）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "31.07-36.60",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "挡风玻璃碎裂/后视镜 + 白色提示词叠字「「Damien Chazelle/式急速甩镜转场」」（AI生成画面+后期文字，5.533s）",
+   "narrative": {
+    "role": "31.067–47.067s 提示词「「Damien Chazelle/式急速甩镜转场」」叠字 + 车旁两人示范 + 「The End」收尾",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_028",
+   "time": "36.60-44.37",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "车旁男女：男子趴在引擎盖、女子侧身（AI生成：手臂与车体融合、车窗碎裂不连续、纹身糊化，7.767s）",
+   "narrative": {
+    "role": "31.067–47.067s 提示词「「Damien Chazelle/式急速甩镜转场」」叠字 + 车旁两人示范 + 「The End」收尾",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_029",
+   "time": "44.37-45.10",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "越野车车轮扬沙（AI生成）",
+   "narrative": {
+    "role": "31.067–47.067s 提示词「「Damien Chazelle/式急速甩镜转场」」叠字 + 车旁两人示范 + 「The End」收尾",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_030",
+   "time": "45.10-47.07",
+   "label_probs": {
+    "ai_video": 0.97
+   },
+   "image_source": "unknown",
+   "evidence": [
+    "全量原尺寸看图确认为AI生成画面：shot_007/011/022 仪表盘出现「PURAVIN」「BIOTHPM」「RIGAL」「RM」等不可辨识伪字且指针与刻度不符；shot_002 女子手指与枪械交界融毁、细线穿过脸颊；shot_028 男子手臂与车头融合、车窗碎裂不连续；shot_021 碎玻璃呈几何贴片漂浮；30 镜荒漠追车人物/车辆/枪械虽风格统一但无一处真实汽车仪表盘或可辨识车辆铭文，与作者「本周AI提示词/#ai创作者计划」定位一致"
+   ],
+   "description": "荒漠公路车尾 + 红字「The End」（AI生成画面+后期字，1.967s）",
+   "narrative": {
+    "role": "31.067–47.067s 提示词「「Damien Chazelle/式急速甩镜转场」」叠字 + 车旁两人示范 + 「The End」收尾",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_031",
+   "time": "47.07-50.07",
+   "label_probs": {
+    "code_render": 0.97
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "全量原尺寸看图：47.067–50.067s 恰 3.000s 抖音平台关注卡（圆形头像+「抖音号：chuanshu1990s」+「抖音搜索 川树拍点啥」+「来抖音 发现更多创作者」+抖音 logo），属代码/模板渲染"
+   ],
+   "description": "抖音平台关注卡（47.067–50.067s 恰 3.000s，圆形头像+「抖音号：chuanshu1990s」+「抖音搜索 川树拍点啥」+「来抖音 发现更多创作者」，统计剔除）",
+   "narrative": {
+    "role": "47.067–50.067s 抖音平台关注卡（统计剔除）",
+    "point": "@川树拍点啥「本周AI提示词【达米恩·查泽雷】极速甩镜」：用自制 AI 荒漠追车片段做「whip pan 急摇镜头」运镜教学，口播依次讲「推拉摇移/构图/颜色→用甩的→快速横向甩动→焦点提前锁死→运动模糊压缩过渡时间→正反打替代」，31.067s 叠出提示词「Damien Chazelle式急速甩镜转场」"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "AI 生成画面模拟手持/跟拍 100%（离线统计 手持 100%、大特写 100% 为 AI 画面特征，不可作为真实机位基准）",
+   "gear_guess": "AI 视频生成（提示词「Damien Chazelle式急速甩镜转场」），非真实拍摄"
+  },
+  "lighting": {
+   "lighting_overall": "AI 模拟荒漠正午日光 + 车内阴影 + 逆光火光；离线统计光比约 1.1:1、偏暖、正面柔光仅描述生成画面"
+  },
+  "grade": {
+   "grade_overall": "AI 生成电影感暖调（沙金/青蓝天空）+ 后期中文口播字幕与「查泽雷急摇镜头 / 急 / 摇 / 摇」花字；常驻「抖音号: chuanshu1990s / Q川树拍点啥」水印"
+  },
+  "editing": {
+   "editing": "内容 0–47.067s / 30 镜，均 1.569s、中位 0.784s、最短 0.200s、最长 8.467s、38.24 刀/分；硬切 24 + 闪白 3 + slide/blur/jump 各 1；四等分 3.775→0.758→1.127→3.489s（U 型：慢开场→快中段→慢收尾，首末比 92.4%）；16 句中文口播字幕、8 处花字、67 处文字标注（含大量仪表盘伪字 OCR）、7 处数字计数；`beat_synced_edit=False`"
+  },
+  "format": {
+   "format": "1280×720 16:9，30.0fps 平台转码（`native30_share=0.346`），50.067s（含末段 3.000s 平台关注卡）"
+  }
+ },
+ "story": {
+  "summary": "@川树拍点啥 50.067s AI 提示词教学片（#本周AI提示词 #达米恩·查泽雷 #ai创作者计划）：自制 30 镜 AI 荒漠追车片段示范「达米恩·查泽雷式急速甩镜（whip pan）」，口播依次解释「绝大多数导演用推拉摇移/构图/颜色创意→查泽雷用甩的→急摇镜头通过快速横向甩动、焦点提前锁死、用运动模糊压缩过渡时间→不只是转场，也是直接而快速的巧妙运镜→厌倦千篇一律正反打就试试这个提示词」，31.067–36.60s 叠出提示词「「Damien Chazelle/式急速甩镜转场」」，45.1–47.067s 红字「The End」收尾，末段 3.000s 平台关注卡。",
+  "hook": "0–3.0s 光头壮汉/持枪女子的荒漠大特写 + 「30秒带你了解 / 查泽雷急摇镜头」花字，3 秒内亮明主题",
+  "highlights": [
+   "6.633–15.10s 8.467s 甩镜长镜示范 + shot_007/011/022 仪表盘伪字（AI 铁证）",
+   "16.5–31.067s 0.200–1.667s 快切撮合口播四要点（Q2 均 0.758s 全片最快）",
+   "31.067–36.60s 提示词「「Damien Chazelle/式急速甩镜转场」」完整叠字"
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_080",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_087",
+    "kind": ""
+   },
+   {
+    "id": "text_088",
+    "kind": ""
+   },
+   {
+    "id": "text_089",
+    "kind": ""
+   },
+   {
+    "id": "text_092",
+    "kind": ""
+   },
+   {
+    "id": "text_093",
+    "kind": ""
+   },
+   {
+    "id": "text_094",
+    "kind": ""
+   },
+   {
+    "id": "text_095",
+    "kind": ""
+   },
+   {
+    "id": "text_096",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}
