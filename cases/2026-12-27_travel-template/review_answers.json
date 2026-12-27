@@ -1,0 +1,1280 @@
+{
+ "by": "研数(全量看图20/20：storyboard+原尺寸2列分组拼图2组+第17镜17.05s内部10帧与62.7s斜向擦除8帧放大；apply-review 已并入)",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-2.95",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "强散焦虚化蓝金光斑开场（真实镜头失焦/前景虚化），底部「ALL GREYS SHOPPING BUILDING」常驻小字与左上抖音水印",
+   "narrative": {
+    "role": "0–13.483s 虚化散焦立题 + 黑白岩山/雪山剪影 + 模糊擦除（模板版式入场）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "2.95-8.55",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "黑白色调嶙峋岩山/海岸实拍 + 白色「...ORIES」大字叠印（前段散焦擦除揭出）",
+   "narrative": {
+    "role": "0–13.483s 虚化散焦立题 + 黑白岩山/雪山剪影 + 模糊擦除（模板版式入场）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "8.55-10.52",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "蓝调雪山前背包者剪影实拍，底部英文歌词「found it folded in my saddle bag」",
+   "narrative": {
+    "role": "0–13.483s 虚化散焦立题 + 黑白岩山/雪山剪影 + 模糊擦除（模板版式入场）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "10.52-13.48",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "金色秋叶→蓝色湖面的竖向模糊擦除转场（实拍双画面）",
+   "narrative": {
+    "role": "0–13.483s 虚化散焦立题 + 黑白岩山/雪山剪影 + 模糊擦除（模板版式入场）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "13.48-18.38",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "撕纸白边相框内的金色草原盘山弯道俯拍实拍（照片+二维撕纸边框）",
+   "narrative": {
+    "role": "13.483–40.35s 撕纸相框草原、强运动模糊、瀑布长曝与雪山倒影（风光主体段）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "18.38-20.85",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "金色日落强运动模糊/光轨拉伸实拍",
+   "narrative": {
+    "role": "13.483–40.35s 撕纸相框草原、强运动模糊、瀑布长曝与雪山倒影（风光主体段）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "20.85-23.62",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "悬崖边行走者腿部特写 + 底部云雾虚化（实拍）",
+   "narrative": {
+    "role": "13.483–40.35s 撕纸相框草原、强运动模糊、瀑布长曝与雪山倒影（风光主体段）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "23.62-30.48",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "金色斜向岩壁纹理特写实拍，底部英文歌词「from a town I used to know」",
+   "narrative": {
+    "role": "13.483–40.35s 撕纸相框草原、强运动模糊、瀑布长曝与雪山倒影（风光主体段）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "30.48-33.95",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "瀑布长曝慢门丝绸水流实拍",
+   "narrative": {
+    "role": "13.483–40.35s 撕纸相框草原、强运动模糊、瀑布长曝与雪山倒影（风光主体段）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "33.95-37.02",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "雪坡上红衣人滑行/扬雪实拍",
+   "narrative": {
+    "role": "13.483–40.35s 撕纸相框草原、强运动模糊、瀑布长曝与雪山倒影（风光主体段）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "37.02-40.35",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "雪山与湖面上下对称倒影实拍（镜像/倒影构图，非 AI/3D）",
+   "narrative": {
+    "role": "13.483–40.35s 撕纸相框草原、强运动模糊、瀑布长曝与雪山倒影（风光主体段）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "40.35-43.27",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "金色日出山脊与独行者剪影实拍，底部英文歌词「I broke that seal with a heavy hand / didn't know if I could stand」",
+   "narrative": {
+    "role": "40.35–51.833s 日出山脊、擦除转场、砂岩拱门与二次撕纸相框（同版式回扣）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "43.27-46.35",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "蓝橙抽象斜向模糊擦除转场（实拍素材高速模糊/拉伸）",
+   "narrative": {
+    "role": "40.35–51.833s 日出山脊、擦除转场、砂岩拱门与二次撕纸相框（同版式回扣）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "46.35-48.25",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "红色砂岩拱门与荒漠实拍，底部英文歌词「every word felt like a ghost / from the girl I loved the most」",
+   "narrative": {
+    "role": "40.35–51.833s 日出山脊、擦除转场、砂岩拱门与二次撕纸相框（同版式回扣）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "48.25-51.38",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "撕纸白边相框内的金色草原与蓝天白云实拍（照片+二维撕纸边框，与 shot_005 同版式）",
+   "narrative": {
+    "role": "40.35–51.833s 日出山脊、擦除转场、砂岩拱门与二次撕纸相框（同版式回扣）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_016",
+   "time": "51.38-51.83",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "0.45s 黑底棕黄块模糊擦除过渡（二维转场层）",
+   "narrative": {
+    "role": "40.35–51.833s 日出山脊、擦除转场、砂岩拱门与二次撕纸相框（同版式回扣）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_017",
+   "time": "51.83-68.88",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "算法漏切：51.833–62.75s 俯拍沙漠奔跑者与长长扬尘/红棕渐变 + 62.65–62.85s 斜向斜线擦除转场 + 62.75–68.883s 冰岛高地金色山脊与车行扬尘，全为真实实拍；底部英文歌词「it was a letter from Rosie / saying why'd you leave me this way / I waited by that old porch light」",
+   "narrative": {
+    "role": "51.833–74.983s 超长沙漠奔跑→斜向擦除→冰岛山脊 + 散焦过渡 + 红帽背影收尾",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "68.88-72.58",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "青蓝与金色波浪状散焦/模糊过渡实拍层",
+   "narrative": {
+    "role": "51.833–74.983s 超长沙漠奔跑→斜向擦除→冰岛山脊 + 散焦过渡 + 红帽背影收尾",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "72.58-74.98",
+   "label_probs": {
+    "live_action": 0.97
+   },
+   "image_source": "live_action",
+   "evidence": [
+    "全量原尺寸看图：雪山岩脊、撕纸边框内草原弯道、瀑布长曝、砂岩拱门、沙漠奔跑扬尘与红帽背影的透视、光影、纹理与运动连续且符合真实物理；左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」、右下「抖音号：78610546886 / 初雪剪辑」与撕纸边框、模糊擦除、斜向 wipe 均为二维模板叠层，内嵌画面仍是真实旅拍视频/照片；离线把 24p 电影感、平台转码抹噪、高饱和暖金调色、长曝慢门、上下镜像倒影与散焦虚化误判为 AI 生成视频/3D 渲染"
+   ],
+   "description": "雾中山坡红帽人物背影实拍，底部英文歌词「hoping you'd come back one day」",
+   "narrative": {
+    "role": "51.833–74.983s 超长沙漠奔跑→斜向擦除→冰岛山脊 + 散焦过渡 + 红帽背影收尾",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "74.98-77.93",
+   "label_probs": {
+    "code_render": 0.97
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "全量原尺寸看图：74.983–77.933s = 2.950s 抖音平台关注卡（圆形头像+「抖音号：78610546886」+「抖音搜索 初雪剪辑」+「来抖音 发现更多创作者」+抖音 logo），属代码/模板渲染"
+   ],
+   "description": "抖音平台关注卡（74.983–77.933s = 2.950s，圆形头像+「抖音号：78610546886」+「抖音搜索 初雪剪辑」+「来抖音 发现更多创作者」，统计剔除）",
+   "narrative": {
+    "role": "74.983–77.933s 抖音平台关注卡（统计剔除）",
+    "point": "@初雪剪辑「加长版高级旅拍大片模板」：统一左上「MUSIC」标志、底部「ALL GREYS SHOPPING BUILDING」与右下账号水印，用撕纸白边相框、模糊擦除、斜向 wipe 把真实雪山/草原/沙漠/瀑布素材套成 78s 慢节奏英文歌词大片模板；12 句英文歌词字幕按 79.5 BPM 歌曲推进"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "移动机位(航拍/稳定器/推镜)54.5%、固定 45.5%；含大量航拍俯拍与照片推拉；离线 aspects 仅基于置信度低的像素统计，景别估算 全景45.5%/近景45%/中景9.5%",
+   "gear_guess": "无人机+稳定器+长曝/慢门旅拍素材，60fps 源经平台转码 58.884fps；剪映模板后期二维撕纸边框与擦除"
+  },
+  "lighting": {
+   "lighting_overall": "自然日光为主，含日出日落金色逆光、雪山冷蓝与荒漠暖金；离线统计光比约 2.5:1、偏冷、背景虚化（仅作参考，低置信段占比高）"
+  },
+  "grade": {
+   "grade_overall": "高饱和暖金/青蓝对比调色（离线 sat 0.617、contrast 0.264），黑白→暖金→冷蓝交替；统一左上「MUSIC」与底部「ALL GREYS SHOPPING BUILDING」模板字样，右下常驻抖音号与「初雪剪辑」水印"
+  },
+  "editing": {
+   "editing": "内容 0–74.983s / 19 算法镜，均 3.947s、中位 3.067s、最短 0.450s、最长 17.050s、15.20 刀/分；硬切 8 + jump 3 + zoom 3 + blur 2 + flash/spin/wipe 各 1；12 句英文歌词字幕（非中文口播）、6 处「Q初雪剪辑」花字、47 处文字标注。注意 shot_017 内部在 62.75s 漏切一次斜向 wipe（10.917s 沙漠 + 6.133s 冰岛山脊），人工修正后内容 20 镜、均 3.749s、16.00 刀/分、四等分 3.475→3.900→3.733→4.078s（近似恒定）"
+  },
+  "format": {
+   "format": "1280×720 16:9，58.884fps 平台转码（60fps 源，native30_share 0.462），77.933s（含末段 2.950s 平台关注卡）"
+  }
+ },
+ "story": {
+  "summary": "@初雪剪辑「加长版高级旅拍大片模板太治愈了」78s 剪映模板示范成片（无软件录屏、无口播讲解）：散焦虚化立题→黑白岩山「...ORIES」大字→雪山背包者剪影→模糊擦除→撕纸白边相框草原弯道→日落光轨/悬崖脚步/金色岩壁/瀑布长曝/雪坡滑行/雪山倒影→日出山脊→砂岩拱门→二次撕纸相框→沙漠奔跑者 10.9s→斜向擦除→冰岛高地车行扬尘 6.1s→散焦过渡→红帽背影收尾；全片配 12 句英文歌词字幕与 79.5 BPM 歌曲，末段 2.950s 抖音关注卡。",
+  "hook": "0–2.95s 强散焦蓝金光斑 + 黑底小字版式，3 秒内亮明「电影感虚化 + 统一字标」的模板约定",
+  "highlights": [
+   "13.483–18.383s 与 48.25–51.383s 两次撕纸白边相框套金色草原（同版式回扣）",
+   "51.833–68.883s 17.05s 算法镜内含 62.75s 斜向 wipe 漏切（沙漠奔跑→冰岛山脊）",
+   "收藏点赞比 69.67%（1946/2793），本库最高档，模板类高收藏属性显著"
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_013",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_029",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_032",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_038",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_050",
+    "kind": ""
+   },
+   {
+    "id": "text_051",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_056",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

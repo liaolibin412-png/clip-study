@@ -93,6 +93,7 @@
 | [`2026-12-26_niandu-huigu-moban`](cases/2026-12-26_niandu-huigu-moban/notes.md) �� ��ѩ/����������2026��Ȼع��á�(��ӳģ������) | 21.317s �� 1280��720 | 22 | 0.969s | 0 | 184.6 | False | QwenWork(������ͼ����) |
 | [`2026-12-26_ai-yunjing-5`](cases/2026-12-26_ai-yunjing-5/notes.md) �� �賿�����᰸��5���ر�AI�˾��ַ���(AI��ʾ������) | 44.367s �� 720��1280 | 11 | 4.033s | 27 �䣬�� 23.4 �� | 84.7 | False | QwenWork(ȫƬ��ͼ����) |
 | [`2026-12-26_sankebanli-montage`](cases/2026-12-26_sankebanli-montage/notes.md) · 三颗板笠《生活才是最好的蒙太奇》 | 33.12s · 1280×720 | 24 | 1.38s | 9 句，均 8.7 字 | 105.5 | False | 抽样看图(QwenWork) |
+| [`2026-12-27_travel-template`](cases/2026-12-27_travel-template/notes.md) · @初雪剪辑《加长版高级旅拍大片模板太治愈了》 | 77.933s · 1280×720 | 20 | 3.897s | 12 句，均 31.2 字 | 79.5 | False | 研数(全量看图20/20：storyboard+原尺寸2列分组拼图2组+第17镜17.05s内部10帧与62.7s斜向擦除8帧放大；apply-review 已并入) |
 
 ## 未完成 / 待补跑
 
