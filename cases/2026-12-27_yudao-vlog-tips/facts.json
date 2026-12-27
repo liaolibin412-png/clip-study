@@ -1,0 +1,81 @@
+{
+  "case_id": "2026-12-27_yudao-vlog-tips",
+  "title": "@余导爱拍片《电影感VLOG短视频拍摄技巧 全程干货欢迎收藏学习》",
+  "source": "<WORKSPACE>/douyin_7702780968620395803.mp4",
+  "status": "完整拆解+全量看图复核68/68",
+  "archived_from": "<WORKSPACE>/out_yudao-vlog-tips",
+  "source_meta": {
+    "filename": "douyin_7702780968620395803.mp4",
+    "sha256_head": "d74686957a35d7156fe5ff7a1b3ec6f1dba227054f115c4e8c3af4769221069c",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 155.2,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 76% + 屏幕录制/截图 15% + 代码/模板渲染 10%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、静态贴纸、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（117.8s）、录屏素材（22.5s）；声音：人声 + 可能的音效 88 处（信号候选，待确认）；剪辑包装：字幕 34 句、花字 4 处、文字标注 83 处、贴纸/动图 8 处、可能有 42 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.776,
+  "reviewed_by_human": "研数(全量看图68/68：storyboard+原尺寸2列分组拼图9组+片尾逐帧；apply-review 已并入)",
+  "shots": {
+    "count": 68,
+    "avg_duration_s": 2.282,
+    "median_duration_s": 1.96,
+    "min_duration_s": 0.16,
+    "max_duration_s": 12.0,
+    "transitions": {
+      "start": 1,
+      "cut": 64,
+      "dissolve": 1,
+      "jump": 1,
+      "wipe": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": null,
+    "tempo_alternatives": null,
+    "rms_dbfs": -18.3,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.078,
+    "cuts_on_onset_ratio": 0.836,
+    "cuts_on_onset_chance": 0.875,
+    "cuts_on_beat_ratio": null,
+    "cuts_on_beat_chance": null,
+    "beat_synced_edit": false,
+    "sfx_count": 44
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 34 句（中部/底部，最多 2 行）：白字、白描边、字高 4.6%；入场：直接出现×15、淡入×3、缩放弹出×3、滑入×1、逐字出现×1；说到关键词时变色",
+      "花字 4 处（字号大、橙色字、棕色字、多色/渐变）：「HALFPRICE」、「EE」、「CHOICE」、「OF」",
+      "文字标注 83 处（其中 3 个跟着物体移动）：「抖音」、「来看看这个视频怎么样」、「NOSYI」、「我会把这个视频用到的」、「所有技巧全都教给你」、「直接模仿拍摄」等",
+      "贴纸/动图 动态贴纸/GIF 5 处、静态贴纸/图片 3 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 30 处、切镜 10 处、字幕出现 6 处、贴纸出现 5 处、花字出现 1 处",
+      "按台词定位 2 处（换文案时跟着这句话走，不按原秒数放）：动态贴纸/GIF → 「SAMPLE RATE: 48kHZ」说完后 0.5s、动态贴纸/GIF → 「AUDI」开始后 0.7s",
+      "常驻图层 14 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–152.2s（3 段）、动态贴纸/GIF 1.2–5.6s、文字标注「抖音号：YuP1984 Q余」 5.2–152.1s、静态贴纸/图片 8.0–13.1s等"
+    ],
+    "counts": {
+      "text": {
+        "label": 209,
+        "scene": 303,
+        "subtitle": 34,
+        "title": 1,
+        "huazi": 4
+      },
+      "stickers": 8
+    },
+    "subtitle_cues": 34,
+    "subtitle_mean_chars": 8.3,
+    "subtitle_median_chars": 7.0,
+    "subtitle_max_chars": 37,
+    "sfx_anchored_count": 44,
+    "audio_sfx_event_count": 44
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

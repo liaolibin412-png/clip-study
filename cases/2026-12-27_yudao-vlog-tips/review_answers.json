@@ -1,0 +1,3972 @@
+{
+  "by": "研数(全量看图68/68：storyboard+原尺寸2列分组拼图9组+片尾逐帧；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-0.52",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "0.52-0.68",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "0.68-1.08",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "1.08-4.20",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "4.20-5.72",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "5.72-6.92",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "6.92-7.88",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "7.88-10.16",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图：暗底演播室 Yupfilm 霓虹灯牌前的大号白色章节标题字，无摄影主体运动，属二维排版标题卡"
+      ],
+      "description": "暗底演播室 Yupfilm 灯牌 + 白字「快切爆款开场 / 余导教你拍大片」章节标题卡",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "10.16-13.24",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "13.24-18.76",
+      "label_probs": {
+        "screen_capture": 0.97
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "全量原尺寸看图：DaVinci Resolve 时间线/媒体池/调色面板或手机相机取景器 UI（ shutter/ISO/WB/曝光滑杆与快门键）清晰可辨，属软件界面屏幕录制，非 AI 生成画面"
+      ],
+      "description": "DaVinci Resolve 剪辑界面录屏：媒体池 + 时间线 3–5 段快切片段（字幕「你可以在视频开场用三到五段」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "18.76-21.28",
+      "label_probs": {
+        "screen_capture": 0.97
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "全量原尺寸看图：DaVinci Resolve 时间线/媒体池/调色面板或手机相机取景器 UI（ shutter/ISO/WB/曝光滑杆与快门键）清晰可辨，属软件界面屏幕录制，非 AI 生成画面"
+      ],
+      "description": "DaVinci Resolve 剪辑界面录屏：时间线选中片段（字幕「每段视频剪六帧左右」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "21.28-22.80",
+      "label_probs": {
+        "screen_capture": 0.97
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "全量原尺寸看图：DaVinci Resolve 时间线/媒体池/调色面板或手机相机取景器 UI（ shutter/ISO/WB/曝光滑杆与快门键）清晰可辨，属软件界面屏幕录制，非 AI 生成画面"
+      ],
+      "description": "DaVinci Resolve 剪辑界面录屏：时间线虚线框 + 快切音效/频闪（字幕「加上快切音效和频闪效果」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "22.80-25.76",
+      "label_probs": {
+        "screen_capture": 0.97
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "全量原尺寸看图：DaVinci Resolve 时间线/媒体池/调色面板或手机相机取景器 UI（ shutter/ISO/WB/曝光滑杆与快门键）清晰可辨，属软件界面屏幕录制，非 AI 生成画面"
+      ],
+      "description": "DaVinci Resolve 剪辑界面录屏：时间线片段与音频轨（字幕「快切音效和频闪效果」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "25.76-26.44",
+      "label_probs": {
+        "screen_capture": 0.97
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "全量原尺寸看图：DaVinci Resolve 时间线/媒体池/调色面板或手机相机取景器 UI（ shutter/ISO/WB/曝光滑杆与快门键）清晰可辨，属软件界面屏幕录制，非 AI 生成画面"
+      ],
+      "description": "DaVinci Resolve 剪辑界面录屏：素材缩略图与播放窗口",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "26.44-27.00",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "27.00-27.96",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "27.96-31.64",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "31.64-33.92",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图：暗底演播室 Yupfilm 霓虹灯牌前的大号白色章节标题字，无摄影主体运动，属二维排版标题卡"
+      ],
+      "description": "暗底演播室 Yupfilm 灯牌 + 白字「俯拍制造陌生感」章节标题卡",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "33.92-35.64",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "35.64-40.80",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "40.80-43.04",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "43.04-45.56",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "45.56-48.08",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "48.08-49.24",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "49.24-50.60",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "50.60-51.92",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "51.92-54.12",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "54.12-56.68",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图：暗底演播室 Yupfilm 霓虹灯牌前的大号白色章节标题字，无摄影主体运动，属二维排版标题卡"
+      ],
+      "description": "暗底演播室 Yupfilm 灯牌 + 白字「特写光斑虚化技巧」章节标题卡",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "56.68-61.08",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "61.08-65.52",
+      "label_probs": {
+        "screen_capture": 0.97
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "全量原尺寸看图：DaVinci Resolve 时间线/媒体池/调色面板或手机相机取景器 UI（ shutter/ISO/WB/曝光滑杆与快门键）清晰可辨，属软件界面屏幕录制，非 AI 生成画面"
+      ],
+      "description": "手机相机取景器 UI 录屏：树叶与光斑取景（字幕「拍特写」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "65.52-68.36",
+      "label_probs": {
+        "screen_capture": 0.97
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "全量原尺寸看图：DaVinci Resolve 时间线/媒体池/调色面板或手机相机取景器 UI（ shutter/ISO/WB/曝光滑杆与快门键）清晰可辨，属软件界面屏幕录制，非 AI 生成画面"
+      ],
+      "description": "手机相机取景器 UI 录屏：黄叶靠近主体（字幕「离主体近一些」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "68.36-70.40",
+      "label_probs": {
+        "screen_capture": 0.97
+      },
+      "image_source": "screen_capture",
+      "evidence": [
+        "全量原尺寸看图：DaVinci Resolve 时间线/媒体池/调色面板或手机相机取景器 UI（ shutter/ISO/WB/曝光滑杆与快门键）清晰可辨，属软件界面屏幕录制，非 AI 生成画面"
+      ],
+      "description": "手机相机取景器 UI 录屏：贴近黄叶形成虚化背景（字幕「就可以拍出梦幻的虚化效果」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_033",
+      "time": "70.40-71.88",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_034",
+      "time": "71.88-73.92",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "73.92-76.76",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图：暗底演播室 Yupfilm 霓虹灯牌前的大号白色章节标题字，无摄影主体运动，属二维排版标题卡"
+      ],
+      "description": "暗底演播室 Yupfilm 灯牌 + 白字「框式构图塑造高级感」章节标题卡",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_036",
+      "time": "76.76-79.84",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_037",
+      "time": "79.84-82.88",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_038",
+      "time": "82.88-85.08",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_039",
+      "time": "85.08-85.44",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_040",
+      "time": "85.44-86.72",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_041",
+      "time": "86.72-88.04",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_042",
+      "time": "88.04-89.32",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_043",
+      "time": "89.32-92.36",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_044",
+      "time": "92.36-94.16",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图：暗底演播室 Yupfilm 霓虹灯牌前的大号白色章节标题字，无摄影主体运动，属二维排版标题卡"
+      ],
+      "description": "暗底演播室 Yupfilm 灯牌 + 白字「静动结合技巧」章节标题卡",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_045",
+      "time": "94.16-98.04",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_046",
+      "time": "98.04-106.88",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_047",
+      "time": "106.88-109.76",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_048",
+      "time": "109.76-121.76",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_049",
+      "time": "121.76-122.44",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_050",
+      "time": "122.44-122.84",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_051",
+      "time": "122.84-125.96",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_052",
+      "time": "125.96-127.48",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_053",
+      "time": "127.48-128.68",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_054",
+      "time": "128.68-130.04",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_055",
+      "time": "130.04-131.52",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_056",
+      "time": "131.52-133.36",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_057",
+      "time": "133.36-133.64",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_058",
+      "time": "133.64-135.52",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_059",
+      "time": "135.52-136.96",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_060",
+      "time": "136.96-139.84",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_061",
+      "time": "139.84-142.44",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_062",
+      "time": "142.44-144.08",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_063",
+      "time": "144.08-145.92",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_064",
+      "time": "145.92-149.08",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_065",
+      "time": "149.08-151.24",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_066",
+      "time": "151.24-151.60",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_067",
+      "time": "151.60-152.12",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一白帽女性、同一白衬衫男主讲人、同一秋色水杉林与弧形步道跨镜服装/体态/地标一致，枝叶纹理、水面反光、建筑弧线透视与人物运动连续；「SAMPLE RATE: 48KHz / NO SYNC / NTSC 480」胶片边框文字、白描边字幕与双重曝光均为二维叠加/调色，底层是真实拍摄；离线把 25fps 平台转码 + 暗底演播室真人出镜 + 暖橙秋色高饱和 + 胶片叠字误判为 AI 生成视频/3D/静帧（第 15 例实拍误判）"
+      ],
+      "description": "实拍镜头（秋色水杉林/弧形步道/白帽女性示范或暗底演播室主讲人出镜）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_068",
+      "time": "152.12-155.20",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图 + 逐帧 RGB 核验：152.200s 起 RGB 均值恒定 [40.8,27.7,27.3] 至 155.200s，恰 3.000s 黑底圆形头像 +「抖音号: YuP1984」+「抖音搜索 余导爱拍片」+「来抖音 发现更多创作者」+ 抖音 logo 平台关注卡；与本镜前 0.080s 黑场淡出被算法漏并，按 97.4% 时长主导判 code_render，统计按 152.200s 截断内容"
+      ],
+      "description": "镜头边界漏并：前 0.080s 黑场淡出 + 152.200–155.200s 恰 3.000s 抖音平台关注卡（统计剔除）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": "底层画面 54 镜真实实拍 + 8 镜 DaVinci/手机相机界面录屏 + 5 镜暗底章节标题卡 + 1 镜平台卡漏并，无 AI 生成、无 3D；无 BGM 主轨（music.present=False，仅 3 段配乐片段），男声口播占比 0.370，26.41 刀/分，`beat_synced_edit=False`。",
+  "story": "@余导爱拍片《电影感VLOG短视频拍摄技巧 全程干货欢迎收藏学习》（另一条 155.218s 作品，与 391.92s 的 2026-12-25_cinematic-vlog 同作者同标题但内容不同）：开场秋景快切样片 → 5 个章节「快切爆款开场 / 俯拍制造陌生感 / 特写光斑虚化技巧 / 框式构图塑造高级感 / 静动结合技巧」，每章采用「暗底演播室主讲人口播 → 暗底白字章节卡 → DaVinci/手机相机界面录屏 → 秋景实拍正反示范 → 情绪化成片片段」结构，152.200s 后接 3.000s 平台关注卡。",
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_05",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_06",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_07",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_08",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_017",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_024",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_031",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_032",
+        "kind": ""
+      },
+      {
+        "id": "text_033",
+        "kind": ""
+      },
+      {
+        "id": "text_035",
+        "kind": ""
+      },
+      {
+        "id": "text_036",
+        "kind": ""
+      },
+      {
+        "id": "text_038",
+        "kind": ""
+      },
+      {
+        "id": "text_039",
+        "kind": ""
+      },
+      {
+        "id": "text_040",
+        "kind": ""
+      },
+      {
+        "id": "text_041",
+        "kind": ""
+      },
+      {
+        "id": "text_044",
+        "kind": ""
+      },
+      {
+        "id": "text_043",
+        "kind": ""
+      },
+      {
+        "id": "text_045",
+        "kind": ""
+      },
+      {
+        "id": "text_046",
+        "kind": ""
+      },
+      {
+        "id": "text_048",
+        "kind": ""
+      },
+      {
+        "id": "text_049",
+        "kind": ""
+      },
+      {
+        "id": "text_050",
+        "kind": ""
+      },
+      {
+        "id": "text_052",
+        "kind": ""
+      },
+      {
+        "id": "text_051",
+        "kind": ""
+      },
+      {
+        "id": "text_053",
+        "kind": ""
+      },
+      {
+        "id": "text_055",
+        "kind": ""
+      },
+      {
+        "id": "text_057",
+        "kind": ""
+      },
+      {
+        "id": "text_054",
+        "kind": ""
+      },
+      {
+        "id": "text_058",
+        "kind": ""
+      },
+      {
+        "id": "text_059",
+        "kind": ""
+      },
+      {
+        "id": "text_060",
+        "kind": ""
+      },
+      {
+        "id": "text_061",
+        "kind": ""
+      },
+      {
+        "id": "text_063",
+        "kind": ""
+      },
+      {
+        "id": "text_064",
+        "kind": ""
+      },
+      {
+        "id": "text_065",
+        "kind": ""
+      },
+      {
+        "id": "text_066",
+        "kind": ""
+      },
+      {
+        "id": "text_067",
+        "kind": ""
+      },
+      {
+        "id": "text_068",
+        "kind": ""
+      },
+      {
+        "id": "text_069",
+        "kind": ""
+      },
+      {
+        "id": "text_070",
+        "kind": ""
+      },
+      {
+        "id": "text_071",
+        "kind": ""
+      },
+      {
+        "id": "text_072",
+        "kind": ""
+      },
+      {
+        "id": "text_074",
+        "kind": ""
+      },
+      {
+        "id": "text_075",
+        "kind": ""
+      },
+      {
+        "id": "text_076",
+        "kind": ""
+      },
+      {
+        "id": "text_077",
+        "kind": ""
+      },
+      {
+        "id": "text_078",
+        "kind": ""
+      },
+      {
+        "id": "text_079",
+        "kind": ""
+      },
+      {
+        "id": "text_080",
+        "kind": ""
+      },
+      {
+        "id": "text_081",
+        "kind": ""
+      },
+      {
+        "id": "text_082",
+        "kind": ""
+      },
+      {
+        "id": "text_083",
+        "kind": ""
+      },
+      {
+        "id": "text_037",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_042",
+        "kind": ""
+      },
+      {
+        "id": "text_047",
+        "kind": ""
+      },
+      {
+        "id": "text_056",
+        "kind": ""
+      },
+      {
+        "id": "text_062",
+        "kind": ""
+      },
+      {
+        "id": "text_073",
+        "kind": ""
+      },
+      {
+        "id": "text_084",
+        "kind": ""
+      },
+      {
+        "id": "text_085",
+        "kind": ""
+      },
+      {
+        "id": "text_086",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}
