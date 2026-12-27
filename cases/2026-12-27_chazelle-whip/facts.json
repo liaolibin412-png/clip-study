@@ -1,0 +1,84 @@
+{
+  "case_id": "2026-12-27_chazelle-whip",
+  "title": "@川树拍点啥《本周AI提示词【达米恩·查泽雷】极速甩镜》",
+  "source": "<WORKSPACE>/douyin_7714664595336834185.mp4",
+  "status": "完整拆解+全量看图复核31/31已apply-review",
+  "archived_from": "<WORKSPACE>/out_chazelle-whip",
+  "source_meta": {
+    "filename": "douyin_7714664595336834185.mp4",
+    "sha256_head": "e39ecdd72d71e6a19094b6fbce138ce01499ab2946fd9c8de0d5118fcfdd0ee2",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 50.067,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：AI 生成视频 94% + 代码/模板渲染 6%；叠加层：花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；声音：人声 + BGM 191.4BPM（待确认，倾向现成曲库配乐） + 可能的音效 22 处（信号候选，待确认）；剪辑包装：字幕 16 句、花字 8 处、文字标注 61 处、可能有 14 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.853,
+  "reviewed_by_human": "研数(全量看图31/31：storyboard+原尺寸2列分组拼图4组+shot_002/005/007/021/028/030原尺寸放大；apply-review 已并入)",
+  "shots": {
+    "count": 31,
+    "avg_duration_s": 1.615,
+    "median_duration_s": 0.8,
+    "min_duration_s": 0.2,
+    "max_duration_s": 8.467,
+    "transitions": {
+      "start": 1,
+      "cut": 24,
+      "slide": 1,
+      "blur": 1,
+      "flash": 3,
+      "jump": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 191.4,
+    "tempo_alternatives": [
+      95.7,
+      382.8
+    ],
+    "rms_dbfs": -16.9,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.058,
+    "cuts_on_onset_ratio": 1.0,
+    "cuts_on_onset_chance": 0.965,
+    "cuts_on_beat_ratio": 0.067,
+    "cuts_on_beat_chance": 0.157,
+    "beat_synced_edit": false,
+    "sfx_count": 10
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 16 句（底部，最多 1 行）：白字、黑描边、字高 6.8%；入场：直接出现×13、淡入×2、缩放弹出×1",
+      "花字 8 处（字号大、青色字、多色/渐变、橙色字、红色字、弹出入场、棕色字）：「抖音号: chuanshu1」、「Q川树拍点啥」、「查泽雷急摇镜头」、「摇」、「急」、「Q川树拍点啥」等",
+      "文字标注 61 处（其中 2 个跟着物体移动）：「抖音」、「30秒带你了解」、「达米恩」、「(Damien Char」、「达米恩·查泽雷」、「抖音」等",
+      "数字计数 7 处：「5」、「4 3」、「30」、「0」、「6」、「0」等",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 8 处、花字出现 4 处、切镜 4 处、字幕出现 1 处、counter_in 1 处",
+      "按台词定位 2 处（换文案时跟着这句话走，不按原秒数放）：花字「Q川树拍点啥」 → 「也是一种直接而快速的巧妙运镜」说完后 0.6s、数字计数「5」 → 「如果你厌倦了」开始后 0.7s",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–47.1s（2 段）、花字「抖音号: chuanshu1」 0.0–47.1s（2 段）、花字「Q川树拍点啥」 14.5–45.2s（4 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 67,
+        "huazi": 8,
+        "subtitle": 16,
+        "counter": 7,
+        "scene": 1
+      },
+      "stickers": 0
+    },
+    "subtitle_cues": 16,
+    "subtitle_mean_chars": 8.7,
+    "subtitle_median_chars": 8.5,
+    "subtitle_max_chars": 14,
+    "sfx_anchored_count": 12,
+    "audio_sfx_event_count": 10
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
