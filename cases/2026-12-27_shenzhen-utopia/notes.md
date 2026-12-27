@@ -12,7 +12,7 @@
 | 转场 | 硬切 25、闪白 7、blur 2、dissolve 1、jump 1、起始 1 | `summary.transitions` |
 | 四等分（0–19.880s） | **0.552 → 0.602 → 0.435 → 0.533s**（近匀速快切，Q3 最快） | `shots[].start/duration` 实算 |
 | 声音 | `voice.present=True`（0.152，仅 0.0–1.0 / 3.0–4.49 / 20.47–21.47 三段，末段落在平台卡内，无连续口播）、音乐 True 120.2 BPM C minor（占比 0.719，2.50–18.97s）、音效候选 3；`cuts_on_onset_ratio=0.833` vs chance 0.977、`cuts_on_beat_ratio=0.194` vs chance 0.202、**`beat_synced_edit=False`** | `breakdown.json/audio` |
-| 包装 | 花字 3 处（OCR 误读「BES」「CAI」「Hapag-Lloyd」，实为黄色「MIKASA」标题字）、文字标注 34（含「抖音号：21611084375」「Q三颗板笠」常驻与「盐田中央公园」实景字）、动态贴纸 3；常驻图层 3 个 | `packaging/counts`、`text_cues` |
+| 包装 | 花字 3 处（OCR 误读「BES」「CAI」「Hapag-Lloyd」，实为黄色「MIKASA」标题字）、文字标注 34 条（`counts.text.label`；`summary_zh` 去重后 26 处，含「抖音号：21611084375」「Q三颗板笠」常驻与「盐田中央公园」实景字）、动态贴纸 3；常驻图层 3 个 | `packaging/counts`、`packaging/summary_zh`、`text_cues` |
 | 离线 → 复核置信度 | 0.570 → **0.816**（全量 37/37 并入，**改判 0 镜、留 2 分歧**：shot_006 黑白货轮窗被判 `cg_3d`、shot_016 手绘轮廓线航拍被判 `code_render`）；复核后 `verdict` 残留 3D 1.22% + 代码 19.58%，**不可直接引用**，以人工看图口径为准 | `summary` / `apply-review` 输出 |
 
 ## 人工看图结论（全量看图 37/37：storyboard + 原尺寸 2 列分组拼图 5 组 + shot_009/030/033 原尺寸放大 + 片尾 19.80/19.88/20.50/22.80 逐帧）
