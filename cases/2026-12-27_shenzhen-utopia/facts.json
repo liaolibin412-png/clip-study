@@ -1,0 +1,80 @@
+{
+  "case_id": "2026-12-27_shenzhen-utopia",
+  "title": "@三颗板笠《深圳，也有属于自己的乌托邦~》",
+  "source": "<WORKSPACE>/douyin_7702333401214373170.mp4",
+  "status": "完整拆解+全量看图复核37/37",
+  "archived_from": "<WORKSPACE>/out_shenzhen-utopia",
+  "source_meta": {
+    "filename": "douyin_7702333401214373170.mp4",
+    "sha256_head": "1c839fe9a80db98ec08853a6aaeafda87c6eeb9a3232e22a275df679008818aa",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "duration": 22.88,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 79% + 代码/模板渲染 20% + 3D 渲染 1%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（18.1s）；声音：人声 + BGM 120.2BPM（待确认，倾向现成曲库配乐） + 可能的音效 13 处（信号候选，待确认）；剪辑包装：花字 3 处、文字标注 26 处、贴纸/动图 3 处、可能有 10 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.816,
+  "reviewed_by_human": "研数(全量看图37/37：storyboard+原尺寸2列分组拼图5组+shot_009/030/033原尺寸放大+片尾逐帧；apply-review 已并入)",
+  "shots": {
+    "count": 37,
+    "avg_duration_s": 0.618,
+    "median_duration_s": 0.48,
+    "min_duration_s": 0.24,
+    "max_duration_s": 3.24,
+    "transitions": {
+      "start": 1,
+      "flash": 7,
+      "cut": 25,
+      "blur": 2,
+      "jump": 1,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 120.2,
+    "tempo_alternatives": [
+      60.1,
+      240.4
+    ],
+    "rms_dbfs": -20.7,
+    "peak_dbfs": -0.1,
+    "silence_ratio": 0.156,
+    "cuts_on_onset_ratio": 0.833,
+    "cuts_on_onset_chance": 0.977,
+    "cuts_on_beat_ratio": 0.194,
+    "cuts_on_beat_chance": 0.202,
+    "beat_synced_edit": false,
+    "sfx_count": 3
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 3 处（字号大、红色字、多色/渐变、弹出入场、棕色字）：「BES」、「CAI」、「Hapag-Lloyd」",
+      "文字标注 26 处（其中 1 个跟着物体移动）：「KASA」、「抖音号：2161108437」、「Q三颗板笠」、「EVEAGREEN」、「ISEMIAT」、「抖音」等",
+      "贴纸/动图 动态贴纸/GIF 3 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 8 处、贴纸出现 2 处、切镜 2 处",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音号：2161108437」 0.0–19.6s（2 段）、文字标注「抖音」 5.0–19.6s、文字标注「Q三颗板笠」 8.5–19.6s（3 段）"
+    ],
+    "counts": {
+      "text": {
+        "label": 34,
+        "huazi": 3
+      },
+      "stickers": 3
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 10,
+    "audio_sfx_event_count": 3
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
