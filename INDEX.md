@@ -95,7 +95,6 @@
 | [`2026-12-26_sankebanli-montage`](cases/2026-12-26_sankebanli-montage/notes.md) · 三颗板笠《生活才是最好的蒙太奇》 | 33.12s · 1280×720 | 24 | 1.38s | 9 句，均 8.7 字 | 105.5 | False | 抽样看图(QwenWork) |
 | [`2026-12-27_travel-template`](cases/2026-12-27_travel-template/notes.md) · @初雪剪辑《加长版高级旅拍大片模板太治愈了》 | 77.933s · 1280×720 | 20 | 3.897s | 12 句，均 31.2 字 | 79.5 | False | 研数(全量看图20/20：storyboard+原尺寸2列分组拼图2组+第17镜17.05s内部10帧与62.7s斜向擦除8帧放大；apply-review 已并入) |
 | [`2026-12-27_chazelle-whip`](cases/2026-12-27_chazelle-whip/notes.md) · @川树拍点啥《本周AI提示词【达米恩·查泽雷】极速甩镜》 | 50.067s · 1280×720 | 31 | 1.615s | 16 句，均 8.7 字 | 191.4 | False | 研数(全量看图31/31：storyboard+原尺寸2列分组拼图4组+shot_002/005/007/021/028/030原尺寸放大；apply-review 已并入) |
-| [`2026-12-27_chazelle-whip`](cases/2026-12-27_chazelle-whip/notes.md) · @川树拍点啥《本周AI提示词【达米恩·查泽雷】极速甩镜》 | 50.067s · 1280×720 | 31 | 1.615s | 16 句，均 8.7 字 | 191.4 | False | 研数(全量看图31/31：storyboard+原尺寸2列分组拼图4组+shot_002/005/007/021/028/030原尺寸放大；apply-review 已并入) |
 
 ## 未完成 / 待补跑
 
