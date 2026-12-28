@@ -105,6 +105,7 @@
 | [`2026-12-28_qilian-highland`](cases/2026-12-28_qilian-highland/notes.md) · @长安范儿《纵览高原，天境祁连》 | 244.7s · 1280×720 | 128 | 1.912s | 未测(--no-ocr) | 99.4 | False | 研数(全量看图128/128：storyboard+原尺寸2列分组拼图16组+27.90/240.80/241.70关键帧与逐帧RGB；apply-review 已并入，4分歧不引用verdict) |
 | [`2026-12-29_chuxue-autumn-travel`](cases/2026-12-29_chuxue-autumn-travel/notes.md) · 初雪剪辑·秋日旅拍模板（短版快切） | 38.867s · 1280×720 | 22 | 1.767s | 13 句，均 21.5 字 | 114.8 | False | storyboard 22 镜 + 原尺寸帧 shot_008/011/018/019/022（抽样，非全量） |
 | [`2026-12-29_ace-leica-cam`](cases/2026-12-29_ace-leica-cam/notes.md) · Ace.·微单形态徕卡运动相机（Ace Pro 3 北京秋日 showcase） | 26.5s · 1280×720 | 50 | 0.53s | 9 句，均 11.4 字 | 107.7 | False | storyboard 50 镜 + 原尺寸帧 scene_01_mid + shot_004/008/015/042/048/049/050（抽样，非全量） |
+| [`2026-12-29_outier-rural-memory`](cases/2026-12-29_outier-rural-memory/notes.md) · Outier局外人·每段碎片都是零零散散的回忆（乡村生活记录） | 30.0s · 1276×718 | 32 | 0.938s | 0 | 166.7 | False | storyboard 32 镜 + 原尺寸帧 scene_01_mid/scene_02_mid + shot_004/019/024/031（抽样，非全量） |
 
 ## 未完成 / 待补跑
 
