@@ -1,0 +1,1373 @@
+{
+  "by": "研数(全量看图21/21：storyboard+原尺寸2列分组拼图3组+片尾逐帧RGB；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-2.67",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "我行其野，芃芃其麦——旷野麦田与红土小径，白衣女子独行，群鸟飞过（0.00–2.67s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "2.67-5.33",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "所谓伊人，在水一方——柳树下临水白裙斗笠女子侧身（2.67–5.33s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "5.33-8.33",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "七月流火，八月萑苇——芦苇花丛中多名古装人物起舞（5.33–8.33s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "8.33-10.70",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "巧笑倩兮，美目盼兮——树下古装女子 smiles 近景（8.33–10.70s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "10.70-13.37",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "丰年多黍多稌，亦有高廪——麦田、牛车与农人俯拍（10.70–13.37s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "13.37-16.00",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "鸿雁于飞，肃肃其羽——女子抬手遮阳望向飞雁（13.37–16.00s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "16.00-18.70",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "出自幽谷，迁于乔木——女子倚坐扭曲树枝仰头（16.00–18.70s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "18.70-21.33",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "今我来思，雨雪霏霏——暗色山谷中红衣背影远景（18.70–21.33s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "21.33-24.03",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "月出皎兮，佼人僚兮——木栏边望月古装女子（21.33–24.03s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "24.03-26.70",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "野有蔓草，零露漙兮——草坡上蓝衣人物背影与树（24.03–26.70s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "26.70-29.33",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "或饮于池，或寝或讹——女子怀抱白羊，手指与羊毛融毁（26.70–29.33s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "29.33-32.00",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "崧高维岳，骏极于天——山崖上三名古装人物与马（29.33–32.00s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "32.00-34.70",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "无冬无夏，值其鹭羽——夕阳下执羽起舞的三人（32.00–34.70s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "34.70-37.40",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "嘒彼小星，三五在东——女子拉弓，弓弦与手臂/岩体融毁（34.70–37.40s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "37.40-39.97",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "蒹葭萋萋，白露未晞——芦花中白衣女子回身（37.40–39.97s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "39.97-42.63",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "我心匪石，不可转也——海浪礁石上红衣背影，浪花条纹贴片化（39.97–42.63s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "42.63-45.30",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "日居月诸，照临下土——夕阳山脊骑马剪影，马头与人头融合（42.63–45.30s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "45.30-47.97",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "尔牛来思，其耳湿湿——水边黄牛与蓝衣女子，手臂与牛背融毁（45.30–47.97s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "47.97-50.67",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "薄污我私，薄浣我衣——溪边洗衣两人，手部与衣物融毁（47.97–50.67s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "50.67-53.37",
+      "label_probs": {
+        "ai_video": 0.97
+      },
+      "image_source": "ai_video",
+      "evidence": [
+        "全量原尺寸看图：20 镜底部均可见「@Arvin Lab | AIGC Creator」署名水印，话题含 #可灵AI创作者计划 #可灵AI；硬视觉判据为手指与羊毛/弓弦/衣袖/树枝融毁（shot_011/014/019/007）、马头与人头剪影重叠融合（shot_017）、五官过度平滑塑料感与发丝衣摆糊化（shot_004/006/013）、飞鸟纸片化与海浪/柳丝条纹贴片化（shot_006/016/020）；离线把可灵 AI 生成的 24fps 源痕与平台转码抹噪误判为实拍/待确认（第 16 例实拍误判之反向：本次为 AI 被低估）"
+      ],
+      "description": "昔我往矣，杨柳依依——垂柳与远山，柳丝呈均匀条状纹理（50.67–53.37s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "53.37-56.37",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图 + 逐帧 RGB 核验：53.367s 起 RGB 均值恒定 [41.3,28.2,28.5] 至 56.367s，恰 3.000s 圆形头像 +「抖音号: 68324187876」+「抖音搜索 Arvin Lab」+「来抖音 发现更多创作者」+ 抖音 logo 平台关注卡；算法分镜已精确对齐，统计剔除"
+      ],
+      "description": "3.000s 抖音平台关注卡（53.367–56.367s，RGB 恒定 [41.3,28.2,28.5]，统计剔除）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": "全片 20 镜均为 AI 生成视频，1 镜平台关注卡，无真实实拍；无口播，90.7 BPM 纯配乐 + 8 处文字标注音效候选，21.36 刀/分、`beat_synced_edit=False`；灰白诗句字幕 45 句 + 常驻「@Arvin Lab / AIGC Creator」水印。",
+  "story": "@Arvin Lab《诗经》AIGC 短片（56.367s）：以「我行其野，芃芃其麦」等 20 句《诗经》原文为字幕主线，配 20 镜可灵 AI 生成的古风人物/田园/山水画面，每镜约 2.67s 匀速铺陈，53.367s 淡出接 3.000s 平台关注卡。",
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_015",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_017",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_019",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_031",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_039",
+        "kind": ""
+      },
+      {
+        "id": "text_041",
+        "kind": ""
+      },
+      {
+        "id": "text_043",
+        "kind": ""
+      },
+      {
+        "id": "text_045",
+        "kind": ""
+      },
+      {
+        "id": "text_047",
+        "kind": ""
+      },
+      {
+        "id": "text_048",
+        "kind": ""
+      },
+      {
+        "id": "text_050",
+        "kind": ""
+      },
+      {
+        "id": "text_052",
+        "kind": ""
+      },
+      {
+        "id": "text_053",
+        "kind": ""
+      },
+      {
+        "id": "text_057",
+        "kind": ""
+      },
+      {
+        "id": "text_058",
+        "kind": ""
+      },
+      {
+        "id": "text_059",
+        "kind": ""
+      },
+      {
+        "id": "text_060",
+        "kind": ""
+      },
+      {
+        "id": "text_061",
+        "kind": ""
+      },
+      {
+        "id": "text_064",
+        "kind": ""
+      },
+      {
+        "id": "text_065",
+        "kind": ""
+      },
+      {
+        "id": "text_068",
+        "kind": ""
+      },
+      {
+        "id": "text_069",
+        "kind": ""
+      },
+      {
+        "id": "text_072",
+        "kind": ""
+      },
+      {
+        "id": "text_074",
+        "kind": ""
+      },
+      {
+        "id": "text_076",
+        "kind": ""
+      },
+      {
+        "id": "text_078",
+        "kind": ""
+      },
+      {
+        "id": "text_080",
+        "kind": ""
+      },
+      {
+        "id": "text_087",
+        "kind": ""
+      },
+      {
+        "id": "text_089",
+        "kind": ""
+      },
+      {
+        "id": "text_091",
+        "kind": ""
+      },
+      {
+        "id": "text_092",
+        "kind": ""
+      },
+      {
+        "id": "text_093",
+        "kind": ""
+      },
+      {
+        "id": "text_094",
+        "kind": ""
+      },
+      {
+        "id": "text_096",
+        "kind": ""
+      },
+      {
+        "id": "text_097",
+        "kind": ""
+      },
+      {
+        "id": "text_098",
+        "kind": ""
+      },
+      {
+        "id": "text_099",
+        "kind": ""
+      },
+      {
+        "id": "text_100",
+        "kind": ""
+      },
+      {
+        "id": "text_101",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

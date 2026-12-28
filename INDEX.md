@@ -97,6 +97,7 @@
 | [`2026-12-27_chazelle-whip`](cases/2026-12-27_chazelle-whip/notes.md) · @川树拍点啥《本周AI提示词【达米恩·查泽雷】极速甩镜》 | 50.067s · 1280×720 | 31 | 1.615s | 16 句，均 8.7 字 | 191.4 | False | 研数(全量看图31/31：storyboard+原尺寸2列分组拼图4组+shot_002/005/007/021/028/030原尺寸放大；apply-review 已并入) |
 | [`2026-12-27_shenzhen-utopia`](cases/2026-12-27_shenzhen-utopia/notes.md) · @三颗板笠《深圳，也有属于自己的乌托邦~》 | 22.88s · 1280×720 | 37 | 0.618s | 0 | 120.2 | False | 研数(全量看图37/37：storyboard+原尺寸2列分组拼图5组+shot_009/030/033原尺寸放大+片尾逐帧；apply-review 已并入) |
 | [`2026-12-27_yudao-vlog-tips`](cases/2026-12-27_yudao-vlog-tips/notes.md) · @余导爱拍片《电影感VLOG短视频拍摄技巧 全程干货欢迎收藏学习》 | 155.2s · 1280×720 | 68 | 2.282s | 34 句，均 8.3 字 | — | False | 研数(全量看图68/68：storyboard+原尺寸2列分组拼图9组+片尾逐帧；apply-review 已并入) |
+| [`2026-12-28_shijing-ai`](cases/2026-12-28_shijing-ai/notes.md) · @Arvin Lab《诗经》 | 56.367s · 1280×720 | 21 | 2.684s | 45 句，均 12.5 字 | 90.7 | False | 研数(全量看图21/21：storyboard+原尺寸2列分组拼图3组+片尾逐帧RGB；apply-review 已并入) |
 
 ## 未完成 / 待补跑
 

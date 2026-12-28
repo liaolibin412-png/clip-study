@@ -1,0 +1,80 @@
+{
+  "case_id": "2026-12-28_shijing-ai",
+  "title": "@Arvin Lab《诗经》",
+  "source": "<WORKSPACE>/douyin_7692434085813339045.mp4",
+  "status": "完整拆解+全量看图复核21/21",
+  "archived_from": "<WORKSPACE>/out_shijing-ai",
+  "source_meta": {
+    "filename": "douyin_7692434085813339045.mp4",
+    "sha256_head": "78a1059592c172778f1a55c12a94161bbf8b6424926cba49f67feec3e594d01f",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 56.367,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：AI 生成视频 95% + 代码/模板渲染 5%；叠加层：动态贴纸/GIF、花字、文字标注、字幕、标题（代码/剪辑软件合成）；声音：BGM 90.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 8 处（信号候选，待确认）；剪辑包装：字幕 45 句、花字 2 处、文字标注 35 处、贴纸/动图 2 处、可能有 7 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.817,
+  "reviewed_by_human": "研数(全量看图21/21：storyboard+原尺寸2列分组拼图3组+片尾逐帧RGB；apply-review 已并入)",
+  "shots": {
+    "count": 21,
+    "avg_duration_s": 2.684,
+    "median_duration_s": 2.667,
+    "min_duration_s": 2.367,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 20
+    }
+  },
+  "audio": {
+    "tempo_bpm": 90.7,
+    "tempo_alternatives": [
+      45.3,
+      181.3
+    ],
+    "rms_dbfs": -8.7,
+    "peak_dbfs": -0.1,
+    "silence_ratio": 0.046,
+    "cuts_on_onset_ratio": 0.9,
+    "cuts_on_onset_chance": 0.936,
+    "cuts_on_beat_ratio": 0.1,
+    "cuts_on_beat_chance": 0.144,
+    "beat_synced_edit": false,
+    "sfx_count": 2
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 45 句（中部/底部/顶部，最多 1 行）：灰字、字高 4.0%；入场：直接出现×22、淡入×8、缩放弹出×3、滑入×3、逐字出现×2；句中有弹跳/变色动效",
+      "花字 2 处（字号大、蓝色字、多色/渐变、弹出入场）：「94187876在水一方方」、「lin」",
+      "文字标注 35 处：「@ArvinLab」、「小抖音」、「抖音」、「QAr我行其野，芃芃其麦」、「在水一方」、「Arvin」等",
+      "贴纸/动图 动态贴纸/GIF 2 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 7 处",
+      "按台词定位 2 处（换文案时跟着这句话走，不按原秒数放）：花字「94187876在水一方方」 → 「AIGC」开始后 0.0s、花字「lin」 → 「Lab」开始前 0.5s",
+      "常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：动态贴纸/GIF 0.1–5.2s、文字标注「抖音」 5.0–53.1s、文字标注「抖音号：6832418787」 5.0–53.1s、动态贴纸/GIF 42.7–47.9s"
+    ],
+    "counts": {
+      "text": {
+        "scene": 13,
+        "subtitle": 45,
+        "label": 41,
+        "huazi": 2
+      },
+      "stickers": 2
+    },
+    "subtitle_cues": 45,
+    "subtitle_mean_chars": 12.5,
+    "subtitle_median_chars": 12,
+    "subtitle_max_chars": 22,
+    "sfx_anchored_count": 6,
+    "audio_sfx_event_count": 2
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
