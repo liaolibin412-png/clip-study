@@ -102,6 +102,7 @@
 | [`2026-12-28_dali-slow`](cases/2026-12-28_dali-slow/notes.md) · @universe阿星《在大理，放慢脚步，让时光慢下来》 | 87.1s · 1094×720 | 79 | 1.102s | 24 句，均 5.6 字 | 172.3 | False | 研数(全量看图79/79：storyboard+原尺寸2列分组拼图10组+片尾84.50s帧与逐帧RGB；apply-review 已并入，7分歧不引用verdict) |
 | [`2026-12-28_genie-memories`](cases/2026-12-28_genie-memories/notes.md) · @一斤斤《格聂回忆录》 | 148.22s · 1280×720 | 56 | 2.647s | 0 | 172.3 | False | 研数(全量看图56/56：storyboard+原尺寸2列分组拼图7组+片尾145.26s逐帧RGB；apply-review 已并入，1分歧不引用verdict) |
 | [`2026-12-28_mangshi-coffee`](cases/2026-12-28_mangshi-coffee/notes.md) · @芒市文旅《芒市这家咖啡店，松弛感拉满了!》 | 32.6s · 960×720 | 39 | 0.836s | 0 | 129.2 | False | 研数(全量看图39/39：storyboard+原尺寸2列分组拼图5组+片尾29.60s逐帧RGB；apply-review 已并入) |
+| [`2026-12-28_qilian-highland`](cases/2026-12-28_qilian-highland/notes.md) · @长安范儿《纵览高原，天境祁连》 | 244.7s · 1280×720 | 128 | 1.912s | 0 | 99.4 | False | 研数(全量看图128/128：storyboard+原尺寸2列分组拼图16组+27.90/240.80/241.70关键帧与逐帧RGB；apply-review 已并入，4分歧不引用verdict) |
 
 ## 未完成 / 待补跑
 

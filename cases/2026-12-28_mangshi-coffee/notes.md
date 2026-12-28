@@ -13,7 +13,7 @@
 | 转场 | 硬切 35、甩镜 2、变焦 1、起始 1 | `summary.transitions` |
 | 四等分（0–29.600s） | **0.740 → 0.600 → 0.867 → 0.850s**（Q2 最快，后两段略放慢展示饮品与门头） | `shots[].start/duration` 实算 |
 | 声音 | 人声 True（0.658，判定 singing 演唱）、音乐 True 129.2 BPM（占比 0.918）、音效候选 7；`beat_synced_edit=False` | `breakdown.json/audio` |
-| 包装 | 文字标注 0、字幕 0、花字 0、动态贴纸 13；常驻「抖音号: 38750303006 / 芒市文旅」 | `packaging/counts`、`text_cues` |
+| 包装 | 动态贴纸 13；**文字标注 / 字幕 / 花字计数为 None（低内存重跑使用 `--no-ocr`，OCR 关闭，未测）**；常驻「抖音号: 38750303006 / 芒市文旅」 | `packaging/counts`、`decompose_mangshi-coffee-r2.log` |
 | 离线 → 复核 | 0.637 → 不可直接引用（全量 39/39 并入，**改判 0、0 分歧**）；复核后 `verdict` 干净为「实拍 80% + 静态图推镜 10% + 代码 9%」，可直接引用，人工口径 32 实拍 + 6 照片推镜 + 1 平台卡 | `summary` / `apply-review` 输出 |
 
 ## 人工看图结论（全量看图 39/39：storyboard + 原尺寸 2 列分组拼图 5 组 + 片尾逐帧 RGB）

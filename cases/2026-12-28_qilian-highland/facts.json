@@ -1,0 +1,75 @@
+{
+  "case_id": "2026-12-28_qilian-highland",
+  "title": "@长安范儿《纵览高原，天境祁连》",
+  "source": "<WORKSPACE>/douyin_7706162385806986496.mp4",
+  "status": "完整拆解+全量看图复核128/128(4分歧,以人工看图为准)",
+  "archived_from": "<WORKSPACE>/out_qilian-highland-r2",
+  "source_meta": {
+    "filename": "douyin_7706162385806986496.mp4",
+    "sha256_head": "96d4233b79c03439dc3ce000d2e9f0c6bdae463cf02354e2bf39c641cadc4ed6",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 244.7,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 92% + 静态图 + 推拉动效 3% + AI 生成视频 2% + 代码/模板渲染 2%；叠加层：动态贴纸/GIF、图形贴片、静态贴纸（代码/剪辑软件合成）；用到真实素材：实拍视频素材（225.8s）；声音：人声 + BGM 99.4BPM（待确认，倾向现成曲库配乐） + 可能的音效 37 处（信号候选，待确认）；剪辑包装：贴纸/动图 22 处、可能有 12 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.852,
+  "reviewed_by_human": "研数(全量看图128/128：storyboard+原尺寸2列分组拼图16组+27.90/240.80/241.70关键帧与逐帧RGB；apply-review 已并入，4分歧不引用verdict)",
+  "shots": {
+    "count": 128,
+    "avg_duration_s": 1.912,
+    "median_duration_s": 1.683,
+    "min_duration_s": 0.133,
+    "max_duration_s": 8.5,
+    "transitions": {
+      "start": 1,
+      "dissolve": 4,
+      "cut": 111,
+      "flash": 8,
+      "whip": 2,
+      "wipe": 2
+    }
+  },
+  "audio": {
+    "tempo_bpm": 99.4,
+    "tempo_alternatives": [
+      49.7,
+      198.8
+    ],
+    "rms_dbfs": -17.3,
+    "peak_dbfs": -0.1,
+    "silence_ratio": 0.014,
+    "cuts_on_onset_ratio": 0.843,
+    "cuts_on_onset_chance": 0.949,
+    "cuts_on_beat_ratio": 0.173,
+    "cuts_on_beat_chance": 0.132,
+    "beat_synced_edit": false,
+    "sfx_count": 25
+  },
+  "packaging": {
+    "summary_zh": [
+      "贴纸/动图 动态贴纸/GIF 16 处、静态贴纸/图片 6 处",
+      "可能的音效卡点（信号候选，待确认）：贴纸出现 12 处、切镜 4 处",
+      "常驻图层 19 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：动态贴纸/GIF 37.0–43.1s、动态贴纸/GIF 61.2–63.4s、动态贴纸/GIF 75.5–79.0s、动态贴纸/GIF 79.3–83.1s等"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 22
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 12,
+    "audio_sfx_event_count": 25
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
