@@ -1,0 +1,72 @@
+{
+  "case_id": "2026-12-28_genie-memories",
+  "title": "@一斤斤《格聂回忆录》",
+  "source": "<WORKSPACE>/douyin_7716376006684134706.mp4",
+  "status": "完整拆解+全量看图复核56/56(1分歧,以人工看图为准)",
+  "archived_from": "<WORKSPACE>/out_genie-memories-r2",
+  "source_meta": {
+    "filename": "douyin_7716376006684134706.mp4",
+    "sha256_head": "5c2c43d4e7825f9299b0271cd9e7e256853a7450efa507dea26c001f0145e172",
+    "width": 1280,
+    "height": 720,
+    "fps": 49.609,
+    "duration": 148.22,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 89% + 静态图 + 推拉动效 7% + AI 生成视频 2% + 代码/模板渲染 2%；叠加层：动态贴纸/GIF、图形贴片、静态贴纸（代码/剪辑软件合成）；用到真实素材：实拍视频素材（132.2s）；声音：BGM 172.3BPM（待确认，倾向现成曲库配乐） + 可能的音效 4 处（信号候选，待确认）；剪辑包装：贴纸/动图 5 处、可能有 2 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.807,
+  "reviewed_by_human": "研数(全量看图56/56：storyboard+原尺寸2列分组拼图7组+片尾145.26s逐帧RGB；apply-review 已并入，1分歧不引用verdict)",
+  "shots": {
+    "count": 56,
+    "avg_duration_s": 2.647,
+    "median_duration_s": 2.43,
+    "min_duration_s": 0.64,
+    "max_duration_s": 6.58,
+    "transitions": {
+      "start": 1,
+      "cut": 54,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 172.3,
+    "tempo_alternatives": [
+      86.1,
+      344.5
+    ],
+    "rms_dbfs": -11.3,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.017,
+    "cuts_on_onset_ratio": 0.927,
+    "cuts_on_onset_chance": 0.995,
+    "cuts_on_beat_ratio": 0.382,
+    "cuts_on_beat_chance": 0.35,
+    "beat_synced_edit": false,
+    "sfx_count": 2
+  },
+  "packaging": {
+    "summary_zh": [
+      "贴纸/动图 动态贴纸/GIF 4 处、静态贴纸/图片 1 处",
+      "可能的音效卡点（信号候选，待确认）：贴纸出现 2 处、切镜 2 处",
+      "常驻图层 5 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：动态贴纸/GIF 11.6–14.6s、动态贴纸/GIF 19.5–25.8s、静态贴纸/图片 57.9–61.8s、动态贴纸/GIF 60.4–63.2s等"
+    ],
+    "counts": {
+      "text": {},
+      "stickers": 5
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 2,
+    "audio_sfx_event_count": 2
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

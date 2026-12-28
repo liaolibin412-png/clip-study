@@ -1,0 +1,3534 @@
+{
+  "by": "研数(全量看图56/56：storyboard+原尺寸2列分组拼图7组+片尾145.26s逐帧RGB；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-2.82",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "2.82-5.74",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：画面为野花草坡/云雾山谷等真实摄影照片，工具测得 planar_zoom_pan（纯平移推镜），属静态图 + 推拉动效，非 AI 生成"
+      ],
+      "description": "真实旅拍照片 + Ken Burns 推拉动效（草坡队伍/云雾山谷等）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "5.74-7.92",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "7.92-9.62",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "9.62-11.48",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：画面为野花草坡/云雾山谷等真实摄影照片，工具测得 planar_zoom_pan（纯平移推镜），属静态图 + 推拉动效，非 AI 生成"
+      ],
+      "description": "真实旅拍照片 + Ken Burns 推拉动效（草坡队伍/云雾山谷等）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "11.48-12.98",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "12.98-14.72",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "14.72-16.92",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "16.92-19.42",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "19.42-23.36",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "23.36-25.90",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "25.90-28.04",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "28.04-31.02",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "31.02-31.66",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：画面为野花草坡/云雾山谷等真实摄影照片，工具测得 planar_zoom_pan（纯平移推镜），属静态图 + 推拉动效，非 AI 生成"
+      ],
+      "description": "真实旅拍照片 + Ken Burns 推拉动效（草坡队伍/云雾山谷等）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "31.66-33.60",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：画面为野花草坡/云雾山谷等真实摄影照片，工具测得 planar_zoom_pan（纯平移推镜），属静态图 + 推拉动效，非 AI 生成"
+      ],
+      "description": "真实旅拍照片 + Ken Burns 推拉动效（草坡队伍/云雾山谷等）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "33.60-36.32",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "36.32-39.24",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "39.24-42.48",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "42.48-44.98",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "44.98-46.74",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "46.74-48.90",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "48.90-51.16",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "51.16-53.56",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "53.56-55.96",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "55.96-57.84",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "57.84-60.26",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：画面为野花草坡/云雾山谷等真实摄影照片，工具测得 planar_zoom_pan（纯平移推镜），属静态图 + 推拉动效，非 AI 生成"
+      ],
+      "description": "真实旅拍照片 + Ken Burns 推拉动效（草坡队伍/云雾山谷等）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "60.26-61.86",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "61.86-63.30",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "63.30-66.00",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "66.00-68.68",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "68.68-71.64",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "71.64-74.72",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_033",
+      "time": "74.72-76.30",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_034",
+      "time": "76.30-78.22",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "78.22-80.02",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_036",
+      "time": "80.02-85.76",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_037",
+      "time": "85.76-88.40",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_038",
+      "time": "88.40-91.00",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_039",
+      "time": "91.00-92.24",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_040",
+      "time": "92.24-94.30",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_041",
+      "time": "94.30-96.08",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_042",
+      "time": "96.08-98.60",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_043",
+      "time": "98.60-99.76",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_044",
+      "time": "99.76-105.02",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_045",
+      "time": "105.02-107.34",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_046",
+      "time": "107.34-113.92",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_047",
+      "time": "113.92-117.14",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_048",
+      "time": "117.14-119.58",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_049",
+      "time": "119.58-122.66",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_050",
+      "time": "122.66-126.70",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_051",
+      "time": "126.70-132.02",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_052",
+      "time": "132.02-133.94",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_053",
+      "time": "133.94-136.28",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_054",
+      "time": "136.28-139.52",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_055",
+      "time": "139.52-145.26",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一批红衣/橙衣/蓝衣/黄衣徒步者、玛尼堆、经幡、格聂雪山群、野花草坡、牦牛、帐篷与骑马藏民跨镜服装体态与山脊/村落/云层连续，人物手指、背包带、马具与经幡纹理自然，青橙胶片调色为二维叠层；离线把 49.609fps 平台转码插帧、重调色与逆光误判为 AI 生成视频（第 19 例实拍误判）"
+      ],
+      "description": "格聂徒步真实实拍（雪山/野花草坡/玛尼堆/经幡/徒步队伍/帐篷/骑马藏民/人物合影）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_056",
+      "time": "145.26-148.22",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图 + 逐帧 RGB 核验：145.260s 起 RGB 均值恒定 [40.4,27.1,26.5] 至 148.220s，恰 2.960s 圆形头像 +「抖音号: JinJin_JTW」+「抖音搜索 一斤斤」+「来抖音 发现更多创作者」+ 抖音 logo 平台关注卡；算法分镜精确对齐，统计剔除"
+      ],
+      "description": "2.960s 抖音平台关注卡（145.260–148.220s，RGB 恒定 [40.4,27.1,26.5]，统计剔除）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": "全片 50 镜真实实拍 + 5 镜真实旅拍照片推镜 + 1 镜平台关注卡，0 AI/3D；无口播、172.3 BPM 纯配乐（占比 0.872），22.30 刀/分，`beat_synced_edit=False`；常驻「抖音号: JinJin_JTW / 一斤斤」水印，无字幕，仅 5 处动态贴纸。",
+  "story": "@一斤斤《格聂回忆录｜格聂是我去过川西夏天最夯的地方，我称之为川西最美徒步路线～完全就是人间塞尔达！》148.220s 高原徒步回忆短片：以雪山草坡、野花、玛尼堆与经幡立题，串起红衣/蓝衣徒步队伍、雨后云雾、营地帐篷、彩虹、牦牛、骑马藏民与团队合影，55 镜内容均 2.641s 匀速铺陈，145.260s 接 2.960s 平台关注卡。",
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_05",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

@@ -100,6 +100,7 @@
 | [`2026-12-28_shijing-ai`](cases/2026-12-28_shijing-ai/notes.md) · @Arvin Lab《诗经》 | 56.367s · 1280×720 | 21 | 2.684s | 45 句，均 12.5 字 | 90.7 | False | 研数(全量看图21/21：storyboard+原尺寸2列分组拼图3组+片尾逐帧RGB；apply-review 已并入) |
 | [`2026-12-28_seaside-daze`](cases/2026-12-28_seaside-daze/notes.md) · @景空《人这辈子坐在海边发呆的时刻远没想象得多..》 | 30.364s · 1280×720 | 16 | 1.898s | 0 | 103.4 | False | 研数(全量看图16/16：storyboard+原尺寸2列分组拼图2组+片尾逐帧RGB；apply-review 已并入，1分歧不引用verdict) |
 | [`2026-12-28_dali-slow`](cases/2026-12-28_dali-slow/notes.md) · @universe阿星《在大理，放慢脚步，让时光慢下来》 | 87.1s · 1094×720 | 79 | 1.102s | 24 句，均 5.6 字 | 172.3 | False | 研数(全量看图79/79：storyboard+原尺寸2列分组拼图10组+片尾84.50s帧与逐帧RGB；apply-review 已并入，7分歧不引用verdict) |
+| [`2026-12-28_genie-memories`](cases/2026-12-28_genie-memories/notes.md) · @一斤斤《格聂回忆录》 | 148.22s · 1280×720 | 56 | 2.647s | 0 | 172.3 | False | 研数(全量看图56/56：storyboard+原尺寸2列分组拼图7组+片尾145.26s逐帧RGB；apply-review 已并入，1分歧不引用verdict) |
 
 ## 未完成 / 待补跑
 
