@@ -1,0 +1,787 @@
+{
+  "by": "研数(全量看图16/16：storyboard+原尺寸2列分组拼图2组+片尾逐帧RGB；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.25",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "草帽深绿衣人物背身走向沙滩与大海（0.00–1.25s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "1.25-3.22",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "同一人物独坐海边木长椅望海（1.25–3.22s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "3.22-4.80",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "草帽人物背影近景，前景海草虚化（3.22–4.80s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "4.80-6.22",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "海岸松树与蓝天积云（4.80–6.22s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "6.22-7.92",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "树下远望木椅上的人物与海面（6.22–7.92s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "7.92-9.33",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "松枝掩映下碧蓝海面与浪线（7.92–9.33s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "9.33-10.79",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "海滨浪花与滩上两名行人（9.33–10.79s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "10.79-12.66",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "斜伸枯树下独坐沙滩的草帽人物（10.79–12.66s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "12.66-14.58",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "逆光下港口龙门吊、海面反光与并肩两人（12.66–14.58s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "14.58-16.50",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "海岸树与远海散步人物（14.58–16.50s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "16.50-18.77",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "沙滩上两座茅草凉亭与亭中独坐者（16.50–18.77s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "18.77-20.42",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "礁石海岸、长浪与岸边行人（18.77–20.42s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "20.42-22.36",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "金色日落下海边礁石与港口吊机剪影（20.42–22.36s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "22.36-24.36",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "日落海边浪涌与奔跑人物（22.36–24.36s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "24.36-27.41",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一草帽深绿衣人物、同一沙滩木椅/茅草亭/海岸松树/港口龙门吊跨镜服装体态与地标一致，云层形态、浪纹、礁石纹理与日落光影连续自然；青橙电影感调色与花字为二维叠层，底层均为真实拍摄；离线把 57.075fps 平台转码插帧、青橙调色、虚化前景与长焦压缩误判为 3D 渲染或 AI 生成视频（第 17 例实拍误判）"
+      ],
+      "description": "海岸树前景与沙滩上远去的背影（24.36–27.41s）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "27.41-30.36",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图 + 逐帧 RGB 核验：27.411s 起 RGB 均值恒定 [40.8,27.3,25.6] 至 30.364s，恰 2.953s 圆形头像 +「抖音号: kennid77」+「抖音搜索 景空」+「来抖音 发现更多创作者」+ 抖音 logo 平台关注卡；算法分镜已精确对齐，统计剔除"
+      ],
+      "description": "2.953s 抖音平台关注卡（27.411–30.364s，RGB 恒定 [40.8,27.3,25.6]，统计剔除）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": "全片 15 镜真实实拍 + 1 镜平台关注卡，0 AI/3D；青橙电影感调色，103.4 BPM 纯配乐（music.ratio=0.853），无人声，32.6 刀/分，`beat_synced_edit=False`，节奏前快后慢（四等分 1.371→1.446→1.495→2.527s）。",
+  "story": "@景空《人这辈子坐在海边发呆的时刻远没想象得多..》30.364s 海边情绪短片：以草帽人物独行、独坐木椅、望海、沙滩漫步与日落奔跑为主线，穿插海岸松树、积云、茅草亭、港口龙门吊与礁石浪涌，15 镜实拍匀速铺陈后接 2.953s 平台关注卡。",
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_007",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "case_id": "2026-12-28_seaside-daze",
+  "title": "@景空《人这辈子坐在海边发呆的时刻远没想象得多..》",
+  "source": "<WORKSPACE>/douyin_7720526023531498815.mp4",
+  "status": "完整拆解+全量看图复核16/16(1分歧,以人工看图为准)",
+  "archived_from": "<WORKSPACE>/out_seaside-daze",
+  "source_meta": {
+    "filename": "douyin_7720526023531498815.mp4",
+    "sha256_head": "eccf0de781f937f74a37c090e17a27f976e2a9e0a393d7ec35993681639bb2b9",
+    "width": 1280,
+    "height": 720,
+    "fps": 57.075,
+    "duration": 30.364,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 85% + 代码/模板渲染 10% + AI 生成视频 5%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕（代码/剪辑软件合成）；用到真实素材：实拍视频素材（25.9s）；声音：BGM 103.4BPM（待确认，倾向现成曲库配乐） + 可能的音效 3 处（信号候选，待确认）；剪辑包装：花字 3 处、文字标注 5 处、贴纸/动图 1 处、可能有 2 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.706,
+  "reviewed_by_human": "研数(全量看图16/16：storyboard+原尺寸2列分组拼图2组+片尾逐帧RGB；apply-review 已并入，1分歧不引用verdict)",
+  "shots": {
+    "count": 16,
+    "avg_duration_s": 1.898,
+    "median_duration_s": 1.894,
+    "min_duration_s": 1.251,
+    "max_duration_s": 3.053,
+    "transitions": {
+      "start": 1,
+      "cut": 15
+    }
+  },
+  "audio": {
+    "tempo_bpm": 103.4,
+    "tempo_alternatives": [
+      51.7,
+      206.7
+    ],
+    "rms_dbfs": -14.4,
+    "peak_dbfs": -1.0,
+    "silence_ratio": 0.083,
+    "cuts_on_onset_ratio": 0.867,
+    "cuts_on_onset_chance": 1.0,
+    "cuts_on_beat_ratio": 0.267,
+    "cuts_on_beat_chance": 0.207,
+    "beat_synced_edit": false,
+    "sfx_count": 1
+  },
+  "packaging": {
+    "summary_zh": [
+      "花字 3 处（字号大、蓝色字、弹出入场）：「抖音号: kennid77 」、「Q景空」、「Q景空」",
+      "文字标注 5 处：「抖音」、「抖音」、「抖音号: kennid77」、「Q景空」、「Q景空」",
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "可能的音效卡点（信号候选，待确认）：花字出现 1 处、文字标注出现 1 处",
+      "常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–27.1s（2 段）、花字「抖音号: kennid77 」 0.0–27.1s（2 段）、文字标注「Q景空」 6.5–25.6s（2 段）、动态贴纸/GIF 9.4–12.6s"
+    ],
+    "counts": {
+      "text": {
+        "label": 11,
+        "huazi": 3
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 0,
+    "subtitle_mean_chars": null,
+    "subtitle_median_chars": null,
+    "subtitle_max_chars": null,
+    "sfx_anchored_count": 2,
+    "audio_sfx_event_count": 1
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}
