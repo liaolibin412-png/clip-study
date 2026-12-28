@@ -103,6 +103,7 @@
 | [`2026-12-28_genie-memories`](cases/2026-12-28_genie-memories/notes.md) · @一斤斤《格聂回忆录》 | 148.22s · 1280×720 | 56 | 2.647s | 未测(--no-ocr) | 172.3 | False | 研数(全量看图56/56：storyboard+原尺寸2列分组拼图7组+片尾145.26s逐帧RGB；apply-review 已并入，1分歧不引用verdict) |
 | [`2026-12-28_mangshi-coffee`](cases/2026-12-28_mangshi-coffee/notes.md) · @芒市文旅《芒市这家咖啡店，松弛感拉满了!》 | 32.6s · 960×720 | 39 | 0.836s | 未测(--no-ocr) | 129.2 | False | 研数(全量看图39/39：storyboard+原尺寸2列分组拼图5组+片尾29.60s逐帧RGB；apply-review 已并入) |
 | [`2026-12-28_qilian-highland`](cases/2026-12-28_qilian-highland/notes.md) · @长安范儿《纵览高原，天境祁连》 | 244.7s · 1280×720 | 128 | 1.912s | 未测(--no-ocr) | 99.4 | False | 研数(全量看图128/128：storyboard+原尺寸2列分组拼图16组+27.90/240.80/241.70关键帧与逐帧RGB；apply-review 已并入，4分歧不引用verdict) |
+| [`2026-12-29_chuxue-autumn-travel`](cases/2026-12-29_chuxue-autumn-travel/notes.md) · 初雪剪辑·秋日旅拍模板（短版快切） | 38.867s · 1280×720 | 22 | 1.767s | 13 句，均 21.5 字 | 114.8 | False | storyboard 22 镜 + 原尺寸帧 shot_008/011/018/019/022（抽样，非全量） |
 
 ## 未完成 / 待补跑
 
