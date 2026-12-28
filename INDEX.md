@@ -120,6 +120,7 @@
 | [实测与推断分离](patterns/evidence-first.md) | 实测/推断分栏，未测量显式标注 | 全部 3 例 | P0（决策报告） |
 | [教程vs成片](patterns/tutorial-vs-film.md) | 先分类；教程的OCR/音效/来源判定不进成片基准 | memory-tutorial + ai-edit-fata + vlog-kadian | P1（拉片分流） |
 | [节奏是曲线不是速度](patterns/pace-curve.md) | 镜长须随时间有方向地变化：开场递减(0.79→2.93s)+中段递增，反面是恒定 | opening-rhythm-curve + progressive-editing + go4x4 + info-density | P1（待拍板 T48） |
+| [音效是 cue 不是 cut](patterns/sfx-placement.md) | 先跑 5 道闸门（语域/可读性/真转折/信息缺口/自检）；密度 ≤ 每 5–6s 1 cue；成片音效主要绑文字/大事件，不绑每一切点 | dianyinggan-yinxiao + lvpai-yinxiao + shanxi-arch + sfx-formula + 19素材反例 | P0（autoclip 音效判断） |
 
 ## 口径备忘（容易搞错的地方）
 
