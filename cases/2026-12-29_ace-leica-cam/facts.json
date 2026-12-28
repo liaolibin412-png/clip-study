@@ -1,0 +1,83 @@
+{
+  "case_id": "2026-12-29_ace-leica-cam",
+  "title": "Ace.·微单形态徕卡运动相机（Ace Pro 3 北京秋日 showcase）",
+  "source": "samples/douyin_7714512953441013001.mp4",
+  "status": "archived",
+  "archived_from": "rea-video-test/out_ace-leica-cam",
+  "source_meta": {
+    "filename": "douyin_7714512953441013001.mp4",
+    "sha256_head": "5f8f3d7f24a9d81a60089fc5548cd8de1de15385f37671d5067ff8f3dda3baa3",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 26.5,
+    "aspect_ratio": "16:9",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍还是 AI 待确认 69% + 代码/模板渲染 15% + 3D 渲染 10% + 静态图 + 推拉动效 7%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（是不是实拍、自己拍的还是影视片段，都要看图确认）（11.0s）；声音：人声 + BGM 107.7BPM（待确认，倾向现成曲库配乐） + 可能的音效 10 处（信号候选，待确认）；剪辑包装：字幕 9 句、花字 9 处、文字标注 15 处、贴纸/动图 1 处、可能有 6 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.578,
+  "reviewed_by_human": "storyboard 50 镜 + 原尺寸帧 scene_01_mid + shot_004/008/015/042/048/049/050（抽样，非全量）",
+  "shots": {
+    "count": 50,
+    "avg_duration_s": 0.53,
+    "median_duration_s": 0.396,
+    "min_duration_s": 0.125,
+    "max_duration_s": 3.0,
+    "transitions": {
+      "start": 1,
+      "cut": 43,
+      "whip": 2,
+      "jump": 2,
+      "wipe": 1,
+      "blur": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 107.7,
+    "tempo_alternatives": [
+      53.8,
+      215.3
+    ],
+    "rms_dbfs": -16.3,
+    "peak_dbfs": -0.1,
+    "silence_ratio": 0.096,
+    "cuts_on_onset_ratio": 0.878,
+    "cuts_on_onset_chance": 0.959,
+    "cuts_on_beat_ratio": 0.265,
+    "cuts_on_beat_chance": 0.206,
+    "beat_synced_edit": false,
+    "sfx_count": 1
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 9 句（底部，最多 1 行）：白字、关键词红色高亮、字高 2.1%；入场：直接出现×3、缩放弹出×2、淡入×1、逐字出现×1；说到关键词时变色；句中有弹跳/变色动效",
+      "花字 9 处（字号大、多色/渐变、黄色字、橙色字、粗描边、青色字、红色字）：「抖音」、「抖音号: Ace._07 Q」、「Ace Pro」、「Q Ace.」、「五」、「抖音」等",
+      "文字标注 15 处（其中 1 个跟着物体移动）：「Insta360」、「Q Ace.」、「IN 在」、「ING」、「抖音号：Ace._07 Q 」、「Independen tra」等",
+      "贴纸/动图 动态贴纸/GIF 1 处",
+      "可能的音效卡点（信号候选，待确认）：切镜 4 处、花字出现 3 处、文字标注出现 3 处",
+      "按台词定位 5 处（换文案时跟着这句话走，不按原秒数放）：花字「抖音」 → 「CO-ENGINEERED WITH」开始后 1.0s、花字「Q Ace.」 → 「CO-ENGINEERED WITH」开始后 1.0s、花字「SHOT& TENDEID 」 → 「CO-ENGINEERED WITH」开始后 1.5s等",
+      "常驻图层 3 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：花字「抖音」 0.0–22.6s（3 段）、花字「抖音号: Ace._07 Q」 0.0–8.1s（2 段）、花字「Q Ace.」 2.5–23.1s（4 段）"
+    ],
+    "counts": {
+      "text": {
+        "huazi": 9,
+        "label": 23,
+        "scene": 5,
+        "subtitle": 9
+      },
+      "stickers": 1
+    },
+    "subtitle_cues": 9,
+    "subtitle_mean_chars": 11.4,
+    "subtitle_median_chars": 7,
+    "subtitle_max_chars": 18,
+    "sfx_anchored_count": 9,
+    "audio_sfx_event_count": 1
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg"
+  }
+}
