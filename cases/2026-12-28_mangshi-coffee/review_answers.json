@@ -1,0 +1,2539 @@
+{
+  "by": "研数(全量看图39/39：storyboard+原尺寸2列分组拼图5组+片尾29.60s逐帧RGB；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-0.80",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：咖啡店门头/藤编面具等真实摄影照片 + planar_zoom_pan 推拉动效，属静态图 + 推拉动效"
+      ],
+      "description": "咖啡店门头/藤编面具真实照片 + 推拉动效",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "0.80-1.47",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "1.47-2.13",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：咖啡店门头/藤编面具等真实摄影照片 + planar_zoom_pan 推拉动效，属静态图 + 推拉动效"
+      ],
+      "description": "咖啡店门头/藤编面具真实照片 + 推拉动效",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "2.13-2.77",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "2.77-3.57",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "3.57-4.47",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "4.47-5.37",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "5.37-6.20",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "6.20-6.93",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "6.93-7.60",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "7.60-8.57",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "8.57-9.40",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "9.40-10.10",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "10.10-10.70",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "10.70-11.03",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "11.03-11.27",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：咖啡店门头/藤编面具等真实摄影照片 + planar_zoom_pan 推拉动效，属静态图 + 推拉动效"
+      ],
+      "description": "咖啡店门头/藤编面具真实照片 + 推拉动效",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "11.27-11.53",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：咖啡店门头/藤编面具等真实摄影照片 + planar_zoom_pan 推拉动效，属静态图 + 推拉动效"
+      ],
+      "description": "咖啡店门头/藤编面具真实照片 + 推拉动效",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "11.53-12.00",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：咖啡店门头/藤编面具等真实摄影照片 + planar_zoom_pan 推拉动效，属静态图 + 推拉动效"
+      ],
+      "description": "咖啡店门头/藤编面具真实照片 + 推拉动效",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "12.00-12.93",
+      "label_probs": {
+        "still_motion": 0.97
+      },
+      "image_source": "unknown",
+      "evidence": [
+        "全量原尺寸看图 + 镜头运动实测：咖啡店门头/藤编面具等真实摄影照片 + planar_zoom_pan 推拉动效，属静态图 + 推拉动效"
+      ],
+      "description": "咖啡店门头/藤编面具真实照片 + 推拉动效",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "12.93-13.63",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "13.63-14.23",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "14.23-15.27",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "15.27-15.83",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "15.83-16.87",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "16.87-17.40",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "17.40-18.13",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "18.13-19.43",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "19.43-20.63",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "20.63-22.00",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "22.00-22.80",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "22.80-23.37",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "23.37-23.80",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_033",
+      "time": "23.80-24.47",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_034",
+      "time": "24.47-25.33",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "25.33-26.30",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_036",
+      "time": "26.30-27.37",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_037",
+      "time": "27.37-28.07",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_038",
+      "time": "28.07-29.60",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一橙衣/黑衣/白衣女性、绿植庭院、茅草屋顶、KOKO/咖咖 coffee 木牌、猫、咖啡饮品与藤编面具跨镜人物服装体态与店内地标连续，杯沿拉花、植物叶脉与光影自然；黄色「咖咖 coffee」「甜品」「COFFEE TIME」「ka」「oh~」花字与贴纸为二维叠层，底层均为真实拍摄；离线把 30fps 平台转码抹噪、暖绿高饱和调色与浅景深误判为 AI 生成视频（第 20 例实拍误判）"
+      ],
+      "description": "芒市咖咖 coffee 庭院真实实拍（人物/饮品/猫/绿植/木牌）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_039",
+      "time": "29.60-32.60",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图 + 逐帧 RGB 核验：29.600s 起 RGB 均值恒定 [39.8,26.5,26.1] 至 32.600s，恰 3.000s 圆形头像 +「抖音号: 38750303006」+「抖音搜索 芒市文旅」+「来抖音 发现更多创作者」+ 抖音 logo 平台关注卡；算法分镜精确对齐，统计剔除"
+      ],
+      "description": "3.000s 抖音平台关注卡（29.600–32.600s，RGB 恒定 [39.8,26.5,26.1]，统计剔除）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": "全片 32 镜真实实拍 + 6 镜真实照片推镜 + 1 镜平台关注卡，0 AI/3D；129.2 BPM 配乐（占比 0.918，含演唱 0.658）、13 处动态贴纸、无字幕；75.00 刀/分、内容均 0.779s，`beat_synced_edit=False`。",
+  "story": "@芒市文旅《芒市这家咖啡店，松弛感拉满了!》32.600s 探店短片：以「咖咖 coffee」门头与黄色花字立题，38 镜快切串起橙衣/黑衣/白衣女性在茅草庭院、傣式木雕、芭蕉绿植间打卡，特写冰咖啡/拿铁/甜品、猫与藤编面具，29.600s 接 3.000s 平台关注卡。",
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_05",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_06",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_07",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_08",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_09",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_10",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_11",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_12",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_13",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}
