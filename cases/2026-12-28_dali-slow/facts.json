@@ -1,0 +1,83 @@
+{
+  "case_id": "2026-12-28_dali-slow",
+  "title": "@universe阿星《在大理，放慢脚步，让时光慢下来》",
+  "source": "<WORKSPACE>/douyin_7716868879733617151.mp4",
+  "status": "完整拆解+全量看图复核79/79(7分歧,以人工看图为准)",
+  "archived_from": "<WORKSPACE>/out_dali-slow",
+  "source_meta": {
+    "filename": "douyin_7716868879733617151.mp4",
+    "sha256_head": "4f399a3c96604b97fad6f8a70be512ff9c0c3aead03594b1be8d9e820bab3def",
+    "width": 1094,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 87.1,
+    "aspect_ratio": "1094:720",
+    "has_audio": true
+  },
+  "verdict": "混合制作：实拍 88% + AI 生成视频 8% + 代码/模板渲染 4% + 静帧停留 0%；叠加层：动态贴纸/GIF、花字、文字标注、图形贴片、字幕、标题（代码/剪辑软件合成）；用到真实素材：实拍视频素材（76.8s）；声音：BGM 172.3BPM（待确认，倾向现成曲库配乐） + 可能的音效 27 处（信号候选，待确认）；剪辑包装：字幕 24 句、花字 4 处、文字标注 19 处、贴纸/动图 4 处、可能有 19 个音效卡在文字/贴纸出现上（待确认）",
+  "confidence": 0.743,
+  "reviewed_by_human": "研数(全量看图79/79：storyboard+原尺寸2列分组拼图10组+片尾84.50s帧与逐帧RGB；apply-review 已并入，7分歧不引用verdict)",
+  "shots": {
+    "count": 79,
+    "avg_duration_s": 1.102,
+    "median_duration_s": 1.0,
+    "min_duration_s": 0.133,
+    "max_duration_s": 3.667,
+    "transitions": {
+      "start": 1,
+      "cut": 70,
+      "wipe": 2,
+      "blur": 2,
+      "jump": 3,
+      "dissolve": 1
+    }
+  },
+  "audio": {
+    "tempo_bpm": 172.3,
+    "tempo_alternatives": [
+      86.1,
+      344.5
+    ],
+    "rms_dbfs": -16.7,
+    "peak_dbfs": 0.0,
+    "silence_ratio": 0.031,
+    "cuts_on_onset_ratio": 0.846,
+    "cuts_on_onset_chance": 0.983,
+    "cuts_on_beat_ratio": 0.372,
+    "cuts_on_beat_chance": 0.27,
+    "beat_synced_edit": false,
+    "sfx_count": 15
+  },
+  "packaging": {
+    "summary_zh": [
+      "字幕 24 句（底部，最多 1 行）：黑字、字高 5.1%；入场：直接出现×19、淡入×3、缩放弹出×1、滑入×1",
+      "花字 4 处（青色字、弹出入场、字号大、倾斜、棕色字、橙色字）：「Q universe阿星」、「在洱次」、「巷山和自云」、「Quniverse阿星」",
+      "文字标注 19 处：「抖音」、「抖音号: wyx109358」、「Q universe阿星」、「抖音」、「抖音号: wyx109358」、「Q universe阿星」等",
+      "贴纸/动图 动态贴纸/GIF 4 处",
+      "可能的音效卡点（信号候选，待确认）：文字标注出现 10 处、花字出现 4 处、字幕出现 3 处、贴纸出现 2 处、切镜 1 处",
+      "按台词定位 7 处（换文案时跟着这句话走，不按原秒数放）：动态贴纸/GIF → 「不是没有声音」开始后 0.6s、花字「Q universe阿星」 → 「是所有声音都变轻」说完后 0.2s、动态贴纸/GIF → 「在飘逸的头发间」开始后 0.9s等",
+      "常驻图层 6 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「抖音」 0.0–84.1s（2 段）、文字标注「抖音号: wyx109358」 0.0–84.1s（2 段）、动态贴纸/GIF 20.3–22.5s、文字标注「Quniverse阿星」 30.5–83.6s（6 段）等"
+    ],
+    "counts": {
+      "text": {
+        "label": 25,
+        "subtitle": 24,
+        "huazi": 4
+      },
+      "stickers": 4
+    },
+    "subtitle_cues": 24,
+    "subtitle_mean_chars": 5.6,
+    "subtitle_median_chars": 6.0,
+    "subtitle_max_chars": 11,
+    "sfx_anchored_count": 12,
+    "audio_sfx_event_count": 15
+  },
+  "evidence_files": {
+    "VIDEO.md": "VIDEO.md",
+    "report.html": "report.html",
+    "report.md": "report.md",
+    "storyboard.jpg": "storyboard.jpg",
+    "review_answers.json": "review_answers.json"
+  }
+}

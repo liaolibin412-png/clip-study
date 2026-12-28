@@ -1,0 +1,4351 @@
+{
+  "by": "研数(全量看图79/79：storyboard+原尺寸2列分组拼图10组+片尾84.50s帧与逐帧RGB；apply-review 已并入)",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.93",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "开场：草坡人物剪影 / 芦苇逆光 / 苍山洱海航拍 / 水面波光（「身体变轻」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "1.93-3.50",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "开场：草坡人物剪影 / 芦苇逆光 / 苍山洱海航拍 / 水面波光（「身体变轻」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "3.50-5.47",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "开场：草坡人物剪影 / 芦苇逆光 / 苍山洱海航拍 / 水面波光（「身体变轻」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "5.47-6.83",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "开场：草坡人物剪影 / 芦苇逆光 / 苍山洱海航拍 / 水面波光（「身体变轻」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "6.83-7.50",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "开场：草坡人物剪影 / 芦苇逆光 / 苍山洱海航拍 / 水面波光（「身体变轻」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "7.50-7.83",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "慢下来：脚步 / 湖边树与人物 / 手写笔记 / 树下灯 / 火烧云（「是从脚步变慢开始的」「听见了一种安静」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "7.83-8.57",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "慢下来：脚步 / 湖边树与人物 / 手写笔记 / 树下灯 / 火烧云（「是从脚步变慢开始的」「听见了一种安静」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "8.57-9.40",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "慢下来：脚步 / 湖边树与人物 / 手写笔记 / 树下灯 / 火烧云（「是从脚步变慢开始的」「听见了一种安静」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "9.40-10.90",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "慢下来：脚步 / 湖边树与人物 / 手写笔记 / 树下灯 / 火烧云（「是从脚步变慢开始的」「听见了一种安静」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "10.90-12.97",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "慢下来：脚步 / 湖边树与人物 / 手写笔记 / 树下灯 / 火烧云（「是从脚步变慢开始的」「听见了一种安静」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "12.97-16.37",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "慢下来：脚步 / 湖边树与人物 / 手写笔记 / 树下灯 / 火烧云（「是从脚步变慢开始的」「听见了一种安静」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "16.37-17.40",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "慢下来：脚步 / 湖边树与人物 / 手写笔记 / 树下灯 / 火烧云（「是从脚步变慢开始的」「听见了一种安静」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "17.40-19.00",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "慢下来：脚步 / 湖边树与人物 / 手写笔记 / 树下灯 / 火烧云（「是从脚步变慢开始的」「听见了一种安静」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "19.00-20.17",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "20.17-21.20",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "21.20-22.57",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "22.57-23.87",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "23.87-24.30",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "24.30-25.23",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "25.23-26.60",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "26.60-27.77",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "27.77-28.60",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "28.60-29.63",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "29.63-30.87",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "30.87-32.03",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "风与海鸥：山脊云光 / 群鸟 / 海鸥 / 红杉水杉林 / 水面柳枝反光（「风不只是在吹」「风是看得见的」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "32.03-32.60",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "32.60-33.27",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "33.27-34.57",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "34.57-34.70",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "34.70-34.83",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "34.83-34.97",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "34.97-35.10",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_033",
+      "time": "35.10-35.23",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_034",
+      "time": "35.23-35.53",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "35.53-36.80",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_036",
+      "time": "36.80-37.87",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_037",
+      "time": "37.87-38.97",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_038",
+      "time": "38.97-39.93",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_039",
+      "time": "39.93-40.80",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_040",
+      "time": "40.80-42.53",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_041",
+      "time": "42.53-43.93",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "洱海波纹：米色大衣与草帽女子 / 发丝逆光 / 海鸥群 / 裙摆旋转 / 栈道远景（「在飘逸的头发间」「在洱海颤栗的波纹间」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_042",
+      "time": "43.93-44.77",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_043",
+      "time": "44.77-45.33",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_044",
+      "time": "45.33-46.23",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_045",
+      "time": "46.23-48.07",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_046",
+      "time": "48.07-48.90",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_047",
+      "time": "48.90-49.27",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_048",
+      "time": "49.27-50.00",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_049",
+      "time": "50.00-53.67",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_050",
+      "time": "53.67-54.37",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_051",
+      "time": "54.37-56.10",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_052",
+      "time": "56.10-56.53",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "交还自己：草帽女子与海鸥 / 伸手 / 水杉林运动模糊 / 侧脸（「把山交给山」「把水交给水」「把自己交给自己」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_053",
+      "time": "56.53-56.93",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_054",
+      "time": "56.93-57.33",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_055",
+      "time": "57.33-57.73",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_056",
+      "time": "57.73-58.07",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_057",
+      "time": "58.07-60.70",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_058",
+      "time": "60.70-61.90",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_059",
+      "time": "61.90-62.53",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_060",
+      "time": "62.53-63.93",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_061",
+      "time": "63.93-64.87",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_062",
+      "time": "64.87-65.20",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_063",
+      "time": "65.20-65.70",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_064",
+      "time": "65.70-66.03",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_065",
+      "time": "66.03-67.73",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_066",
+      "time": "67.73-68.83",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_067",
+      "time": "68.83-69.97",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_068",
+      "time": "69.97-71.43",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "等风来：夜景湖岸灯火 / 提灯人 / 金色水面 / 逆光树影 / 光斑（「沉溺于这慢下来的每一寸」「等风来」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_069",
+      "time": "71.43-72.83",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_070",
+      "time": "72.83-73.33",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_071",
+      "time": "73.33-74.07",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_072",
+      "time": "74.07-75.07",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_073",
+      "time": "75.07-75.97",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_074",
+      "time": "75.97-76.87",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_075",
+      "time": "76.87-77.67",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_076",
+      "time": "77.67-79.00",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "",
+          "camera_angle": "",
+          "composition": ""
+        },
+        "camera": {
+          "camera_support": "",
+          "lens": "",
+          "speed": ""
+        },
+        "lighting": {
+          "location": "",
+          "key_light": "",
+          "light_quality": "",
+          "fill_light": "",
+          "rim_light": "",
+          "catchlight": "",
+          "practicals": "",
+          "color_temp": "",
+          "lighting_setup": ""
+        },
+        "grade": {
+          "color_grade": ""
+        }
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_077",
+      "time": "79.00-81.00",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_078",
+      "time": "81.00-83.87",
+      "label_probs": {
+        "live_action": 0.97
+      },
+      "image_source": "live_action",
+      "evidence": [
+        "全量原尺寸看图：同一米色大衣/草帽女子跨镜服装体态一致，苍山洱海、水杉林、红杉、海鸥、栈道、湖岸灯火与航拍岸线跨镜地标连续；芦苇逆光、水面波光散景、光斑、运动模糊与青橙/暗调调色均为真实摄影与二维叠层，离线把平台转码抹噪、24p 源痕、逆光散景与运动模糊误判为 AI/3D/静帧（第 18 例实拍误判）"
+      ],
+      "description": "收尾：草帽剪影 / 航拍湖岸 / 水面反光 / 树与云（「等一阵更轻的风」）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_079",
+      "time": "83.87-87.10",
+      "label_probs": {
+        "code_render": 0.97
+      },
+      "image_source": "code_render",
+      "evidence": [
+        "全量原尺寸看图 + 逐帧 RGB 核验：84.100s 起 RGB 均值恒定 [39.6,26.3,25.8] 至 87.100s，恰 3.000s 圆形头像 +「抖音号: wyx1093589495」+「抖音搜索 universe阿星」+「来抖音 发现更多创作者」+ 抖音 logo 平台关注卡；与本镜前 0.233s 航拍淡出被算法漏并，按 92.8% 时长主导判 code_render，统计按 84.100s 截断内容"
+      ],
+      "description": "镜头边界漏并：前 0.233s 苍山洱海航拍淡出 + 84.100–87.100s 恰 3.000s 抖音平台关注卡（统计剔除）",
+      "narrative": {
+        "role": "",
+        "point": ""
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    }
+  ],
+  "aspects": "全片 78 镜真实实拍 + 1 镜漏并平台卡，0 AI/3D；172.3 BPM 纯配乐（占比 0.676）、无人声，55.65 刀/分、内容均 1.065s，`beat_synced_edit=False`；节奏四等分 1.402→0.834→1.027→1.061s（U 型，Q2 最快）。",
+  "story": "@universe阿星《在大理，放慢脚步，让时光慢下来》87.100s 洱海文艺旅拍：以 24 句诗性字幕（「身体变轻」「是从脚步变慢开始的」「风是看得见的」「把山交给山，把水交给水，把自己交给自己」「等风来」）串联草坡剪影、芦苇、苍山洱海航拍、海鸥、水杉林、手写笔记、湖岸灯火与草帽女子，84.100s 淡出接 3.000s 平台关注卡。",
+  "cast": {
+    "style": "",
+    "characters": [
+      {
+        "id": "A",
+        "name": "",
+        "kind": "",
+        "look": "",
+        "role": "",
+        "voice": "",
+        "shots": []
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "",
+        "when": "",
+        "look": "",
+        "shots": []
+      }
+    ],
+    "props": [
+      {
+        "name": "",
+        "note": "",
+        "shots": []
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": null,
+        "what": ""
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": null,
+        "what": ""
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_018",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_021",
+        "kind": ""
+      },
+      {
+        "id": "text_022",
+        "kind": ""
+      },
+      {
+        "id": "text_025",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_033",
+        "kind": ""
+      },
+      {
+        "id": "text_042",
+        "kind": ""
+      },
+      {
+        "id": "text_044",
+        "kind": ""
+      },
+      {
+        "id": "text_047",
+        "kind": ""
+      },
+      {
+        "id": "text_048",
+        "kind": ""
+      },
+      {
+        "id": "text_049",
+        "kind": ""
+      },
+      {
+        "id": "text_050",
+        "kind": ""
+      },
+      {
+        "id": "text_051",
+        "kind": ""
+      },
+      {
+        "id": "text_052",
+        "kind": ""
+      },
+      {
+        "id": "text_053",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}
