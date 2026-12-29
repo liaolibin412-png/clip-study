@@ -1,0 +1,94 @@
+{
+  "kb": "F:\\workbuddy\\2026-10-29-15-40-59\\demo\\kb",
+  "total_notes": 97,
+  "five_q_complete": 97,
+  "five_q_missing": [],
+  "when_not_specific": 97,
+  "tag_notes_count": {
+    "✅": 5,
+    "🔸": 1,
+    "❌": 1
+  },
+  "any_tag": 5,
+  "cross_file_duplicate_sentences": 5,
+  "duplicate_sentence_examples": [
+    {
+      "sentence": "五、实际案例（有出处）：",
+      "files": [
+        "拉片笔记_breathing-wave_20261228.md",
+        "拉片笔记_digital-camera-move_20261228.md",
+        "拉片笔记_镜头组接公式_20261228.md"
+      ]
+    },
+    {
+      "sentence": "无AI生成画面、无3D渲染",
+      "files": [
+        "拉片笔记_chongqing-night_20261226.md",
+        "拉片笔记_mask-reverse_20261225.md",
+        "拉片笔记_simple-clear_20261225.md",
+        "拉片笔记_travel-template_20261227.md"
+      ]
+    },
+    {
+      "sentence": "没有任何一镜是AI生成视频或3D渲染",
+      "files": [
+        "拉片笔记_cinematic-vlog_20261225.md",
+        "拉片笔记_xinjiang-kanye_20261225.md"
+      ]
+    },
+    {
+      "sentence": "互动数据：分享页未返回（None）",
+      "files": [
+        "拉片笔记_dali-slow_20261228.md",
+        "拉片笔记_genie-memories_20261228.md",
+        "拉片笔记_mangshi-coffee_20261228.md",
+        "拉片笔记_qilian-highland_20261228.md"
+      ]
+    },
+    {
+      "sentence": "⚠️本例为单案例量化实测，不新增patterns/.md，仅在pacecurve.md/narrativethread.md/evidencefirst.md做跨例局部补充",
+      "files": [
+        "拉片笔记_liangshan-autumn_20261225.md",
+        "拉片笔记_xian-snow_20261225.md"
+      ]
+    }
+  ],
+  "identical_section_blocks": 0,
+  "source_audit_sample": [
+    {
+      "file": "拉片笔记_yangguang-tongkong_20261226.md",
+      "has_case_id": true,
+      "has_evidence_path": false,
+      "has_url_or_id": true,
+      "excerpt": "（有出处）**：失控的土豆《阳光连同幸福穿过我的瞳孔》（混果汁 11 题·品牌植入版，案例 `2026-12-26_yangguang-tongkong`，抽样看图 8/30）；同作者对照 `2026-12-26_shijian-shiyongyi`《时间是个庸医》（0.378s 无植入版）。"
+    },
+    {
+      "file": "拉片笔记_xiaolin-ai-edit-system_20261225.md",
+      "has_case_id": true,
+      "has_evidence_path": false,
+      "has_url_or_id": true,
+      "excerpt": "（有出处）**：@FredTalk「小Lin说风格 AI 全自动剪辑」（案例 `2026-12-25_xiaolin-ai-edit-system`，152s / 28 镜，抽样看图 4/28）；设计规范面板文字（DESIGN SYSTEM WRITTEN INTO THE SKILL / 颜色大面积黑银灰、金色只给主角）为看图实测。"
+    },
+    {
+      "file": "拉片笔记_genie-memories_20261228.md",
+      "has_case_id": true,
+      "has_evidence_path": true,
+      "has_url_or_id": true,
+      "excerpt": "（有出处）**：@一斤斤《格聂回忆录》（案例 `2026-12-28_genie-memories`，全量看图 56/56，证据 `clip-study/cases/2026-12-28_genie-memories/`）；同族对照 `2026-12-26_footsteps-journey`（高原徒步实拍、快一档镜长）。"
+    },
+    {
+      "file": "拉片笔记_lvpai-yinxiao_20261226.md",
+      "has_case_id": true,
+      "has_evidence_path": false,
+      "has_url_or_id": true,
+      "excerpt": "（有出处）**：杜导来啦《油管风旅拍节奏感短片》（案例 `2026-12-26_lvpai-yinxiao`，抽样看图 13/118）；素材署名链 doomslife + DirectorDu 逐段署名模式。"
+    },
+    {
+      "file": "拉片笔记_dianyinggan-yinxiao_20261226.md",
+      "has_case_id": true,
+      "has_evidence_path": false,
+      "has_url_or_id": true,
+      "excerpt": "（有出处）**：杜导来啦《电影感音效分享，年终总结回顾混剪宣传开场片头》（案例 `2026-12-26_dianyinggan-yinxiao`，抽样看图 13/25）；贴拍率连续谱各实测点（45.5/55.1/60.6/63.5/69/83+%）来自本系列与同库案例的实测记录。"
+    }
+  ]
+}

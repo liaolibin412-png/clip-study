@@ -178,7 +178,19 @@ def main():
                 src = alt
         if src.exists():
             dest = ROOT / "cases" / case_id / "notes.md"
-            dest.write_text(sanitize_text(src.read_text(encoding="utf-8")), encoding="utf-8")
+            body = sanitize_text(src.read_text(encoding="utf-8"))
+            # 固定五问法验收守卫（STANDARD.md v1.0）：缺项只告警不阻断，如实暴露不装做成
+            missing = [q for q, pat in (
+                ("一、为什么使用", r"一、为什么(?:使用|这么用)"),
+                ("二、什么情况下适合", r"二、什么情况下(?:适合|使用)"),
+                ("三、观众感受", r"三、(?:观众感受|能给观众带来什么感受)"),
+                ("四、什么时候不该用", r"四、什么时候(?:不该用|不应该使用)"),
+                ("五、实际案例", r"五、(?:实际案例|有哪些优秀的实际案例)"),
+            ) if not re.search(pat, body)]
+            tags = [t for t in ("✅", "🔸", "❌") if t in body]
+            if missing or not tags:
+                print(f"[WARN] 五问法验收未通过: 缺问={missing or '无'} 三档标注={tags or '无'}（见 STANDARD.md）")
+            dest.write_text(body, encoding="utf-8")
             kb_msg = sync_kb(case_id, dest, force=args.force_kb)
         else:
             kb_msg = f"WARN(notes 不存在): {src}"
